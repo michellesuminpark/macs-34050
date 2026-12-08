@@ -1,0 +1,5 @@
+variable,n,agree,pct,cohen_kappa
+frame_content,25,20,80.0,0.72
+worker_shown,25,23,92.0,0.63
+footage_or_demo,25,24,96.0,0.86
+audience_visible,25,25,100.0,1.0

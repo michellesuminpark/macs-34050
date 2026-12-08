@@ -1,0 +1,941 @@
+Chapter 1: Introduction
+0:000 seconds[Music]
+Chapter 2: Industrial Revolution
+0:2929 secondsI am I am a Visionary Illuminating galaxies  to witness the birth of [Music]
+0:4444 secondsstars and sharpening our understanding of extreme  
+0:5050 secondsweather [Music] events I am a helper  guiding the blind through a crowded
+1:031 minute, 3 secondsworld I was thinking about running  to the store and giving voice to  
+1:121 minute, 12 secondsthose who cannot speak to not make me laugh I am a
+1:201 minute, 20 secondsTransformer harnessing gravity to  store Renewable [Music] Power [Music]
+1:341 minute, 34 secondsand Paving the way towards unlimited clean  
+1:371 minute, 37 secondsenergy for us [Music] all I am a  [Music] trainer teaching robots to
+1:481 minute, 48 secondsassist to watch out for  [Music] danger and help save
+2:012 minutes, 1 secondlives I am a Healer providing a  new generation of cures and new  
+2:142 minutes, 14 secondslevels of patient care doctor that I am  allergic to penicillin is it still okay   to take the medications definitely these  antibiotics don't contain penicillin so  
+2:242 minutes, 24 secondsit's perfectly safe for you to take them I  am a navigator [Music] generating virtual
+2:352 minutes, 35 secondsscenarios to let us safely explore the real
+2:412 minutes, 41 secondsworld and understand every [Music]
+2:492 minutes, 49 secondsdecision I even helped write the script breathe life into the words [Music]
+3:133 minutes, 13 secondsI am AI brought to life by Nvidia  deep learning and Brilliant Minds
+3:233 minutes, 23 secondseverywhere
+3:343 minutes, 34 secondsplease welcome to the stage Nvidia founder and CEO  Jensen [Music] [Applause] [Music] Wong welcome to
+3:543 minutes, 54 secondsGTC I hope you realize this is not a
+4:034 minutes, 3 secondsconcert you have arrived at  a developers conference there  
+4:124 minutes, 12 secondswill be a lot of science described  algorithms computer architecture
+4:194 minutes, 19 secondsmathematics I sensed a very heavy weight in the  room all of a sudden almost like you were in  
+4:354 minutes, 35 secondsthe wrong place no no conference in the world  is there a great assembly of researchers from  
+4:444 minutes, 44 secondssuch diverse fields of science from climatech to  radio Sciences trying to figure out how to use AI  
+4:534 minutes, 53 secondsto robotically control MOS for Next Generation 6G  radios robotic self-driving car s even artificial
+5:035 minutes, 3 secondsintelligence even artificial intelligence  everybody's first I noticed a sense of relief  
+5:135 minutes, 13 secondsthere all of all of a sudden also this conference  is represented by some amazing companies this list  
+5:245 minutes, 24 secondsthis is not the attendees these are the  presentors and what's amazing is this if  
+5:335 minutes, 33 secondsyou take away all of my friends close friends  Michael Dell is sitting right there in the IT
+5:415 minutes, 41 secondsindustry all of the friends I grew up with in  the industry if you take away that list this is  
+5:545 minutes, 54 secondswhat's amazing these are the presenters of the  non it Industries using accelerated Computing  
+6:026 minutes, 2 secondsto solve problems that normal computers  can't it's represented in life sciences  
+6:116 minutes, 11 secondshealthc Care genomics Transportation of  course retail Logistics manufacturing
+6:186 minutes, 18 secondsindustrial the gamut of Industries represented  is truly amazing and you're not here to attend  
+6:276 minutes, 27 secondsonly you're here to present to talk about  your research $100 trillion dollar of the  
+6:346 minutes, 34 secondsworld's Industries is represented in  this room today this is absolutely
+6:386 minutes, 38 secondsamazing there is absolutely something  happening there is something going on  
+6:516 minutes, 51 secondsthe industry is being transformed not just ours  because the computer industry the computer is  
+6:596 minutes, 59 secondsthe single most important instrument of society  today fundamental transformations in Computing  
+7:057 minutes, 5 secondsaffects every industry but how did we start  how did we get here I made a little cartoon  
+7:127 minutes, 12 secondsfor you literally I drew this in one page  this is nvidia's Journey started in 1993  
+7:217 minutes, 21 secondsthis might be the rest of the talk 1993 this  is our journey we were founded in 1993 there  
+Chapter 3: Journey to AI
+7:287 minutes, 28 secondsare several important events that happen  along the way I'll just highlight a few  
+7:347 minutes, 34 secondsin 2006 Cuda which has turned out to have been  a revolutionary Computing model we thought it  
+7:407 minutes, 40 secondswas revolutionary then it was going to be an  overnight success and almost 20 years later it happened we saw it
+7:507 minutes, 50 secondscoming two decades
+7:547 minutes, 54 secondslater in 2012 alexnet Ai and Cuda made first  Contact in 2016 recognizing the importance  
+8:108 minutes, 10 secondsof this Computing model we invented a brand  new type of computer we called the dgx one  
+8:168 minutes, 16 seconds170 Tera flops in this supercomputer eight  gpus connected together for the very first  
+8:248 minutes, 24 secondstime I hand delivered the very first dgx-1 to  a startup located in San Francisco called open
+8:338 minutes, 33 secondsAI dgx-1 was the world's first AI supercomputer  remember 170 Tera flops 2017 the Transformer  
+8:518 minutes, 51 secondsarrived 2022 chat GPT capture the world's  imag imaginations have people realize the  
+8:588 minutes, 58 secondsimportance and the capabilities of artificial  intelligence and 2023 generative AI emerged and  
+9:089 minutes, 8 secondsa new industry begins why why is a new industry  because the software never existed before we are  
+9:179 minutes, 17 secondsnow producing software using computers to write  software producing software that never existed  
+9:249 minutes, 24 secondsbefore it is a brand new category it took share  from nothing it's a brand new category and the  
+9:319 minutes, 31 secondsway you produce the software is unlike anything  we've ever done before in data centers generating  
+9:419 minutes, 41 secondstokens producing floating Point numbers at very  large scale as if in the beginning of this last  
+9:539 minutes, 53 secondsIndustrial Revolution when people realized  that you would set up factories apply energy  
+10:0010 minutesto it and this invisible valuable thing called  electricity came out AC generators and 100 years  
+10:0910 minutes, 9 secondslater 200 years later we are now creating new  types of electrons tokens using infrastructure  
+10:1810 minutes, 18 secondswe call factories AI factories to generate this  new incredibly valuable thing called artificial  
+10:2510 minutes, 25 secondsintelligence a new industry has emerged well  well we're going to talk about many things  
+Chapter 4: Omniverse Simulation
+10:3210 minutes, 32 secondsabout this new industry we're going to talk  about how we're going to do Computing next   we're going to talk about the type of software  that you build because of this new industry the  
+10:4210 minutes, 42 secondsnew software how you would think about this  new software what about applications in this  
+10:4810 minutes, 48 secondsnew industry and then maybe what's next and  how can we start preparing today for what is  
+10:5510 minutes, 55 secondsabout to come next well but before I start I  want to show you the soul of Nvidia the soul  
+11:0411 minutes, 4 secondsof our company at the intersection of computer  Graphics physics and artificial intelligence  
+11:1611 minutes, 16 secondsall intersecting inside a computer in Omniverse  in a virtual world simulation everything we're  
+11:2611 minutes, 26 secondsgoing to show you today literally everything  we're going to show you today is a simulation  
+11:3211 minutes, 32 secondsnot animation it's only beautiful because it's  physics the world is beautiful it's only amazing  
+11:3911 minutes, 39 secondsbecause it's being animated with robotics it's  being animated with artificial intelligence what  
+11:4511 minutes, 45 secondsyou're about to see all day it's completely  generated completely simulated and Omniverse  
+11:5211 minutes, 52 secondsand all of it what you're about to enjoy is the  world's first concert where everything is homemade
+12:0512 minutes, 5 secondseverything is homemade you're about to watch  some home videos so sit back and enjoy [Music]
+12:1212 minutes, 12 seconds[Music]
+12:1212 minutes, 12 secondsyourself [Music]
+12:2912 minutes, 29 secondsm
+12:5912 minutes, 59 seconds[Music]
+13:2813 minutes, 28 secondswhat
+Chapter 5: Tipping Point
+13:2913 minutes, 29 seconds[Music] 0:13:29.120,1193:02:47.295 [Music]
+13:2913 minutes, 29 secondsa
+13:5913 minutes, 59 seconds[Music]
+14:2914 minutes, 29 seconds[Music]
+14:4314 minutes, 43 seconds[Music]
+14:5814 minutes, 58 secondsGod I love it Nvidia accelerated Computing has reached the  Tipping Point general purpose Computing has  
+15:1115 minutes, 11 secondsrun out of steam we need another way of doing  Computing so that we can continue to scale so  
+15:1715 minutes, 17 secondsthat we can continue to drive down the cost of  computing so that we can continue to consume  
+15:2315 minutes, 23 secondsmore and more Computing while being sustainable  accelerated Computing is a dramatic speed up over  
+15:3015 minutes, 30 secondsgeneral purpose Computing and in every single  industry we engage and I'll show you many the  
+15:3815 minutes, 38 secondsimpact is dramatic but in no industry is a  more important than our own the industry of  
+15:4515 minutes, 45 secondsusing simulation tools to create products in this  industry it is not about driving down the cost of  
+15:5415 minutes, 54 secondscomputing it's about driving up the scale of  computing we would like to be able to sim at  
+15:5915 minutes, 59 secondsthe entire product that we do completely  in full Fidelity completely digitally in  
+16:0716 minutes, 7 secondsessentially what we call digital twins we would  like to design it build it simulate it operate it  
+Chapter 6: Digital Twins
+16:1516 minutes, 15 secondscompletely digitally in order to do that we need  to accelerate an entire industry and today I would  
+16:2416 minutes, 24 secondslike to announce that we have some Partners who  are joining us in this journey to accelerate their  
+16:3016 minutes, 30 secondsentire ecosystem so that we can bring the world  into accelerated Computing but there's a bonus  
+16:3916 minutes, 39 secondswhen you become accelerated your infrastructure  is cou to gpus and when that happens it's exactly  
+16:4716 minutes, 47 secondsthe same infrastructure for generative Ai and  so I'm just delighted to announce several very  
+16:5516 minutes, 55 secondsimportant Partnerships there are some of the most  important companies in the world and Anis does   engineering simulation for what the world makes  we're partnering with them to Cuda accelerate the  
+17:0517 minutes, 5 secondsAnsys ecosystem to connect Ansys to the Omniverse  digital twin incredible the thing that's really  
+17:1317 minutes, 13 secondsgreat is that the install base of media GPU  accelerated systems are all over the world in   every cloud in every system all over Enterprises  and so the app the applications they accelerate  
+17:2417 minutes, 24 secondswill have a giant installed base to go serve end  users will have amazing applications and of course  
+17:2917 minutes, 29 secondssystem makers and csps will have great customer  demand synopsis synopsis is nvidia's literally  
+17:3917 minutes, 39 secondsfirst software partner they were there in very  first day of our company synopsis revolutionized  
+17:4517 minutes, 45 secondsthe chip industry with high level design we  are going to Cuda accelerate synopsis we're  
+17:5217 minutes, 52 secondsaccelerating computational lithography one of  the most important applications that nobody's  
+17:5817 minutes, 58 secondsever known about in order to make chips we have  to push lithography to limit Nvidia has created  
+18:0418 minutes, 4 secondsa library domain specific library that accelerates  computational lithography incredibly once we can  
+18:1318 minutes, 13 secondsaccelerate and software Define all of tsmc who  is announcing today that they're going to go into  
+18:1818 minutes, 18 secondsproduction with Nvidia kitho once this software  defined and accelerated the next step is to apply  
+18:2518 minutes, 25 secondsgenerative AI to the future of semiconductor  manufacturing push in Geometry even further  
+18:3218 minutes, 32 secondsCadence builds the world's essential Eda and SDA  tools we also use Cadence between these three  
+18:3918 minutes, 39 secondscompanies ansis synopsis and Cadence we basically  build Nvidia together we are cud accelerating  
+18:4618 minutes, 46 secondsCadence they're also building a supercomputer out  of Nvidia gpus so that their customers could do  
+18:5318 minutes, 53 secondsfluid Dynamic simulation at a 100 a thousand times  scale basically a wind tunnel in real time Cadence  
+19:0319 minutes, 3 secondsMillennium a supercomputer with Nvidia gpus inside  a software company building supercomputers I love  
+19:0919 minutes, 9 secondsseeing that building Cadence co-pilots together  imagine a day when Cadence could synopsis ansis  
+19:1819 minutes, 18 secondstool providers would offer you AI co-pilots so  that we have thousands and thousands of co-pilot  
+19:2619 minutes, 26 secondsassistants helping us design chips Design Systems  and we're also going to connect Cadence digital  
+19:3219 minutes, 32 secondstwin platform to Omniverse as you could see the  trend here we're accelerating the world's CAE Eda  
+19:3919 minutes, 39 secondsand SDA so that we could create our future in  digital Twins and we're going to connect them  
+19:4519 minutes, 45 secondsall to Omniverse the fundamental operating  system for future digital twins one of the  
+Chapter 7: Generative AI
+19:5219 minutes, 52 secondsindustries that benefited tremendously from scale  and you know you all know this one very well large  
+19:5819 minutes, 58 secondslanguage model basically after the Transformer  was invented we were able to scale large language  
+20:0620 minutes, 6 secondsmodels at incredible rates effectively doubling  every six months now how is it possible that by  
+20:1220 minutes, 12 secondsdoubling every six months that we have grown  the industry we have grown the computational  
+20:1820 minutes, 18 secondsrequirements so far and the reason for that  is quite simply this if you double the size   of the model you double the size of your brain you  need twice as much information to go fill it and  
+20:2820 minutes, 28 secondsso every time you double your parameter count you  also have to appropriately increase your training  
+20:3720 minutes, 37 secondstoken count the combination of those two numbers  becomes the computation scale you have to support  
+20:4520 minutes, 45 secondsthe latest the state-of-the-art open AI model is  approximately 1.8 trillion parameters 1.8 trillion  
+20:5220 minutes, 52 secondsparameters required several trillion tokens to go  train so so a few trillion parameters on the order  
+21:0121 minutes, 1 secondof a few trillion tokens on the order of when you  multiply the two of them together approximately  
+21:0721 minutes, 7 seconds30 40 50 billion quadrillion floating Point  operations per second now we just have to do some  
+21:1621 minutes, 16 secondsCo math right now just hang hang with me so you  have 30 billion quadrillion a quadrillion is like  
+21:2321 minutes, 23 secondsa paa and so if you had a PA flop GPU you would  need 30 billion seconds to go compute to go train  
+21:3421 minutes, 34 secondsthat model 30 billion seconds is approximately  1,000 years well 1,000 years it's worth
+21:4121 minutes, 41 secondsit like to do it sooner but it's worth
+21:4921 minutes, 49 secondsit which is usually my answer  when most people tell me hey   how long how long's it going to take to  do something 20 years how it it's worth
+21:5921 minutes, 59 secondsit but can we do it next
+22:0322 minutes, 3 secondsweek and so 1,000 years 1,000 years so what  we need what we need are bigger gpus we need  
+22:1622 minutes, 16 secondsmuch much bigger gpus we recognized this early on  and we realized that the answer is to put a whole  
+22:2322 minutes, 23 secondsbunch of gpus together and of course innovate  a whole bunch of things along the way like   inventing 10 censor cores advancing MV links so  that we could create essentially virtually Giant  
+22:3322 minutes, 33 secondsgpus and connecting them all together with amazing  networks from a company called melanox infiniband  
+22:4022 minutes, 40 secondsso that we could create these giant systems and so  djx1 was our first version but it wasn't the last  
+22:4622 minutes, 46 secondswe built we built supercomputers all the way all  along the way in 2021 we had Seline 4500 gpus or  
+22:5522 minutes, 55 secondsso and then in 2023 we built one of the largest AI  supercomputers in the world it's just come online  
+23:0423 minutes, 4 secondsEOS and as we're building these things we're  trying to help the world build these things and in  
+23:1123 minutes, 11 secondsorder to help the world build these things we got  to build them first we build the chips the systems  
+23:1623 minutes, 16 secondsthe networking all of the software necessary  to do this you should see these systems imagine  
+23:2323 minutes, 23 secondswriting a piece of software that runs across the  entire system Distributing the computation across  
+23:2923 minutes, 29 secondsthousands of gpus but inside are thousands of  smaller gpus millions of gpus to distribute work  
+23:3723 minutes, 37 secondsacross all of that and to balance the workload so  that you can get the most Energy Efficiency the  
+23:4323 minutes, 43 secondsbest computation time keep your cost down and so  those those fundamental Innovations is what got us  
+23:5223 minutes, 52 secondshere and here we are as we see the miracle of chat  GPT emerg in front of us we also realize we have a  
+24:0324 minutes, 3 secondslong ways to go we need even larger models we're  going to train it with multimodality data not  
+24:0924 minutes, 9 secondsjust text on the internet but we're going to we're  going to train it on texts and images and graphs  
+24:1424 minutes, 14 secondsand charts and just as we learn watching TV and  so there's going to be a whole bunch of watching  
+24:2124 minutes, 21 secondsvideo so that these Mo models can be grounded in  physics understands that an arm doesn't go through  
+24:2724 minutes, 27 secondsa wall and so these models would have common  sense by watching a lot of the world's video  
+24:3524 minutes, 35 secondscombined with a lot of the world's languages it'll  use things like synthetic data generation just as  
+24:4024 minutes, 40 secondsyou and I do when we try to learn we might use  our imagination to simulate how it's going to  
+24:4624 minutes, 46 secondsend up just as I did when I Was preparing for  this keynote I was simulating it all along the
+24:5124 minutes, 51 secondsway I hope it's going to turn  out as well as I had it in my
+24:5824 minutes, 58 secondshead as I was simulating how this keynote was  going to turn out somebody did say that another  
+25:1125 minutes, 11 secondsperformer did her performance completely on  a treadmill so that she could be in shape to  
+25:1925 minutes, 19 secondsdeliver it with full energy I I didn't do that if  I get a l wind at about 10 minutes into this you  
+25:2825 minutes, 28 secondsknow what happened and so so where were we we're  sitting here using synthetic data generation we're  
+25:3625 minutes, 36 secondsgoing to use reinforcement learning we're going  to practice it in our mind we're going to have ai   working with AI training each other just like  student teacher Debaters all of that is going  
+25:4725 minutes, 47 secondsto increase the size of our model it's going  to increase the amount of the amount of data   that we have and we're going to have to build  even bigger gpus Hopper is fantastic but we  
+Chapter 8: Blackwell Platform
+25:5925 minutes, 59 secondsneed bigger gpus and so ladies and gentlemen I  would like to introduce you to a very very big
+26:1026 minutes, 10 seconds[Applause]
+26:1726 minutes, 17 secondsGPU named after David Blackwell math  ician game theorists probability we  
+26:3326 minutes, 33 secondsthought it was a perfect per per perfect  name black wealth ladies and gentlemen enjoy
+26:4026 minutes, 40 secondsthis
+27:3927 minutes, 39 secondsthe
+28:5128 minutes, 51 secondscom
+28:5828 minutes, 58 seconds[Applause] Blackwell is not a chip Blackwell  is the name of a platform uh people think we  
+Chapter 9: Blackwell Details
+29:2229 minutes, 22 secondsmake gpus and and we do but gpus don't look  the way they used to here here's the here's  
+29:3229 minutes, 32 secondsthe here's the the if you will the heart  of the blackw system and this inside the  
+29:3829 minutes, 38 secondscompany is not called Blackwell it's  just the number and um uh this this  
+29:4529 minutes, 45 secondsis Blackwell sitting next to oh this is the  most advanced GPU in the world in production
+29:5029 minutes, 50 secondstoday this is Hopper this is Hopper  Hopper changed the world this is
+30:0230 minutes, 2 secondsBlackwell it's okay
+30:1230 minutes, 12 secondsHopper you're you're very good good good boy  well good girl 208 billion transistors and so  
+30:3230 minutes, 32 secondsso you could see you I can see that there's a  small line between two dyes this is the first  
+30:3930 minutes, 39 secondstime two dieses have abutted like this together  in such a way that the two chip the two dieses  
+30:4530 minutes, 45 secondsthink it's one chip there's 10 terabytes of  data between it 10 terabytes per second so  
+30:5130 minutes, 51 secondsthat these two these two sides of the Blackwell  Chip have no clue which side they're on there's  
+30:5730 minutes, 57 secondsno memory locality issues no cach issues it's  just one giant chip and so uh when we were  
+31:0531 minutes, 5 secondstold that Blackwell's Ambitions were beyond  the limits of physics uh the engineer said  
+31:1131 minutes, 11 secondsso what and so this is what what happened and  so this is the Blackwell chip and it goes into  
+Chapter 10: Grace Blackwell
+31:1831 minutes, 18 secondstwo types of systems the first one is form fit  function compatible to Hopper and so you slide  
+31:2731 minutes, 27 secondsall Hopper and you push in Blackwell that's the  reason why one of the challenges of ramping is   going to be so efficient there are installations  of Hoppers all over the world and they could be  
+31:3731 minutes, 37 secondsthey could be you know the same infrastructure  same design the power the electricity The  
+31:4231 minutes, 42 secondsThermals the software identical push it right  back and so this is a hopper version for the  
+31:5131 minutes, 51 secondscurrent hgx configuration and this is what  the other the second Hopper looks like this  
+31:5831 minutes, 58 secondsnow this is a prototype board and um Janine  could I just borrow ladies and gentlemen Jan
+32:0632 minutes, 6 secondsPaul and so this this is the this is  a fully functioning board and I just  
+32:1732 minutes, 17 secondsbe careful here this right here is I don't know10
+32:2332 minutes, 23 secondsbillion the second one's
+32:2932 minutes, 29 secondsfive it gets cheaper after that so  any customers in the audience it's
+32:3832 minutes, 38 secondsokay all right but this is this one's quite  expensive this is to bring up board and um  
+32:4732 minutes, 47 secondsand the the way it's going to go to production  is like this one here okay and so you're going  
+32:5132 minutes, 51 secondsto take take this it has two blackw Dy two two  blackw chips and four Blackwell dies connected  
+32:5932 minutes, 59 secondsto a Grace CPU the grace CPU has a super  fast chipto chip link what's amazing is this  
+33:0633 minutes, 6 secondscomputer is the first of its kind where this much  computation first of all fits into this small of  
+33:1433 minutes, 14 secondsa place second it's memory coherent they feel  like they're just one big happy family working  
+33:2133 minutes, 21 secondson one application together and so everything  is coherent within it um the just the amount  
+33:2833 minutes, 28 secondsof you know you saw the numbers there's a lot  of terabytes this and terabytes that's um but  
+33:3433 minutes, 34 secondsthis is this is a miracle this is a this let's see  what are some of the things on here uh there's um  
+33:4133 minutes, 41 secondsuh MV link on top PCI Express on the bottom on  on uh your which one is mine and your left one  
+33:5333 minutes, 53 secondsof them it doesn't matter uh one of them one  of them is a CPU chipto chip link is my left  
+34:0034 minutesor your depending on which side I was just I was  trying to sort that out and I just kind of doesn't
+34:0634 minutes, 6 secondsmatter hopefully it comes plugged in
+34:1334 minutes, 13 secondsso okay so this is the grace Blackwell
+34:2134 minutes, 21 secondssystem
+34:3134 minutes, 31 secondsbut there's more so it turns out it turns out all of the  specs is fantastic but we need a whole lot of  
+Chapter 11: New Features
+34:4134 minutes, 41 secondsnew features uh in order to push the limits  Beyond if you will the limits of physics we  
+34:4834 minutes, 48 secondswould like to always get a lot more X factors and  so one of the things that we did was We Invented   another Transformer engine another Transformer  engine the second generation it has the ability  
+34:5934 minutes, 59 secondsto dynamically and automatically rescale and  recas numerical formats to a lower Precision  
+35:1035 minutes, 10 secondswhenever it can remember artificial intelligence  is about probability and so you kind of have you  
+35:1635 minutes, 16 secondsknow 1.7 approximately 1.7 time approximately  1.4 to be approximately something else does  
+35:2235 minutes, 22 secondsthat make sense and so so the the ability for  the mathematics to retain the Precision and the  
+35:2935 minutes, 29 secondsrange necessary in that particular stage of the  pipeline super important and so this is it's not  
+35:3635 minutes, 36 secondsjust about the fact that we designed a smaller ALU  it's not quite the world's not quite that simple  
+35:4235 minutes, 42 secondsyou've got to figure out when you can use that  across a computation that is thousands of gpus  
+35:5135 minutes, 51 secondsit's running for weeks and weeks on weeks and you  want to make sure that the the uh uh the training  
+35:5735 minutes, 57 secondsjob is going going to converge and so this new  Transformer engine we have a fifth generation MV  
+36:0236 minutes, 2 secondslink it's now twice as fast as Hopper but very  importantly it has computation in the network  
+36:1036 minutes, 10 secondsand the reason for that is because when you  have so many different gpus working together   we have to share our information with each other  we have to synchronize and update each other and  
+36:2036 minutes, 20 secondsevery so often we have to reduce the partial  products and then rebroadcast out the partial   products the sum of the partial products back to  everybody else and so there's a lot of what is  
+36:3036 minutes, 30 secondscalled all reduce and all to all and all gather  it's all part of this area of synchronization  
+36:3536 minutes, 35 secondsand collectives so that we can have gpus working  with each other having extraordinarily fast links  
+36:4136 minutes, 41 secondsand being able to do mathematics right in the  network allows us to essentially amplify even  
+36:4836 minutes, 48 secondsfurther so even though it's 1.8 terabytes per  second it's effectively higher than that and  
+36:5336 minutes, 53 secondsso it's many times that of Hopper the likel  Ood of a supercomputer running for weeks on  
+37:0137 minutes, 1 secondin is approximately zero and the reason for that  is because there's so many components working at  
+37:0837 minutes, 8 secondsthe same time the statistic the probability of  them working continuously is very low and so  
+Chapter 12: RAS and Security
+37:1437 minutes, 14 secondswe need to make sure that whenever there is a  well we checkpoint and restart as often as we  
+37:1937 minutes, 19 secondscan but if we have the ability to detect a weak  chip or a weak note early we could retire it and  
+37:2937 minutes, 29 secondsmaybe swap in another processor that ability  to keep the utilization of the supercomputer  
+37:3537 minutes, 35 secondsHigh especially when you just spent $2 billion  building it is super important and so we put in a  
+37:4437 minutes, 44 secondsRas engine a reliability engine that does 100%  self test in system test of every single gate  
+37:5537 minutes, 55 secondsevery single bit of memory on the Blackwell  chip and all the memory that's connected to  
+38:0238 minutes, 2 secondsit it's almost as if we shipped with every  single chip its own Advanced tester that we  
+38:1038 minutes, 10 secondsCH test our chips with this is the first time  we're doing this super excited about it secure
+38:1538 minutes, 15 secondsAI only this conference do they clap for Ras the  the uh secure AI uh obviously you've just spent  
+38:3338 minutes, 33 secondshundreds of millions of dollars creating a very  important Ai and the the code the intelligence  
+38:3938 minutes, 39 secondsof that AI is encoded in the parameters you  want to make sure that on the one hand you  
+38:4338 minutes, 43 secondsdon't lose it on the other hand it doesn't get  contaminated and so we now have the ability to  
+38:5038 minutes, 50 secondsencrypt data of course at rest but also in transit  and while it's being computed it's all encrypted  
+39:0039 minutesand so we now have the ability to encrypt and  transmission and when we're Computing it it is   in a trusted trusted environment trusted  uh engine environment and the last thing  
+39:1139 minutes, 11 secondsis decompression moving data in and out of these  nodes when the compute is so fast becomes really  
+Chapter 13: Inference Capability
+39:1939 minutes, 19 secondsessential and so we've put in a high linee speed  compression engine and effectively moves data 20  
+39:2739 minutes, 27 secondstimes times faster in and out of these computers  these computers are are so powerful and there's  
+39:3239 minutes, 32 secondssuch a large investment the last thing we want  to do is have them be idle and so all of these  
+39:3839 minutes, 38 secondscapabilities are intended to keep Blackwell  fed and as busy as possible overall compared  
+39:4839 minutes, 48 secondsto Hopper it is two and a half times two and  a half times the fp8 performance for training  
+39:5739 minutes, 57 secondsper chip it is ALS it also has this new format  called fp6 so that even though the computation  
+40:0440 minutes, 4 secondsspeed is the same the bandwidth that's Amplified  because of the memory the amount of parameters  
+40:1140 minutes, 11 secondsyou can store in the memory is now Amplified  fp4 effectively doubles the throughput this  
+40:1740 minutes, 17 secondsis vitally important for inference one of the  things that that um is becoming very clear is  
+40:2440 minutes, 24 secondsthat whenever you use a computer with AI on the  other side when you're chatting with the chatbot  
+40:3140 minutes, 31 secondswhen you're asking it to uh review or make an  image remember in the back is a GPU generating  
+40:4140 minutes, 41 secondstokens some people call it inference but it's more  appropriately generation the way that Computing  
+40:5040 minutes, 50 secondsis done in the past was retrieval you would  grab your phone you would touch something um  
+40:5640 minutes, 56 secondssome signals go off basically an email goes off  to some storage somewhere there's pre-recorded  
+41:0241 minutes, 2 secondscontent somebody wrote a story or somebody made  an image or somebody recorded a video that record  
+41:0741 minutes, 7 secondspre-recorded content is then streamed back to  the phone and recomposed in a way based on a  
+41:1241 minutes, 12 secondsrecommender system to present the information to  you you know that in the future the vast majority  
+41:2041 minutes, 20 secondsof that content will not be retrieved and the  reason for that is because that was pre-recorded   by somebody who doesn't understand the context  which is the reason why we have to retrieve so  
+41:3041 minutes, 30 secondsmuch content if you can be working with an AI  that understands the context who you are for  
+41:3741 minutes, 37 secondswhat reason you're fetching this information and  produces the information for you just the way you  
+41:4241 minutes, 42 secondslike it the amount of energy we save the amount of  networking bandwidth we save the amount of waste  
+41:4941 minutes, 49 secondsof time we save will be tremendous the future  is generative which is the reason why we call  
+41:5641 minutes, 56 secondsit generative AI which is the reason why this  is a brand new industry the way we compute is  
+42:0342 minutes, 3 secondsfundamentally different we created a processor  for the generative AI era and one of the most  
+42:1142 minutes, 11 secondsimportant parts of it is content token generation  we call it this format is fp4 well that's a lot  
+42:2042 minutes, 20 secondsof computation 5x the Gen token generation 5x  the inference capability of Hopper seems like
+42:3242 minutes, 32 secondsenough but why stop there the answer is it's  not enough and I'm going to show you why I'm  
+Chapter 14: Compute Scaling
+42:4342 minutes, 43 secondsgoing to show you why and so we would like to  have a bigger GPU even bigger than this one and  
+42:4942 minutes, 49 secondsso we decided to scale it and notice but first  let me just tell you how we've scaled over the  
+42:5742 minutes, 57 secondscourse of the last eight years we've increased  computation by 1,000 times8 years 1,000 times  
+43:0443 minutes, 4 secondsremember back in the good old days of Moore's Law  it was 2x well 5x every what 10 10x every 5 years  
+43:1243 minutes, 12 secondsthat's easier easiest math 10x every 5 years  a 100 times every 10 years 100 times every 10  
+43:1943 minutes, 19 secondsyears at the in the middle in the hey days of the  PC Revolution one 100 times every 10 years in the  
+43:3043 minutes, 30 secondslast 8 years we've gone 1,000 times we have  two more years to go and so that puts it in
+43:3743 minutes, 37 secondsperspective the rate at which we're advancing  Computing is insane and it's still not fast  
+43:4643 minutes, 46 secondsenough so we built another chip this chip  is just an incredible chip we call it the  
+43:5443 minutes, 54 secondsEnvy link switch it's 50 billion transistors  it's almost the size of Hopper all by itself  
+44:0144 minutes, 1 secondthis switch ship has four MV links in it  each 1.8 terabytes per second and and it  
+44:1144 minutes, 11 secondshas computation in as I mentioned what is  this chip for if we were to build such a  
+44:1844 minutes, 18 secondschip we can have every single GPU talk to every  other GPU at full speed at the same time that's
+44:2844 minutes, 28 secondsinsane it doesn't even make sense but if you could  do that if you can find a way to do that and build  
+44:4444 minutes, 44 secondsa system to do that that's cost effective that's  cost effective how incredible would it be that we  
+44:5244 minutes, 52 secondscould have all these gpus connect over a coherent  link so that they effectively are one giant GPU  
+45:0245 minutes, 2 secondswell one of one of the Great Inventions in  order to make a cost effective is that this   chip has to drive copper directly the seres of  this chip is is just a phenomenal invention so  
+Chapter 15: DGX Superpod
+45:1345 minutes, 13 secondsthat we could do direct drive to copper and as  a result you can build a system that looks like
+45:1945 minutes, 19 secondsthis
+45:3045 minutes, 30 secondsnow this system this system is kind of  insane this is one dgx this is what a dgx  
+45:3945 minutes, 39 secondslooks like now remember just six years ago  it was pretty heavy but I was able to lift
+45:4645 minutes, 46 secondsit I delivered the uh the uh first djx1 to  open Ai and and the researchers there it's  
+45:5645 minutes, 56 secondson you know the pictures are on the internet  and uh uh and we all autographed it uh and  
+46:0246 minutes, 2 secondsum uh if you come to my office it's autographed  there is really beautiful and but but you could  
+46:0846 minutes, 8 secondslift it uh this dgx this dgx that djx by  the way was 170 teraflops if you're not  
+46:1846 minutes, 18 secondsfamiliar with the numbering system that's  0.17 pedop flops so this is 720 the first  
+46:2746 minutes, 27 secondsone I delivered to open AI was 0.17 you  could round it up to 0.2 won't make any  
+46:3246 minutes, 32 secondsdifference but and back then was like wow you  know 30 more teraflops and so this is now 720  
+46:4146 minutes, 41 secondspedop flops almost an exal flop for training and  the world's first one exal flops machine in one
+46:4746 minutes, 47 secondsrack just so you know there are only a  couple two three exop flops machines on  
+47:0047 minutesthe planet as we speak and so this  is an exop flops AI system in one  
+47:0847 minutes, 8 secondssingle rack well let's take a look at the back of it so this is what makes it possible  that's the back that's the that's  
+Chapter 16: Interconnect Tech
+47:1947 minutes, 19 secondsthe back the dgx MV link spine 130  terabytes per second goes through  
+47:2747 minutes, 27 secondsthe back of that chassis that is more  than the aggregate bandwidth of the
+47:3147 minutes, 31 secondsinternet so we we could basically send everything  to everybody within a second and so so we we have  
+47:4847 minutes, 48 seconds5,000 cables 5,000 mvlink cables in total 2 miles  now this is the amazing thing if we had to use  
+47:5747 minutes, 57 secondsOptics we would have had to use transceivers  and retim and those transceivers and reers  
+48:0248 minutes, 2 secondsalone would have cost 20,000 watts 2 kilowatts  of just transceivers alone just to drive the  
+48:1248 minutes, 12 secondsmvlink spine as a result we did it completely  for free over mvlink switch and we were able  
+48:1948 minutes, 19 secondsto save the 20 kilow for computation this entire  rack is 120 kilowatts so that 20 kilowatts makes  
+48:2548 minutes, 25 secondsa huge difference it's liquid cooled what  goes in is 25° C about room temperature  
+Chapter 17: Physical Design
+48:3348 minutes, 33 secondswhat comes out is 45°c about your jacuzzi so room  temperature goes in jacuzzi comes out 2 liters per
+48:4148 minutes, 41 secondssecond we could we could sell a
+48:5148 minutes, 51 secondsperipheral 600,000 Parts somebody used to say  you know you guys make gpus and we do but this  
+49:0549 minutes, 5 secondsis what a GPU looks like to me when somebody  says GPU I see this two years ago when I saw  
+49:1149 minutes, 11 secondsa GPU was the hgx it was 70 lb 35,000 Parts our  gpus now are 600,000 parts and 3,000 lb 3,000 lb  
+49:2549 minutes, 25 seconds3,000 lb that's kind of like the weight of a you  know Carbon Fiber Ferrari I don't know if that's  
+49:3449 minutes, 34 secondsuseful metric but everybody's going I feel it I  feel it I get it I get that now that you mention  
+49:4449 minutes, 44 secondsthat I feel it I don't know what's 3,000 lb okay  so 3,000 lb ton and a half so it's not quite an  
+49:5249 minutes, 52 secondselephant so this is what a dgx looks like now  let's see what it looks like in operation okay  
+Chapter 18: Performance Comparison
+49:5949 minutes, 59 secondslet's imagine what is what how do we put this  to work and what does that mean well if you  
+50:0350 minutes, 3 secondswere to train a GPT model 1.8 trillion parameter  model it took it took about apparently about you  
+50:1150 minutes, 11 secondsknow 3 to 5 months or so uh with 25,000 amp  uh if we were to do it with hopper it would  
+50:1750 minutes, 17 secondsprobably take something like 8,000 gpus and  it would consume 15 megawatts 8,000 gpus on  
+50:2350 minutes, 23 seconds15 megawatts it would take 90 days about 3 months  and that would allows you to train something that  
+50:2950 minutes, 29 secondsis you know this groundbreaking AI model and  this is obviously not as expensive as as um  
+50:3650 minutes, 36 secondsas anybody would think but it's 8,000 8,000  gpus it's still a lot of money and so 8,000  
+50:4250 minutes, 42 secondsgpus 15 megawatts if you were to use Blackwell  to do this it would only take 2,000 gpus 2,000  
+50:5150 minutes, 51 secondsgpus same 90 days but this is the amazing part  only 4 me GS of power so from 15 yeah that's
+51:0051 minutesright and that's and that's our goal our goal  is to continuously drive down the cost and the  
+51:1051 minutes, 10 secondsenergy they're directly proportional to each other  cost and energy associated with the Computing so   that we can continue to expand and scale up the  computation that we have to do to train the Next  
+51:2051 minutes, 20 secondsGeneration models well this is training inference  or generation is vitally important going forward  
+51:2951 minutes, 29 secondsyou know probably some half of the time that  Nvidia gpus are in the cloud these days it's   being used for token generation you know they're  either doing co-pilot this or chat you know chat  
+51:3951 minutes, 39 secondsGPT that or um all these different models that  are being used when you're interacting with it   or generating IM generating images or generating  videos generating proteins generating chemicals  
+Chapter 19: Inference Challenges
+51:4951 minutes, 49 secondsthere's a bunch of gener generation going on  all of that is B in the category of computing  
+51:5551 minutes, 55 secondswe call inference but inference is extremely  hard for large language models because these  
+52:0152 minutes, 1 secondlarge language models have several properties  one they're very large and so it doesn't fit on  
+52:0652 minutes, 6 secondsone GPU this is Imagine imagine Excel doesn't fit  on one GPU you know and imagine some application  
+52:1452 minutes, 14 secondsyou're running on a daily basis doesn't run  doesn't fit on one computer like a video game   doesn't fit on one computer and most in fact  do and many times in the past in hyperscale  
+52:2552 minutes, 25 secondsComputing many applic applications for many  people fit on the same computer and now all   of a sudden this one inference application where  you're interacting with this chatbot that chatbot  
+52:3552 minutes, 35 secondsrequires a supercomputer in the back to run it  and that's the future the future is generative  
+52:4252 minutes, 42 secondswith these chatbots and these chatbots are  trillions of tokens trillions of parameters  
+52:4752 minutes, 47 secondsand they have to generate tokens at interactive  rates now what does that mean well uh three to  
+52:5652 minutes, 56 secondstokens is about a word I you know the the uh  you know space the final frontier these are the  
+53:0653 minutes, 6 secondsadventures that's like that's like 80 tokens  okay I don't know if that's useful to you and
+53:1353 minutes, 13 secondsso you know the art of communications is  
+53:1953 minutes, 19 secondsis selecting good an good analogies  yeah this is this is not going well
+53:2853 minutes, 28 secondsevery I don't know what he's talking about  never seen Star Trek and so and so so here   we are we're trying to generate these tokens  when you're interacting with it you're hoping  
+53:3753 minutes, 37 secondsthat the tokens come back to you as quickly as  possible and as quickly as you can read it and   so the ability for Generation tokens is really  important you have to paralyze the work of this  
+53:4753 minutes, 47 secondsmodel across many many gpus so that you could  achieve several things one on the one hand you  
+53:5253 minutes, 52 secondswould like throughput because that throughput  reduces the cost the overall cost per token of  
+54:0054 minutesuh generating so your throughput dictates the cost  of of uh delivering the service on the other hand  
+54:0754 minutes, 7 secondsyou have another interactive rate which is another  tokens per second where it's about per user and  
+54:1354 minutes, 13 secondsthat has everything to do with quality of service  and so these two things um uh compete against each  
+54:1954 minutes, 19 secondsother and we have to find a way to distribute  work across all of these different gpus and  
+54:2454 minutes, 24 secondsparalyze it in a way that allows us to achieve  both and it turns out the search search space  
+54:3054 minutes, 30 secondsis enormous you know I told you there's going to  be math involved and everybody's going oh dear I  
+54:3954 minutes, 39 secondsheard some gasp just now when I put up that slide  you know so so this this right here the the y axis  
+54:4554 minutes, 45 secondsis tokens per second data center throughput the  x- axis is tokens per second interactivity of the  
+54:5154 minutes, 51 secondsperson and notice the upper right is the best  you want interactivity to be very High number  
+54:5854 minutes, 58 secondsof tokens per second per user you want the tokens  per second of per data center to be very high the   upper upper right is is terrific however it's very  hard to do that and in order for us to search for  
+55:0955 minutes, 9 secondsthe best answer across every single one of those  intersections XY coordinates okay so you just look  
+55:1555 minutes, 15 secondsat every single XY coordinate all those blue dots  came from some repartitioning of the software some  
+55:2355 minutes, 23 secondsoptimizing solution has to go and figure out what  whether to use use tensor parallel expert parallel  
+55:3155 minutes, 31 secondspipeline parallel or data parallel and distribute  this enormous model across all these G different  
+55:3855 minutes, 38 secondsgpus and sustain performance that you need this  exploration space would be impossible if not for  
+55:4555 minutes, 45 secondsthe programmability of nvidia's gpus and so we  could because of Cuda because we have such Rich  
+55:5055 minutes, 50 secondsecosystem we could explore this universe and find  that green roof line it turns out that green roof  
+55:5755 minutes, 57 secondsline notice you got tp2 EPA dp4 it means two  parall two uh tensor parallel tensor parallel  
+56:0756 minutes, 7 secondsacross two gpus expert parallels across eight data  parallel across four notice on the other end you  
+56:1256 minutes, 12 secondsgot tensor parallel cross 4 and expert parallel  across 16 the configuration the distribution of  
+56:1956 minutes, 19 secondsthat software it's a different different um  runtime that would produce these different  
+56:2556 minutes, 25 secondsresults and you have to go discover that roof  line well that's just one model and this is just  
+56:3156 minutes, 31 secondsone configuration of a computer imagine all of the  models being created around the world and all the   different different um uh configurations  of of uh systems that are going to be
+56:4056 minutes, 40 secondsavailable so now that you understand the  basics let's take a look at inference of  
+Chapter 20: Inference Performance
+56:5056 minutes, 50 secondsBlackwell compared to Hopper and this is this  is the extraordinary thing in one generation  
+56:5856 minutes, 58 secondsbecause we created a system that's designed  for trillion parameter gener generative AI the  
+57:0557 minutes, 5 secondsinference capability of Blackwell is off the  charts and in fact it is some 30 times Hopper
+57:1357 minutes, 13 secondsy for large language models for large language  models like Chad GPT and others like it the blue  
+57:2657 minutes, 26 secondsline is Hopper I gave you imagine we didn't  change the architecture of Hopper we just  
+57:3157 minutes, 31 secondsmade it a bigger chip we just used the latest you  know greatest uh 10 terab you know terabytes per  
+57:4157 minutes, 41 secondssecond we connected the two chips together we got  this giant 208 billion parameter chip how would we  
+57:4657 minutes, 46 secondshave performed if nothing else changed and it  turns out quite wonderfully quite wonderfully  
+57:5257 minutes, 52 secondsand that's the purple line but not as great as it  could be and and that's where the fp4 tensor core  
+57:5957 minutes, 59 secondsthe new Transformer engine and very importantly  the MV link switch and the reason for that is  
+58:0558 minutes, 5 secondsbecause all these gpus have to share the results  partial products whenever they do all to all all  
+58:1158 minutes, 11 secondsall gather whenever they communicate with each  other that mvlink switch is communicating almost  
+58:1858 minutes, 18 seconds10 times faster than what we could do in the  past using the fastest networks Okay so Blackwell  
+58:2758 minutes, 27 secondsis going to be just an amazing system for a  generative Ai and in the future in the future  
+Chapter 21: AI Factories
+58:3558 minutes, 35 secondsdata centers are going to be thought of as I  mentioned earlier as an AI Factory an AI Factory's  
+58:4258 minutes, 42 secondsgoal in life is to generate revenues generate  in this case intelligence in this facility not  
+58:5358 minutes, 53 secondsgenerating electricity as in AC generator but of  the last Industrial Revolution and this Industrial  
+58:5958 minutes, 59 secondsRevolution the generation of intelligence and  so this ability is super super important the  
+59:0659 minutes, 6 secondsexcitement of Blackwell is really off the charts  you know when we first when we first um uh you  
+59:1359 minutes, 13 secondsknow this this is a year and a half ago two years  ago I guess two years ago when we first started to  
+59:1759 minutes, 17 secondsto go to market with hopper you know we had the  benefit of of uh two two uh two csps uh joined  
+59:2459 minutes, 24 secondsus in a lunch and and we were you know delighted  um and so we had two customers uh we have more
+59:3259 minutes, 32 secondsnow unbelievable excitement for Blackwell  unbelievable excitement and there's a whole  
+59:5159 minutes, 51 secondsbunch of different configurations of course I  showed you the configurations that slide into   the hopper form factor so that's easy to upgrade  I showed you examples that are liquid cooled that  
+1:00:021 hour, 2 secondsare the extreme versions of it one entire rack  that's that's uh connected by mvlink 72 uh we're  
+1:00:091 hour, 9 secondsgoing to Blackwell is going to be ramping to the  world's AI companies of which there are so many  
+1:00:171 hour, 17 secondsnow doing amazing work in different modalities the  csps every CSP is geared up all the OEM and odms  
+1:00:281 hour, 28 secondsRegional clouds Sovereign AIS and Telos all over  the world are signing up to launch with Blackwell
+1:00:361 hour, 36 secondsthis Blackwell Blackwell would be the the the  most successful product launch in our history  
+1:00:501 hour, 50 secondsand so I can't wait wait to see that um I want  to thank I want to thank some partners that that   are joining us in this uh AWS is gearing up for  Blackwell they're uh they're going to build the  
+1:01:001 hour, 1 minutefirst uh GPU with secure AI they're uh building  out a 222 exf flops system you know just now  
+1:01:071 hour, 1 minute, 7 secondswhen we animated uh just now the digital twin if  you saw the the all of those clusters are coming  
+1:01:121 hour, 1 minute, 12 secondsdown by the way that is not just art that is a  digital twin of what we're building that's how  
+1:01:201 hour, 1 minute, 20 secondsbig it's going to be besides infrastructure we're  doing a lot of things together with AWS we're Cuda  
+1:01:251 hour, 1 minute, 25 secondsaccelerating stag maker AI we're Cuda accelerating  Bedrock AI uh Amazon robotics is working with us  
+1:01:321 hour, 1 minute, 32 secondsuh using Nvidia Omniverse and Isaac Sim AWS  Health has Nvidia Health Integrated into it  
+1:01:381 hour, 1 minute, 38 secondsso AWS has has really leaned into accelerated  Computing uh Google is gearing up for Blackwell  
+Chapter 22: CSP Partnerships
+1:01:451 hour, 1 minute, 45 secondsgcp already has A1 100s h100s t4s l4s a whole  Fleet of Nvidia Cuda gpus and they recently  
+1:01:531 hour, 1 minute, 53 secondsannounced the Gemma model that runs across all  of it uh we're work working to optimize uh and  
+1:01:591 hour, 1 minute, 59 secondsaccelerate every aspect of gcp we're accelerating  data proc which for data processing their data  
+1:02:051 hour, 2 minutes, 5 secondsprocessing engine Jax xlaa vertex Ai and mojoko  for robotics so we're working with uh Google and  
+1:02:131 hour, 2 minutes, 13 secondsgcp across a whole bunch of initiatives uh Oracle  is gearing up for black wellth Oracle is a great  
+1:02:181 hour, 2 minutes, 18 secondspartner of ours for Nvidia dgx cloud and we're  also working together to accelerate something  
+1:02:231 hour, 2 minutes, 23 secondsthat's really important to a lot of companies  Oracle database Microsoft is accelerating and  
+1:02:301 hour, 2 minutes, 30 secondsMicrosoft is gearing up for Blackwell Microsoft  Nvidia has a wide- ranging partnership we're   accelerating Cuda accelerating all kinds of  services when you when you chat obviously and  
+1:02:401 hour, 2 minutes, 40 secondsuh AI services that are in Microsoft Azure uh  it's very very likely Nvidia is in the back uh   doing the inference and the token generation uh  we built they built the largest Nvidia infiniband  
+1:02:511 hour, 2 minutes, 51 secondssupercomputer basically a digital twin of hours  or a physical twin of hours uh we're bringing the  
+1:02:561 hour, 2 minutes, 56 secondsNvidia ecosystem to Azure Nvidia djx cloud  to Azure uh Nvidia Omniverse is now hosted  
+1:03:031 hour, 3 minutes, 3 secondsin Azure Nvidia Healthcare is an Azure and all of  it is deeply integrated and deeply connected with  
+1:03:091 hour, 3 minutes, 9 secondsMicrosoft fabric the whole industry is gearing up  for Blackwell this is what I'm about to show you  
+Chapter 23: Manufacturing Twins
+1:03:161 hour, 3 minutes, 16 secondsmost of the most of the the the uh uh uh scenes  that you've seen so far of Blackwell are the are  
+1:03:231 hour, 3 minutes, 23 secondsthe full Fidelity design of Blackwell everything  in our company has a digital twin and in fact this  
+1:03:311 hour, 3 minutes, 31 secondsdigital twin idea is it is really spreading and it  it helps it helps companies build very complicated  
+1:03:381 hour, 3 minutes, 38 secondsthings perfectly the first time and what could  be more exciting than creating a digital twin to  
+1:03:461 hour, 3 minutes, 46 secondsbuild a computer that was built in a digital  twin and so let me show you what wistron is
+1:03:511 hour, 3 minutes, 51 secondsdoing to meet the demand for NVIDIA accelerated  Computing widraw one of our leading manufacturing  
+1:04:001 hour, 4 minutesPartners is building digital twins of Nvidia  dgx and hgx factories using custom software  
+1:04:071 hour, 4 minutes, 7 secondsdeveloped with Omniverse sdks and apis for  their newest Factory wraw started with a  
+1:04:131 hour, 4 minutes, 13 secondsdigital twin to virtually integrate their  multi-ad and process simulation data into   a unified view testing and optimizing layouts  in this physically accurate digital environment  
+1:04:241 hour, 4 minutes, 24 secondsincreased worker efficency icy by 51% during  construction the Omniverse digital twin was  
+1:04:311 hour, 4 minutes, 31 secondsused to verify that the physical build matched  the digital plans identifying any discrepancies  
+1:04:371 hour, 4 minutes, 37 secondsearly has helped avoid costly change orders and  the results have been impressive using a digital  
+1:04:421 hour, 4 minutes, 42 secondstwin helped bring wion's Factory online in half  the time just 2 and 1/2 months instead of five  
+1:04:491 hour, 4 minutes, 49 secondsin operation the Omniverse digital twin helps  widraw rapidly Test new layouts to accommodate   new processes or improve operations in  the existing space and monitor real-time  
+1:05:001 hour, 5 minutesoperations using live iot data from every machine  on the production line which ultimately enabled  
+1:05:071 hour, 5 minutes, 7 secondswion to reduce End to-end Cycle Times by 50%  and defect rates by 40% with Nvidia Ai and  
+1:05:141 hour, 5 minutes, 14 secondsOmniverse nvidia's Global ecosystem of partners  are building a new era of accelerated AI enabled
+1:05:211 hour, 5 minutes, 21 seconds[Music] digitalization
+1:05:251 hour, 5 minutes, 25 seconds[Applause]
+Chapter 24: Generative AI Shift
+1:05:311 hour, 5 minutes, 31 secondsthat's how we that's the way it's going  to be in the future we're going to   manufacturing everything digitally first  and then we'll manufacture it physically  
+1:05:391 hour, 5 minutes, 39 secondspeople ask me how did it start what  got you guys so excited what was it  
+1:05:461 hour, 5 minutes, 46 secondsthat you saw that caused you to put it  all in on this incredible idea and it's
+1:05:561 hour, 5 minutes, 56 secondsthis hang on a
+1:06:021 hour, 6 minutes, 2 secondssecond guys that was going to be such a
+1:06:091 hour, 6 minutes, 9 secondsmoment that's what happens when you don't
+1:06:141 hour, 6 minutes, 14 secondsrehearse this as you know was first  Contact 20 12 alexnet you put a cat  
+1:06:291 hour, 6 minutes, 29 secondsinto this computer and it comes out and it says cat and we said oh my God this is going to change
+1:06:401 hour, 6 minutes, 40 secondseverything you take 1 million numbers you take  one Million numbers across three channels RGB  
+1:06:501 hour, 6 minutes, 50 secondsthese numbers make no sense to anybody you  put it into this software and it compress  
+1:06:571 hour, 6 minutes, 57 secondsit dimensionally reduce it it reduces it from a  million dimensions a million Dimensions it turns  
+1:07:041 hour, 7 minutes, 4 secondsit into three letters one vector one number  and it's generalized you could have the cat  
+1:07:151 hour, 7 minutes, 15 secondsbe different cats and and you could have it be the  front of the cat and the back of the cat and you  
+1:07:221 hour, 7 minutes, 22 secondslook at this thing you say unbelievable you mean  any cats yeah any cat and it was able to recognize  
+1:07:331 hour, 7 minutes, 33 secondsall these cats and we realized how it did it  systematically structurally it's scalable how big  
+1:07:421 hour, 7 minutes, 42 secondscan you make it well how big do you want to make  it and so we imagine that this is a completely  
+1:07:491 hour, 7 minutes, 49 secondsnew way of writing software and now today as you  know you could have you type in the word c a and  
+1:07:581 hour, 7 minutes, 58 secondswhat comes out is a cat it went the other way am  I right unbelievable how is it possible that's  
+1:08:101 hour, 8 minutes, 10 secondsright how is it possible you took three letters  and you generated a million pixels from it and  
+1:08:171 hour, 8 minutes, 17 secondsit made sense well that's the miracle and here we  are just literally 10 years later 10 years later  
+1:08:261 hour, 8 minutes, 26 secondswhere we recognize textt we recognize images we  recognize videos and sounds and images not only  
+1:08:321 hour, 8 minutes, 32 secondsdo we recognize them we understand their meaning  we understand the meaning of the text that's the  
+1:08:381 hour, 8 minutes, 38 secondsreason why it can chat with you it can summarize  for you it understands the text it understood not  
+1:08:441 hour, 8 minutes, 44 secondsjust recognizes the the English it understood the  English it doesn't just recognize the pixels and  
+1:08:501 hour, 8 minutes, 50 secondsunderstood the pixels and you can you can even  condition it between two modalities you can have  
+1:08:561 hour, 8 minutes, 56 secondslanguage condition image and generate all kinds  of interesting things well if you can understand  
+1:09:021 hour, 9 minutes, 2 secondsthese things what else can you understand  that you've digitized the reason why we   started with text and you know images is because  we digitized those but what else have we digitized  
+1:09:121 hour, 9 minutes, 12 secondswell it turns out we digitized a lot of things  proteins and genes and brain waves anything you  
+1:09:201 hour, 9 minutes, 20 secondscan digitize so long as there's structure we can  probably learn some patterns from it and if we can   learn the patterns from it we can understand its  meaning if we can understand its meaning we might  
+1:09:291 hour, 9 minutes, 29 secondsbe able to generate it as well and so therefore  the generative AI Revolution is here well what  
+Chapter 25: Earth 2 Initiative
+1:09:361 hour, 9 minutes, 36 secondselse can we generate what else can we learn well  one of the things that we would love to learn we  
+1:09:411 hour, 9 minutes, 41 secondswould love to learn is we would love to learn  climate we would love to learn extreme weather  
+1:09:491 hour, 9 minutes, 49 secondswe would love to learn uh what how we can predict  future weather at Regional scales at sufficiently  
+1:09:591 hour, 9 minutes, 59 secondshigh resolution such that we can keep people out  of Harm's Way before harm comes extreme weather  
+1:10:061 hour, 10 minutes, 6 secondscost the world $150 billion surely more than that  and it's not evenly distributed $150 billion is  
+1:10:131 hour, 10 minutes, 13 secondsconcentrated in some parts of the world and of  course to some people of the world we need to   adapt and we need to know what's coming and so  we are creating Earth too a digital twin of the  
+1:10:231 hour, 10 minutes, 23 secondsEarth for predicting weather we and we've made an  extraordinary invention called Civ the ability to  
+1:10:311 hour, 10 minutes, 31 secondsuse generative AI to predict weather at extremely  high resolution let's take a look as the earth's  
+1:10:401 hour, 10 minutes, 40 secondsclimate changes AI powered weather forecasting  is allowing us to more accurately predict and   track severe storms like super typhoon chanthu  which caused widespread damage in Taiwan and  
+1:10:511 hour, 10 minutes, 51 secondsthe surrounding region in 2021 current AI forecast  models can accurately predict the track of storms  
+1:10:571 hour, 10 minutes, 57 secondsbut they are limited to 25 km resolution which  can miss important details Invidia cordi is a  
+1:11:041 hour, 11 minutes, 4 secondsrevolutionary new generative AI model trained on  high resolution radar assimilated Warf weather  
+1:11:101 hour, 11 minutes, 10 secondsforecasts and air 5 reanalysis data using cordi  extreme events like chanthu can be super resolved  
+1:11:171 hour, 11 minutes, 17 secondsfrom 25 km to 2 km resolution with 1,000 times  the speed and 3,000 times the Energy Efficiency  
+1:11:241 hour, 11 minutes, 24 secondsof conventional weather models by combining the  speed and accuracy of nvidia's weather forecasting  
+1:11:301 hour, 11 minutes, 30 secondsmodel forecast net and generative AI models like  cordi we can explore hundreds or even thousands  
+1:11:361 hour, 11 minutes, 36 secondsof kilometer scale Regional weather forecasts  to provide a clear picture of the best worst  
+1:11:411 hour, 11 minutes, 41 secondsand most likely impacts of a storm this wealth  of information can help minimize loss of life  
+1:11:471 hour, 11 minutes, 47 secondsand property damage today cordi is optimized  for Taiwan but soon generative super sampling  
+1:11:531 hour, 11 minutes, 53 secondswill be available as part of the in viia Earth  2 inference service for many regions across the
+1:11:581 hour, 11 minutes, 58 seconds[Music]
+1:12:041 hour, 12 minutes, 4 secondsglobe the weather company has the trust a source  of global weather predictions we are working  
+Chapter 26: BioNeMo Platform
+1:12:151 hour, 12 minutes, 15 secondstogether to accelerate their weather simulation  first principled base of simulation however  
+1:12:211 hour, 12 minutes, 21 secondsthey're also going to integrate Earth to cordi so  that they could help businesses and countries do  
+1:12:271 hour, 12 minutes, 27 secondsRegional high resolution weather prediction and  so if you have some weather prediction you'd like  
+1:12:321 hour, 12 minutes, 32 secondsto know like to do uh reach out to the weather  company really exciting really exciting work  
+1:12:381 hour, 12 minutes, 38 secondsNvidia Healthcare something we started 15 years  ago we're super super excited about this this is   an area where we're very very proud whether  it's Medical Imaging or genene sequencing or  
+1:12:481 hour, 12 minutes, 48 secondscomputational chemistry it is very likely that  Nvidia is the computation behind it we've done  
+1:12:561 hour, 12 minutes, 56 secondsso much work in this area today we're announcing  that we're going to do something really really  
+1:13:021 hour, 13 minutes, 2 secondscool imagine all of these AI models that are being  used to generate images and audio but instead of  
+1:13:121 hour, 13 minutes, 12 secondsimages and audio because it understood images  and audio all the digitization that we've done  
+1:13:181 hour, 13 minutes, 18 secondsfor genes and proteins and amino acids that  digitalization capability is now now passed  
+1:13:261 hour, 13 minutes, 26 secondsthrough machine learning so that we understand  the language of Life the ability to understand  
+1:13:321 hour, 13 minutes, 32 secondsthe language of Life of course we saw the  first evidence of it with alphafold this  
+1:13:371 hour, 13 minutes, 37 secondsis really quite an extraordinary thing after  Decades of painstaking work the world had only  
+1:13:431 hour, 13 minutes, 43 secondsdigitized and reconstructed using cor electron  microscopy or Crystal XR x-ray crystallography  
+1:13:521 hour, 13 minutes, 52 secondsum these different techniques painstaking  reconstructed the protein 200,000 of them  
+1:13:581 hour, 13 minutes, 58 secondsin just what is it less than a year or so  Alpha fold has reconstructed 200 million  
+1:14:061 hour, 14 minutes, 6 secondsproteins basically every protein every of every  living thing that's ever been sequenced this is  
+1:14:111 hour, 14 minutes, 11 secondscompletely revolutionary well those models are  incredibly hard to use um for incredibly hard  
+1:14:181 hour, 14 minutes, 18 secondsfor people to build and so what we're going to  do is we're going to build them we're going to   build them for uh the the researchers around  the world and it won't be the only one there'll  
+1:14:261 hour, 14 minutes, 26 secondsbe many other models that we create and so  let me show you what we're going to do with
+1:14:301 hour, 14 minutes, 30 secondsit virtual screening for new medicines  is a computationally intractable problem  
+1:14:401 hour, 14 minutes, 40 secondsexisting techniques can only scan billions  of compounds and require days on thousands of  
+1:14:451 hour, 14 minutes, 45 secondsstandard compute nodes to identify new drug  candidates Nvidia biion Nemo Nims enable a  
+1:14:521 hour, 14 minutes, 52 secondsnew generative screening Paradigm using Nims  for protein structure prediction with Alpha  
+1:14:571 hour, 14 minutes, 57 secondsfold molecule generation with MIM and docking  with diff dock we can now generate and Screen  
+1:15:041 hour, 15 minutes, 4 secondscandidate molecules in a matter of minutes MIM  can connect to custom applications to steer the  
+1:15:091 hour, 15 minutes, 9 secondsgenerative process iteratively optimizing for  desired properties these applications can be  
+1:15:151 hour, 15 minutes, 15 secondsdefined with biion Nemo microservices or built  from scratch here a physics based simulation  
+1:15:221 hour, 15 minutes, 22 secondsoptimizes for a molecule's ability to bind to  a Target protein while optimizing for other  
+1:15:271 hour, 15 minutes, 27 secondsfavorable molecular properties in parallel MIM  generates high quality drug-like molecules that  
+1:15:341 hour, 15 minutes, 34 secondsbind to the Target and are synthesizable  translating to a higher probability of  
+1:15:391 hour, 15 minutes, 39 secondsdeveloping successful medicines faster biion Nemo  is enabling a new paradigm in drug Discovery with  
+1:15:451 hour, 15 minutes, 45 secondsNims providing OnDemand microservices  that can be combined to build powerful  
+1:15:501 hour, 15 minutes, 50 secondsdrug Discovery workflows like denovo protein  design or ided molecule generation for virtual  
+Chapter 27: NVIDIA NIM
+1:15:561 hour, 15 minutes, 56 secondsscreening bio Nims are helping researchers  and developers reinvent computational drug
+1:16:031 hour, 16 minutes, 3 secondsdesign Nvidia M MIM MIM cord diff there's a whole  bunch of other models whole bunch of other models  
+1:16:171 hour, 16 minutes, 17 secondscomputer vision models robotics models and  even of course some really really terrific  
+1:16:241 hour, 16 minutes, 24 secondsopen source language models these models are  groundbreaking however it's hard for companies  
+1:16:311 hour, 16 minutes, 31 secondsto use how would you use it how would you bring  it into your company and integrate it into your   workflow how would you package it up and run it  remember earlier I just said that inference is  
+1:16:421 hour, 16 minutes, 42 secondsan extraordinary computation problem how would  you do the optimization for each and every one  
+1:16:481 hour, 16 minutes, 48 secondsof these models and put together the Computing  stack necessary to run that supercomputer so that  
+1:16:541 hour, 16 minutes, 54 secondsyou can run the models in your company and so we  have a great idea we're going to invent a new way  
+1:17:011 hour, 17 minutes, 1 secondinvent a new way for you to receive and operate  software this software comes basically in a  
+1:17:111 hour, 17 minutes, 11 secondsdigital box we call it a container and we call it  the Nvidia inference micr service a Nim and let me  
+1:17:201 hour, 17 minutes, 20 secondsexplain to you what it is a Nim it's a pre-trained  model so it's pretty clever and it is packaged  
+1:17:281 hour, 17 minutes, 28 secondsand optimized to run across nvidia's install  base which is very very large what's inside  
+1:17:341 hour, 17 minutes, 34 secondsit is incredible you have all these pre-trained  state-ofthe-art open source models they could be  
+1:17:411 hour, 17 minutes, 41 secondsopen source they could be from one of our partners  it could be created by us like Nvidia mull it is  
+1:17:461 hour, 17 minutes, 46 secondspackaged up with all of its dependencies so Cuda  the right version CNN the right version tensor RT  
+1:17:531 hour, 17 minutes, 53 secondsllm Distributing across the multiple gpus Tred and  inference server all completely packaged together  
+1:18:001 hour, 18 minutesit's optimized depending on whether you have a  single GPU multi- GPU or multi node of gpus it's  
+1:18:061 hour, 18 minutes, 6 secondsoptimized for that and it's connected up with apis  that are simple to use now this think about what  
+1:18:131 hour, 18 minutes, 13 secondsan AI API is an AI API is an interface that you  just talk to and so this is a piece of software in  
+1:18:211 hour, 18 minutes, 21 secondsthe future that has a really simple API and that  API called human and these packages incredible  
+1:18:291 hour, 18 minutes, 29 secondsbodies of software will be optimized and packaged  and we'll put it on a website and you can download  
+1:18:361 hour, 18 minutes, 36 secondsit you could take it with you you could run  it in any Cloud you can run it in your own   data center you can run in workstations if it fit  and all you have to do is come to ai. nvidia.com  
+1:18:471 hour, 18 minutes, 47 secondswe call it Nvidia inference microservice but  inside the company we all call it Nims okay
+Chapter 28: AI Agents
+1:19:021 hour, 19 minutes, 2 secondsjust imagine you know one of some someday there  there's going to be one of these chat Bots and  
+1:19:071 hour, 19 minutes, 7 secondsthese chat Bots is going to just be in a Nim and  you you'll uh you'll assemble a whole bunch of  
+1:19:131 hour, 19 minutes, 13 secondschat Bots and that's the way software is going  to be be built someday how do we build software   in the future it is unlikely that you'll write  it from scratch or write a whole bunch of python  
+1:19:231 hour, 19 minutes, 23 secondscode or anything like that it is very likely that  you assemble a team of AIS there's probably going  
+1:19:301 hour, 19 minutes, 30 secondsto be a super AI that you use that takes the  mission that you give it and breaks it down  
+1:19:361 hour, 19 minutes, 36 secondsinto an execution plan some of that execution plan  could be handed off to another Nim that Nim would  
+1:19:431 hour, 19 minutes, 43 secondsmaybe uh understand sap the language of sap is  abap it might understand service now and it go  
+1:19:521 hour, 19 minutes, 52 secondsretrieve some information from their platforms  it might then hand that result to another Nim  
+1:19:571 hour, 19 minutes, 57 secondswho that goes off and does some calculation  on it maybe it's an optimization software a  
+1:20:031 hour, 20 minutes, 3 secondscombinatorial optimization algorithm maybe it's  uh you know some just some basic calculator maybe  
+1:20:111 hour, 20 minutes, 11 secondsit's pandas to do some numerical analysis on it  and then it comes back with its answer and it  
+1:20:181 hour, 20 minutes, 18 secondsgets combined with everybody else's and it because  it's been presented with this is what the right  
+1:20:241 hour, 20 minutes, 24 secondsanswer should look like it knows what answer what  an what right answers to produce and it presents   it to you we can get a report every single day at  you know top of the hour uh that has something to  
+1:20:341 hour, 20 minutes, 34 secondsdo with a bill plan or some forecast or uh some  customer alert or some bugs database or whatever  
+1:20:401 hour, 20 minutes, 40 secondsit happens to be and we could assemble it using  all these Nims and because these Nims have been  
+1:20:451 hour, 20 minutes, 45 secondspackaged up and ready to work on your systems so  long as you have video gpus in your data center in  
+1:20:511 hour, 20 minutes, 51 secondsthe cloud this this Nims will work together as a  team and do amazing things and so we decided this  
+1:20:591 hour, 20 minutes, 59 secondsis such a great idea we're going to go do that and  so Nvidia has Nims running all over the company we  
+1:21:051 hour, 21 minutes, 5 secondshave chatbots being created all over the place  and one of the mo most important chatbots of  
+1:21:101 hour, 21 minutes, 10 secondscourse is a chip designer chatbot you might not  be surprised we care a lot about building chips  
+1:21:171 hour, 21 minutes, 17 secondsand so we want to build chatbots AI co-pilots that  are co-designers with our engineers and so this  
+1:21:251 hour, 21 minutes, 25 secondsis the way we did it so we got ourselves a llama  llama 2 this is a 70b and it's you know packaged  
+1:21:321 hour, 21 minutes, 32 secondsup in a NM and we asked it you know uh what is a  CTL Well turns out CTL is an internal uh program  
+1:21:421 hour, 21 minutes, 42 secondsand it has a internal proprietary language but  it thought the CTL was a combinatorial timing  
+1:21:471 hour, 21 minutes, 47 secondslogic and so it describes you know conventional  knowledge of CTL but that's not very useful to us  
+Chapter 29: Nemo Customization
+1:21:541 hour, 21 minutes, 54 secondsand so we gave it a whole bunch of new examples  you know this is no different than employee  
+1:22:001 hour, 22 minutesonboarding an employee uh we say you know thanks  for that answer it's completely wrong um and and  
+1:22:061 hour, 22 minutes, 6 secondsuh and then we present to them uh this is what  a CTL is okay and so this is what a CTL is at  
+1:22:121 hour, 22 minutes, 12 secondsNvidia and the CTL as you can see you know CTL  stands for compute Trace Library which makes  
+1:22:191 hour, 22 minutes, 19 secondssense you know we were tracing compute Cycles  all the time and it wrote the program isn't that
+1:22:251 hour, 22 minutes, 25 secondsamazing and so the productivity of our chip  designers can go up this is what you can do with  
+1:22:361 hour, 22 minutes, 36 secondsa Nim first thing you can do with is customize  it we have a service called Nemo microservice   that helps you curate the data preparing the  data so that you could teach this on board  
+1:22:461 hour, 22 minutes, 46 secondsthis AI you fine-tune them and then you guardrail  it you can even evaluate the answer evaluate its  
+1:22:531 hour, 22 minutes, 53 secondsperformance against um other other examples and  so that's called the Nemo micr service now the  
+Chapter 30: AI Foundry
+1:23:001 hour, 23 minutesthing that's that's emerging here is this there  are three elements three pillars of what we're   doing the first pillar is of course inventing  the technology for um uh AI models and running  
+1:23:101 hour, 23 minutes, 10 secondsAI models and packaging it up for you the second  is to create tools to help you modify it first  
+1:23:161 hour, 23 minutes, 16 secondsis having the AI technology second is to help you  modify it and third is infrastructure for you to   fine-tune it and if you like deploy it you could  deploy it on our infrastructure called dgx cloud  
+1:23:271 hour, 23 minutes, 27 secondsor you can employ deploy it on Prem you can deploy  it anywhere you like once you develop it it's  
+1:23:321 hour, 23 minutes, 32 secondsyours to take anywhere and so we are effectively  an AI Foundry we will do for you and the industry  
+1:23:411 hour, 23 minutes, 41 secondson AI what tsmc does for us building chips and  so we go to it with our go to tsmc with our big  
+1:23:481 hour, 23 minutes, 48 secondsIdeas they manufacture and we take it with us and  so exactly the same thing here AI Foundry and the  
+1:23:541 hour, 23 minutes, 54 secondsthree pillar ERS are the NIMS Nemo microservice  and dgx Cloud the other thing that you could teach  
+1:24:001 hour, 24 minutesthe Nim to do is to understand your proprietary  information remember inside our company the vast  
+1:24:071 hour, 24 minutes, 7 secondsmajority of our data is not in the cloud it's  inside our company it's been sitting there you  
+1:24:111 hour, 24 minutes, 11 secondsknow being used all the time and and gosh it's  it's basically invidious intelligence we would  
+1:24:181 hour, 24 minutes, 18 secondslike to take that data learn its meaning like we  learned the meaning of almost anything else that  
+1:24:241 hour, 24 minutes, 24 secondswe just talked about learn its meaning and then  reindex that knowledge into a new type of database  
+1:24:311 hour, 24 minutes, 31 secondscalled a vector database and so you essentially  take structured data or unstructured data you  
+1:24:371 hour, 24 minutes, 37 secondslearn its meaning you encode its meaning so now  this becomes an AI database and that AI database  
+1:24:441 hour, 24 minutes, 44 secondsin the future once you create it you can talk to  it and so let me give you an example of what you   could do so suppose you create you get you got a  whole bunch of multi modality data and one good  
+1:24:531 hour, 24 minutes, 53 secondsexample of that is PDF so you take the PDF you  take all of your PDFs all the all your favorite  
+1:25:001 hour, 25 minutesyou know the stuff that that is proprietary to  you critical to your company you can encode it  
+1:25:061 hour, 25 minutes, 6 secondsjust as we encoded pixels of a cat and it becomes  the word cat we can encode all of your PDF and it  
+Chapter 31: Nemo Retriever
+1:25:131 hour, 25 minutes, 13 secondsturns into vectors that are now stored inside  your vector database it becomes the proprietary  
+1:25:191 hour, 25 minutes, 19 secondsinformation of your company and once you have  that proprietary information you can chat to   it it's an it's a smart database and so you just  ch chat with data and how how much more enjoyable  
+1:25:301 hour, 25 minutes, 30 secondsis that you know we for for our software team  you know they just chat with the bugs database  
+1:25:371 hour, 25 minutes, 37 secondsyou know how many bugs was there last night um  are we making any progress and then after you're  
+1:25:431 hour, 25 minutes, 43 secondsdone talking to this uh bugs database you need  therapy and so so we have another chatbot for
+1:25:501 hour, 25 minutes, 50 secondsyou you can do
+1:25:551 hour, 25 minutes, 55 secondsit okay so we call this Nemo Retriever and the  reason for that is because ultimately it's job  
+1:26:101 hour, 26 minutes, 10 secondsis to go retrieve information as quickly as  possible and you just talk to it hey retrieve   me this information it goes if brings it back to  you and do you mean this you go yeah perfect okay  
+Chapter 32: Digital Humans
+1:26:211 hour, 26 minutes, 21 secondsand so we call it the Nemo retriever well the  Nemo service helps you create all these things   and we have all all these different Nims we  even have Nims of digital humans I'm Rachel  
+1:26:311 hour, 26 minutes, 31 secondsyour AI care manager okay so so it's a really  short clip but there were so many videos to  
+1:26:391 hour, 26 minutes, 39 secondsshow you I guess so many other demos to show  you and so I I had to cut this one short but  
+1:26:441 hour, 26 minutes, 44 secondsthis is Diana she is a digital human Nim  and and uh you just talked to her and she's  
+1:26:511 hour, 26 minutes, 51 secondsconnected in this case to Hippocratic ai's large  language model for healthcare and it's truly
+1:26:561 hour, 26 minutes, 56 secondsamazing she is just super smart about Healthcare  things you know and so after you're done after my  
+1:27:051 hour, 27 minutes, 5 secondsmy Dwight my VP of software engineering talks to  the chatbot for bugs database then you come over  
+1:27:111 hour, 27 minutes, 11 secondshere and talk to Diane and and so so uh Diane  is is um completely animated with AI and she's  
+1:27:181 hour, 27 minutes, 18 secondsa digital human uh there's so many companies that  would like to build they're sitting on gold mines  
+1:27:251 hour, 27 minutes, 25 secondsthe the Enterprise IT industry is sitting on a  gold mine it's a gold mine because they have so  
+1:27:301 hour, 27 minutes, 30 secondsmuch understanding of of uh the way work is  done they have all these amazing tools that   have been created over the years and they're  sitting on a lot of data if they could take  
+1:27:401 hour, 27 minutes, 40 secondsthat gold mine and turn them into co-pilots  these co-pilots could help us do things and  
+Chapter 33: Enterprise Adoption
+1:27:471 hour, 27 minutes, 47 secondsso just about every it franchise it platform in  the world that has valuable tools that people use  
+1:27:531 hour, 27 minutes, 53 secondsis sitting on a gold mine for co-pilots and  they would like to build their own co-pilots   and their own chatbots and so we're announcing  that Nvidia AI foundary is working with some  
+1:28:031 hour, 28 minutes, 3 secondsof the world's great companies sap generates  87% of the world's Global Commerce basically  
+1:28:091 hour, 28 minutes, 9 secondsthe world runs on sap we run on sap Nvidia and  sap are building sap Jewel co-pilots uh using  
+1:28:161 hour, 28 minutes, 16 secondsNvidia Nemo and dgx cloud service now they run  80 85% of the world's Fortune 500 companies run  
+1:28:221 hour, 28 minutes, 22 secondstheir people and customer service operations on  service now and they're using Nvidia AI Foundry  
+1:28:291 hour, 28 minutes, 29 secondsto build service now uh assist virtual assistance  cohesity backs up the world's data they're sitting  
+1:28:371 hour, 28 minutes, 37 secondson a gold mine of data hundreds of exobytes of  data over 10,000 companies Nvidia AI Foundry is  
+1:28:441 hour, 28 minutes, 44 secondsworking with them helping them build their Gaia  generative AI agent snowflake is a company that  
+1:28:521 hour, 28 minutes, 52 secondsstores the world's uh digital Warehouse in  the cloud and serves over 3 billion queries  
+1:28:581 hour, 28 minutes, 58 secondsa day for 10,000 Enterprise customers snowflake is  working with Nvidia AI Foundry to build co-pilots  
+1:29:071 hour, 29 minutes, 7 secondswith Nvidia Nemo and Nims net apppp nearly half  of the files in the world are stored on Prem on  
+1:29:151 hour, 29 minutes, 15 secondsnet apppp Nvidia AI Foundry is helping them uh  build chat Bots and co-pilots like those Vector  
+1:29:211 hour, 29 minutes, 21 secondsdatabases and retrievers with Nvidia neemo and  Nims and we have a great partnership with Dell  
+1:29:281 hour, 29 minutes, 28 secondseverybody who everybody who is building these  chat Bots and generative AI when you're ready  
+1:29:341 hour, 29 minutes, 34 secondsto run it you're going to need an AI Factory and  nobody is better at Building end-to-end Systems  
+1:29:421 hour, 29 minutes, 42 secondsof very large scale for the Enterprise than  Dell and so anybody any company every company  
+1:29:481 hour, 29 minutes, 48 secondswill need to build AI factories and it turns out  that Michael is here he's happy to take your order
+Chapter 34: Physical AI
+1:29:581 hour, 29 minutes, 58 secondsladies and gentlemen Michael del okay let's talk about the next wave of  Robotics the next wave of AI robotics physical  
+1:30:101 hour, 30 minutes, 10 secondsAI so far all of the AI that we've talked about is  one computer data comes into one computer lots of  
+1:30:191 hour, 30 minutes, 19 secondsthe world's if you will experience in digital  text form the AI imitates Us by reading a lot  
+1:30:271 hour, 30 minutes, 27 secondsof the language to predict the next words it's  imitating You by studying all of the patterns   and all the other previous examples of course it  has to understand context and so on so forth but  
+1:30:371 hour, 30 minutes, 37 secondsonce it understands the context it's essentially  imitating you we take all of the data we put it  
+1:30:421 hour, 30 minutes, 42 secondsinto a system like dgx we compress it into a  large language model trillions and trillions of  
+1:30:481 hour, 30 minutes, 48 secondsparameters become billions and billion trillions  of tokens becomes billions of parameters these   billions of parameters becomes your AI well  in order for us to go to the next wave of AI  
+1:30:591 hour, 30 minutes, 59 secondswhere the AI understands the physical world we're  going to need three computers the first computer  
+1:31:051 hour, 31 minutes, 5 secondsis still the same computer it's that AI computer  that now is going to be watching video and maybe  
+1:31:101 hour, 31 minutes, 10 secondsit's doing synthetic data generation and maybe  there's a lot of human examples just as we have  
+1:31:171 hour, 31 minutes, 17 secondshuman examples in text form we're going to have  human examples in articulation form and the AIS  
+1:31:231 hour, 31 minutes, 23 secondswill watch us understand what is happening and try  to adapt it for themselves into the context and  
+1:31:321 hour, 31 minutes, 32 secondsbecause it can generalize with these Foundation  models maybe these robots can also perform in  
+1:31:381 hour, 31 minutes, 38 secondsthe physical world fairly generally so I just  described in very simple terms essentially what  
+1:31:441 hour, 31 minutes, 44 secondsjust happened in large language models except  the chat GPT moment for robotics may be right   around the corner and so we've been building  the end to-end systems for robotics for some  
+1:31:541 hour, 31 minutes, 54 secondstime I'm super super proud of the work we have  the AI system dgx we have the lower system which  
+1:32:011 hour, 32 minutes, 1 secondis called agx for autonomous systems the world's  first robotics processor when we first built this   thing people are what are you guys building  it's a s so it's one chip it's designed to be  
+1:32:111 hour, 32 minutes, 11 secondsvery low power but it's designed for high-speed  sensor processing and Ai and so if you want to  
+1:32:181 hour, 32 minutes, 18 secondsrun Transformers in a car or you want to run  Transformers in a in a you know anything um  
+1:32:241 hour, 32 minutes, 24 secondsthat moves uh we have the perfect computer for you  it's called the Jetson and so the dgx on top for  
+1:32:301 hour, 32 minutes, 30 secondstraining the AI the Jetson is the autonomous  processor and in the middle we need another  
+1:32:361 hour, 32 minutes, 36 secondscomputer whereas large language models have the  benefit of you providing your examples and then  
+1:32:441 hour, 32 minutes, 44 secondsdoing reinforcement learning human feedback what  is the reinforcement learning human feedback of a  
+1:32:511 hour, 32 minutes, 51 secondsrobot well it's reinforcement learning physical  feedback that's how you align the robot that's  
+1:32:571 hour, 32 minutes, 57 secondshow you that's how the robot knows that as  it's learning these articulation capabilities  
+1:33:021 hour, 33 minutes, 2 secondsand manipulation capabilities it's going to adapt  properly into the laws of physics and so we need  
+Chapter 35: Robotics Stack
+1:33:091 hour, 33 minutes, 9 secondsa simulation engine that represents the world  digitally for the robot so that the robot has  
+1:33:161 hour, 33 minutes, 16 secondsa gym to go learn how to be a robot we call that  virtual world Omniverse and the computer that runs  
+1:33:241 hour, 33 minutes, 24 secondsOmniverse is called ovx and ovx the computer  itself is hosted in the Azure Cloud okay and  
+1:33:321 hour, 33 minutes, 32 secondsso basically we built these three things these  three systems on top of it we have algorithms  
+1:33:371 hour, 33 minutes, 37 secondsfor every single one now I'm going to show you one  super example of how Ai and Omniverse are going to  
+1:33:441 hour, 33 minutes, 44 secondswork together the example I'm going to show you  is kind of insane but it's going to be very very  
+1:33:491 hour, 33 minutes, 49 secondsclose to tomorrow it's a robotics building this  robotics building is called a warehouse inside the  
+1:33:561 hour, 33 minutes, 56 secondsrobotics building are going to be some autonomous  systems some of the autonomous systems are going   to be called humans and some of the autonomous  systems are going to be called forklifts and  
+1:34:061 hour, 34 minutes, 6 secondsthese autonomous systems are going to interact  with each other of course autonomously and it's  
+1:34:121 hour, 34 minutes, 12 secondsgoing to be overlooked upon by this Warehouse to  keep everybody out of Harm's Way the warehouse  
+1:34:171 hour, 34 minutes, 17 secondsis essentially an air traffic controller and  whenever it sees something happening it will  
+1:34:221 hour, 34 minutes, 22 secondsredirect traffic traffic and give New Way points  just new way points to the robots and the people  
+1:34:281 hour, 34 minutes, 28 secondsand they'll know exactly what to do this warehouse  this building you can also talk to of course you  
+1:34:351 hour, 34 minutes, 35 secondscould talk to it hey you know sap Center how are  you feeling today for example and so you could  
+1:34:421 hour, 34 minutes, 42 secondsask the same the warehouse the same questions  basically the system I just described will have  
+1:34:471 hour, 34 minutes, 47 secondsOmniverse Cloud that's hosting the virtual  simulation and AI running on djx cloud and  
+1:34:551 hour, 34 minutes, 55 secondsall of this is running in real time let's take  a look the future of heavy industri starts as a  
+1:35:021 hour, 35 minutes, 2 secondsdigital twin the AI agents helping robots workers  and infrastructure navigate unpredictable events  
+Chapter 36: Warehouse Demo
+1:35:091 hour, 35 minutes, 9 secondsin complex industrial spaces will be built  and evaluated first in sophisticated digital  
+1:35:151 hour, 35 minutes, 15 secondstwins this Omniverse digital twin of a 100,000 ft  Warehouse is operating as a simulation environment  
+1:35:231 hour, 35 minutes, 23 secondsthat integrates digital workers amrs running the  Nvidia Isaac receptor stack centralized activity  
+1:35:301 hour, 35 minutes, 30 secondsmaps of the entire Warehouse from 100 simulated  ceiling mount cameras using Nvidia metropolis  
+1:35:361 hour, 35 minutes, 36 secondsand AMR route planning with Nvidia Koop software  in Loop testing of AI agents in this physically  
+1:35:431 hour, 35 minutes, 43 secondsaccurate simulated environment enables us to  evaluate and refine how the system adapts to real  
+1:35:491 hour, 35 minutes, 49 secondsworld unpredictability here an incident occurs  along this amr's planned route blocking its path  
+1:35:561 hour, 35 minutes, 56 secondsas it moves to pick up a pallet Nvidia Metropolis  updates and sends a realtime occupancy map to kopt  
+1:36:031 hour, 36 minutes, 3 secondswhere a new optimal route is calculated the AMR  is enabled to see around corners and improve its  
+1:36:091 hour, 36 minutes, 9 secondsMission efficiency with generative AI powered  Metropolis Vision Foundation models operators  
+1:36:151 hour, 36 minutes, 15 secondscan even ask questions using natural language the  visual model understands nuanced activity and can  
+1:36:221 hour, 36 minutes, 22 secondsoffer immediate insights to improve operations  all of the sensor data is created in simulation  
+1:36:271 hour, 36 minutes, 27 secondsand passed to the real-time AI running as Nvidia  inference microservices or Nims and when the AI is  
+1:36:341 hour, 36 minutes, 34 secondsready to be deployed in the physical twin the real  Warehouse we connect metropolis and Isaac Nims  
+1:36:401 hour, 36 minutes, 40 secondsto real sensors with the ability for continuous  Improvement of both the digital twin and the AI
+1:36:461 hour, 36 minutes, 46 secondsmodels isn't that incredible and so remember  remember a future facility Warehouse Factory  
+1:37:021 hour, 37 minutes, 2 secondsbuilding will be software defined and so the  software is running how else would you test  
+1:37:071 hour, 37 minutes, 7 secondsthe software so you you you test the software to  building the warehouse the optimization system in   the digital twin what about all the robots all of  those robots you are seeing just now they're all  
+Chapter 37: Omniverse Cloud
+1:37:171 hour, 37 minutes, 17 secondsrunning their own autonomous robotic stack and so  the way you integrate software in the future cicd  
+1:37:231 hour, 37 minutes, 23 secondsin the future for robotic systems is with digital  twins we've made Omniverse a lot easier to access  
+1:37:301 hour, 37 minutes, 30 secondswe're going to create basically Omniverse Cloud  apis four simple API and a channel and you can  
+1:37:371 hour, 37 minutes, 37 secondsconnect your application to it so this is this  is going to be as wonderfully beautifully simple  
+1:37:431 hour, 37 minutes, 43 secondsin the future that Omniverse is going to be and  with these apis you're going to have these magical  
+1:37:481 hour, 37 minutes, 48 secondsdigital twin capability we also have turned om ver  into an AI and integrated it with the ability to  
+1:37:581 hour, 37 minutes, 58 secondschat USD the the language of our language is  you know human and Omniverse is language as  
+1:38:041 hour, 38 minutes, 4 secondsit turns out is universal scene description and  so that language is rather complex and so we've  
+1:38:101 hour, 38 minutes, 10 secondstaught our Omniverse uh that language and so  you can speak to it in English and it would   directly generate USD and it would talk back  in USD but Converse back to you in English you  
+1:38:201 hour, 38 minutes, 20 secondscould also look for information in this world  semantically instead of the world being encoded  
+1:38:261 hour, 38 minutes, 26 secondssemantically in in language now it's encoded  semantically in scenes and so you could ask   it of of uh certain objects or certain conditions  and certain scenarios and it can go and find that  
+Chapter 38: Siemens Partnership
+1:38:371 hour, 38 minutes, 37 secondsscenario for you it also can collaborate with  you in generation you could design some things   in 3D it could simulate some things in 3D or  you could use AI to generate something in 3D  
+1:38:471 hour, 38 minutes, 47 secondslet's take a look at how this is all going to work  we have a great partnership with Seamans Seamans  
+1:38:521 hour, 38 minutes, 52 secondsis the world's largest industrial engineering  and operations platform you've seen now so many  
+1:38:591 hour, 38 minutes, 59 secondsdifferent companies in the industrial space heavy  Industries is one of the greatest final frontiers  
+1:39:051 hour, 39 minutes, 5 secondsof it and we finally now have the Necessary  Technology to go and make a real impact seens  
+1:39:111 hour, 39 minutes, 11 secondsis building the industrial metaverse and today  we're announcing that Seamans is connecting their  
+1:39:171 hour, 39 minutes, 17 secondsCrown Jewel accelerator to Nvidia Omniverse let's  take a look seens technology is transformed every  
+1:39:251 hour, 39 minutes, 25 secondsday for everyone team Center acts our leading  product life cycle management software from the  
+1:39:311 hour, 39 minutes, 31 secondssems accelerator platform is used every day by  our customers to develop and deliver products  
+1:39:371 hour, 39 minutes, 37 secondsat scale now we are bringing the real and the  digital worlds even Closer by integrating Nvidia  
+1:39:441 hour, 39 minutes, 44 secondsAi and Omniverse Technologies into team Center X  Omniverse apis enable data interoperability and  
+1:39:511 hour, 39 minutes, 51 secondsphysics-based rendering to Industrial scale design  and Manufacturing projects our customers HD market  
+1:39:591 hour, 39 minutes, 59 secondsleader in sustainable ship manufacturing builds  ammonia and hydrogen power chips often comprising  
+1:40:051 hour, 40 minutes, 5 secondsover 7 million discrete Parts with Omniverse apis  team Center X lets companies like HD yundai unify  
+1:40:141 hour, 40 minutes, 14 secondsand visualize these massive engineering data  sets interactively and integrate generative AI  
+1:40:201 hour, 40 minutes, 20 secondsto generate 3D objects or HDR I backgrounds  to see their projects in context the result  
+1:40:281 hour, 40 minutes, 28 secondsan ultra inuitive photoal physics-based digital  twin that eliminates waste and errors delivering  
+1:40:351 hour, 40 minutes, 35 secondshuge savings in cost and time and we are building  this for collaboration whether across more semens  
+1:40:411 hour, 40 minutes, 41 secondsaccelerator tools like seens anex or Star CCM  Plus or across teams working on their favorite  
+1:40:491 hour, 40 minutes, 49 secondsdevices in the same scene together in this is  just the beginning working with Nvidia we will  
+1:40:561 hour, 40 minutes, 56 secondsbring accelerated Computing generative Ai and  Omniverse integration across the Sean accelerator
+1:41:031 hour, 41 minutes, 3 secondsportfolio the pro the the professional  the professional voice actor happens to  
+Chapter 39: Nissan Demo
+1:41:171 hour, 41 minutes, 17 secondsbe a good friend of mine Roland Bush  who happens to be the CEO of seens
+1:41:291 hour, 41 minutes, 29 secondsonce you get Omniverse connected into your  workflow your ecosystem from the beginning  
+1:41:381 hour, 41 minutes, 38 secondsof your design to engineering to manufacturing  planning all the way to digital twin operations  
+1:41:461 hour, 41 minutes, 46 secondsonce you connect everything together it's insane  how much productivity you can get and it's just  
+1:41:521 hour, 41 minutes, 52 secondsreally really wonderful all of a sudden everybody  is operating on the same ground truth you don't   have to exchange data and convert data make  mistakes everybody is working on the same  
+1:42:021 hour, 42 minutes, 2 secondsground truth from the design Department to the  art Department the architecture Department all   the way to the engineering and even the marketing  department let's take a look at how Nissan has  
+1:42:131 hour, 42 minutes, 13 secondsintegrated Omniverse into their workflow  and it's all because it's connected by all   these wonderful tools and these developers  that we're working with take a look unbel
+1:42:231 hour, 42 minutes, 23 seconds[Music]
+1:42:521 hour, 42 minutes, 52 seconds[Music]
+1:42:531 hour, 42 minutes, 53 secondsfor
+1:43:231 hour, 43 minutes, 23 seconds[Music]
+1:43:311 hour, 43 minutes, 31 secondsfor
+Chapter 40: Vision Pro Integration
+1:44:011 hour, 44 minutes, 1 secondthat was not an animation that was Omniverse today  
+1:44:061 hour, 44 minutes, 6 secondswe're announcing that Omniverse  Cloud streams to The Vision Pro
+1:44:131 hour, 44 minutes, 13 secondsand it is very very strange that you walk around  virtual doors when I was getting out of that car  
+1:44:301 hour, 44 minutes, 30 secondsand everybody does it it is really really quite  amazing Vision Pro connected to Omniverse portals  
+1:44:371 hour, 44 minutes, 37 secondsyou into Omniverse and because all of these CAD  tools and all these different design tools are  
+1:44:421 hour, 44 minutes, 42 secondsnow integrated and connected to Omniverse you can  have this type of workflow really incredible let's  
+1:44:481 hour, 44 minutes, 48 secondstalk about robotics everything that moves will be  robotic there's no question about that it's safer  
+Chapter 41: Robotic Autonomy
+1:44:531 hour, 44 minutes, 53 secondsit's more convenient and one of the largest  Industries is going to be Automotive we build  
+1:45:001 hour, 45 minutesthe robotic stack from top to bottom as I was  mentioned from the computer system but in the case   of self-driving cars including the self-driving  application at the end of this year or I guess  
+1:45:111 hour, 45 minutes, 11 secondsbeginning of next year we will be shipping in  Mercedes and then shortly after that jlr and  
+1:45:171 hour, 45 minutes, 17 secondsso these autonomous robotic systems are software  defined they take a lot of work to do has computer  
+1:45:231 hour, 45 minutes, 23 secondsvision has obviously artificial intelligence  control and planning all kinds of very complicated  
+1:45:291 hour, 45 minutes, 29 secondstechnology and takes years to refine we're  building the entire stack however we open up our  
+1:45:351 hour, 45 minutes, 35 secondsentire stack for all of the automotive industry  this is just the way we work the way we work in   every single industry we try to build as much of  it as we can so that we understand it but then  
+1:45:431 hour, 45 minutes, 43 secondswe open it up so everybody can access it whether  you would like to buy just our computer which is  
+1:45:491 hour, 45 minutes, 49 secondsthe world's only full functional save asld system  that can run AI this functional safe asld quality  
+1:46:001 hour, 46 minutescomputer or the operating system on top or of  course our data centers which is in basically  
+1:46:071 hour, 46 minutes, 7 secondsevery AV company in the world however you would  like to enjoy it we're delighted by it today we're  
+1:46:131 hour, 46 minutes, 13 secondsannouncing that byd the world's largest ev company  is adopting our next Generation it's called Thor  
+Chapter 42: Jetson and Perceptor
+1:46:211 hour, 46 minutes, 21 secondsThor is designed for Transformer engines Thor  our next Generation AV computer will be used by
+1:46:271 hour, 46 minutes, 27 secondsbyd you probably don't know this fact that we  have over a million robotics developers we created  
+1:46:421 hour, 46 minutes, 42 secondsJetson this robotics computer we're so proud of  it the amount of software that goes on top of it   is insane but the reason why we can do it at all  is because it's 100% Cuda compatible everything  
+1:46:521 hour, 46 minutes, 52 secondsthat we do everything that we do in our company  is in service of our developers and by us being  
+1:46:581 hour, 46 minutes, 58 secondsable to maintain this Rich ecosystem and make  it compatible with everything that you access  
+1:47:041 hour, 47 minutes, 4 secondsfrom us we can bring all of that incredible  capability to this little tiny computer we  
+1:47:091 hour, 47 minutes, 9 secondscall Jetson a robotics computer we also today  are announcing this incredibly Advanced new SDK  
+1:47:171 hour, 47 minutes, 17 secondswe call it Isaac perceptor Isaac perceptor most  most of the Bots today are pre-programmed they're  
+1:47:261 hour, 47 minutes, 26 secondseither following rails on the ground digital rails  or theyd be following April tags but in the future   they're going to have perception and the reason  why you want that is so that you could easily  
+1:47:351 hour, 47 minutes, 35 secondsprogram it you say would you like to go from  point A to point B and it will figure out a way  
+1:47:401 hour, 47 minutes, 40 secondsto navigate its way there so by only programming  waypoints the entire route could be adaptive the  
+1:47:481 hour, 47 minutes, 48 secondsentire environment could be reprogrammed just  as I showed you at the very beginning with the   warehouse you can't do that with pre-programmed  agvs if those boxes fall down they just all gum  
+1:48:001 hour, 48 minutesup and they just wait there for somebody to come  clear it and so now with the Isaac perceptor  
+1:48:061 hour, 48 minutes, 6 secondswe have incredible state-of-the-art Vision  odometry 3D reconstruction and in addition  
+1:48:131 hour, 48 minutes, 13 secondsto 3D reconstruction depth perception the reason  for that is so that you can have two modalities  
+1:48:181 hour, 48 minutes, 18 secondsto keep an eye on what's happening in the world  Isaac perceptor the most used robot today is the  
+1:48:261 hour, 48 minutes, 26 secondsmanipulator manufacturing arms and they are also  pre-programmed the computer vision algorithms the  
+1:48:321 hour, 48 minutes, 32 secondsAI algorithms the control and path planning  algorithms that are geometry aware incredibly  
+1:48:381 hour, 48 minutes, 38 secondscomputational intensive we have made these Cuda  accelerated so we have the world's first Cuda  
+1:48:451 hour, 48 minutes, 45 secondsaccelerated motion planner that is geometry aware  you put something in front of it it comes up with  
+1:48:511 hour, 48 minutes, 51 secondsa new plan and our articulates around it it has  excellent perception for pose estimation of a 3D  
+1:48:581 hour, 48 minutes, 58 secondsobject not just not it's pose in 2D but it's pose  in 3D so it has to imagine what's around and how  
+Chapter 43: Humanoid Robots
+1:49:061 hour, 49 minutes, 6 secondsbest to grab it so the foundation pose the grip  foundation and the um articulation algorithms  
+1:49:151 hour, 49 minutes, 15 secondsare now available we call it Isaac manipulator and  they also uh just run on nvidia's computers we are  
+1:49:221 hour, 49 minutes, 22 secondsare starting to do some really great work in the  next generation of Robotics the next generation  
+1:49:291 hour, 49 minutes, 29 secondsof Robotics will likely be a humanoid robotics  we now have the Necessary Technology and as I  
+1:49:361 hour, 49 minutes, 36 secondswas describing earlier the Necessary Technology  to imagine generalized human robotics in a way  
+1:49:441 hour, 49 minutes, 44 secondshuman robotics is likely easier and the reason  for that is because we have a lot more imitation  
+1:49:501 hour, 49 minutes, 50 secondstraining data that we can provide there robots  because we are constructed in a very similar   way it is very likely that the human robotics  will be much more useful in our world because  
+1:50:001 hour, 50 minuteswe created the world to be something that we can  interoperate in and work well in and the way that   we set up our workstations and Manufacturing  and Logistics they were designed for for humans  
+1:50:111 hour, 50 minutes, 11 secondsthey were designed for people and so these human  robotics will likely be much more productive to  
+1:50:171 hour, 50 minutes, 17 secondsdeploy while we're creating just like we're doing  with the others the entire stack starting from the  
+1:50:231 hour, 50 minutes, 23 secondstop a foundation model that learns from watching  video human IM human examples it could be in video  
+1:50:321 hour, 50 minutes, 32 secondsform it could be in virtual reality form we then  created a gym for it called Isaac reinforcement  
+1:50:391 hour, 50 minutes, 39 secondslearning gym which allows the humanoid robot to  learn how to adapt to the physical world and then  
+1:50:471 hour, 50 minutes, 47 secondsan incredible computer the same computer that's  going to go into a robotic car this computer  
+1:50:521 hour, 50 minutes, 52 secondswill run inside a human or robot called Thor  it's designed for Transformer engines we've  
+1:50:581 hour, 50 minutes, 58 secondscombined several of these into one video this is  something that you're going to really love take a
+1:51:031 hour, 51 minutes, 3 secondslook it's not enough for humans  to [Music] imagine we have to
+1:51:171 hour, 51 minutes, 17 secondsinvent and explore real and push  Beyond what's been done fair amount of
+1:51:261 hour, 51 minutes, 26 secondsdetail we create smarter and
+1:51:351 hour, 51 minutes, 35 secondsfaster we push it to fail so it can
+1:51:411 hour, 51 minutes, 41 secondslearn we teach it then help it teach  itself we broaden its understanding
+1:51:551 hour, 51 minutes, 55 secondsto take on new challenges with absolute
+1:52:011 hour, 52 minutes, 1 secondprecision and succeed we make it perceive and
+1:52:111 hour, 52 minutes, 11 secondsmove and even reason so it can share our world with us
+1:52:221 hour, 52 minutes, 22 seconds[Music] 1:52:22.520,1193:02:47.295 [Music]
+Chapter 44: Project GR00T
+1:52:411 hour, 52 minutes, 41 secondsthis is where inspiration leads us the  next Frontier this is Nvidia Project
+1:52:481 hour, 52 minutes, 48 secondsGroot a general purpose Foundation model for  humanoid robot learning the group model takes  
+1:53:001 hour, 53 minutesmultimodal instructions and past interactions  as input and produces the next action for the  
+1:53:061 hour, 53 minutes, 6 secondsrobot to execute we developed Isaac lab a  robot learning application to train gr on  
+1:53:141 hour, 53 minutes, 14 secondsOmniverse Isaac Sim and we scale out with osmo a  new compute orchestration service that coordinates  
+1:53:221 hour, 53 minutes, 22 secondswork flows across dgx systems for training and  ovx systems for simulation with these tools we  
+1:53:301 hour, 53 minutes, 30 secondscan train Groot in physically based simulation  and transfer zero shot to the real world the  
+1:53:371 hour, 53 minutes, 37 secondsGroot model will enable a robot to learn from a  handful of human demonstrations so it can help  
+1:53:431 hour, 53 minutes, 43 secondswith everyday tasks and emulate human movement  just by observing us this is made possible  
+1:53:531 hour, 53 minutes, 53 secondswith nvidia's technologies that can understand  humans from videos train models and simulation  
+1:53:591 hour, 53 minutes, 59 secondsand ultimately deploy them directly to physical  robots connecting group to a large language model  
+1:54:051 hour, 54 minutes, 5 secondseven allows it to generate motions by following  natural language instructions hi go1 can you give  
+1:54:121 hour, 54 minutes, 12 secondsme a high five sure thing let's high five can  you give us some cool moves sure check this out
+1:54:251 hour, 54 minutes, 25 secondsall this incredible intelligence is  powered by the new Jetson Thor robotics   chips designed for Groot built for the  future with Isaac lab osmo and Groot  
+Chapter 45: Conclusion
+1:54:351 hour, 54 minutes, 35 secondswe're providing the building blocks  for the next generation of AI powered
+1:54:391 hour, 54 minutes, 39 seconds[Applause]
+1:54:461 hour, 54 minutes, 46 secondsrobotics [Music]
+1:54:561 hour, 54 minutes, 56 secondsabout the same size the soul of Nvidia the intersection  of computer Graphics physics artificial  
+1:55:111 hour, 55 minutes, 11 secondsintelligence it all came to bear at this moment  the name of that project general robotics
+1:55:181 hour, 55 minutes, 18 seconds003 I know super good super good well  I think we have some special guests do
+1:55:331 hour, 55 minutes, 33 seconds[Music] we hey
+1:55:431 hour, 55 minutes, 43 secondsguys so I understand you guys  are powered by Jetson they're  
+1:55:511 hour, 55 minutes, 51 secondspowered by Jetson little Jetson robotics  computers inside they learn to walk in Isaac
+1:55:581 hour, 55 minutes, 58 secondsSim ladies and gentlemen this this is orange and  
+1:56:071 hour, 56 minutes, 7 secondsthis is the famous green they are the  bdx robots of Disney amazing Disney
+1:56:151 hour, 56 minutes, 15 secondsresearch come on you guys let's wrap  up let's go five things where you
+1:56:251 hour, 56 minutes, 25 secondsgoing I sit right here Don't Be Afraid come here green hurry
+1:56:361 hour, 56 minutes, 36 secondsup what are you saying no it's  not time to eat it's not time
+1:56:471 hour, 56 minutes, 47 secondsto I'll I'll give you a snack in a moment let  me finish up real quick come on green hurry up  
+1:56:581 hour, 56 minutes, 58 secondsstop wasting time five things five things first  a new Industrial Revolution every data center  
+1:57:081 hour, 57 minutes, 8 secondsshould be accelerated a trillion dollars worth  of installed data centers will become modernized   over the next several years second because  of the computational capability we brought  
+1:57:171 hour, 57 minutes, 17 secondsto bear a new way of doing software has emerged  generative AI which is going to create new in new  
+1:57:241 hour, 57 minutes, 24 secondsinfrastructure dedicated to doing one thing and  one thing only not for multi-user data centers but  
+1:57:311 hour, 57 minutes, 31 secondsAI generators these AI generation will create  incredibly valuable software a new Industrial  
+1:57:391 hour, 57 minutes, 39 secondsRevolution second the computer of this revolution  the computer of this generation generative AI  
+1:57:461 hour, 57 minutes, 46 secondstrillion parameters blackw insane amounts of  computers and computing third I'm trying to
+1:57:541 hour, 57 minutes, 54 secondsconcentrate good job third new computer new  computer creates new types of software new  
+1:58:051 hour, 58 minutes, 5 secondstype of software should be distributed in a  new way so that it can on the one hand be an   endpoint in the cloud and easy to use but still  allow you to take it with you because it is your  
+1:58:151 hour, 58 minutes, 15 secondsintelligence your intelligence should be pack  packaged up in a way that allows you to take   it with you we call them Nims and third  these Nims are going to help you create a  
+1:58:251 hour, 58 minutes, 25 secondsnew type of application for the future not  one that you wrote completely from scratch  
+1:58:301 hour, 58 minutes, 30 secondsbut you're going to integrate them like teams  create these applications we have a fantastic  
+1:58:371 hour, 58 minutes, 37 secondscapability between Nims the AI technology the  tools Nemo and the infrastructure dgx cloud in  
+1:58:441 hour, 58 minutes, 44 secondsour AI Foundry to help you create proprietary  applications proprietary chat Bots and then   lastly everything that moves in the future  will be robotic you're not going to be the  
+1:58:531 hour, 58 minutes, 53 secondsonly one and these robotic systems whether they  are humanoid amrs self-driving cars forklifts  
+1:59:021 hour, 59 minutes, 2 secondsmanipulating arms they will all need one thing  Giant stadiums warehouses factories there can to  
+1:59:091 hour, 59 minutes, 9 secondsbe factories that are robotic orchestrating  factories uh manufacturing lines that are  
+1:59:141 hour, 59 minutes, 14 secondsrobotics building cars that are robotics these  systems all need one thing they need a platform  
+1:59:221 hour, 59 minutes, 22 secondsa digital platform a digital twin platform and  we call that Omniverse the operating system of  
+1:59:271 hour, 59 minutes, 27 secondsthe robotics World these are the five things that  we talked about today what does Nvidia look like  
+1:59:341 hour, 59 minutes, 34 secondswhat does Nvidia look like when we talk about  gpus there's a very different image that I have   when I when people ask me about gpus first I see  a bunch of software stacks and things like that  
+1:59:441 hour, 59 minutes, 44 secondsand second I see this this is what we announce  to you today this is Blackwell this is the plat
+1:59:571 hour, 59 minutes, 57 secondsamazing amazing processors MV link switches  networking systems and the system design is  
+2:00:052 hours, 5 secondsa miracle this is Blackwell and this  to me is what a GPU looks like in my
+2:00:102 hours, 10 secondsmind listen orange green I think we  have one more treat for everybody  
+2:00:232 hours, 23 secondswhat do you think should we okay we  have one more thing to show you roll
+2:00:292 hours, 29 seconds[Music]
+2:00:402 hours, 40 secondsit
+2:00:512 hours, 51 seconds[Music]
+2:00:512 hours, 51 seconds[Music]
+2:01:052 hours, 1 minute, 5 secondshe
+2:01:212 hours, 1 minute, 21 seconds[Music] 2:01:21.920,1193:02:47.295 [Music]
+2:01:362 hours, 1 minute, 36 seconds[Music] m
+2:01:512 hours, 1 minute, 51 seconds[Music] yeah [Music]
+2:02:212 hours, 2 minutes, 21 seconds[Music]
+2:02:462 hours, 2 minutes, 46 secondsthank you thank you have a great have a  great GTC thank you all for coming thank
+2:02:542 hours, 2 minutes, 54 secondsyou

@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "unit": "one ~45-second transcript segment (data/segments/segments_all.csv)",
+    "status": "DRAFT v0 for the student to edit; nothing coded yet",
+    "rule": "Code what is said or staged in the segment, not what the speaker intends. Multi-label codes may co-occur; 'none' is allowed. When unsure, do not code.",
+    "scope_question": "How are AI's effects on work presented: as productive/augmenting, as replacing, or not addressed?"
+  },
+  "span_type": {
+    "type": "single_label",
+    "codes": {
+      "ceo_speech": {"definition": "The CEO (Huang) addresses the audience directly.", "not_sufficient": "A pre-produced narration or video voiced over; a guest answering a question."},
+      "other_speaker": {"definition": "A guest, partner, customer or executive speaks on stage.", "not_sufficient": "The CEO quoting or relaying a guest's words."},
+      "conversation": {"definition": "Interview, fireside or panel exchange with turn-taking.", "not_sufficient": "A scripted two-person demo."},
+      "demo_video": {"definition": "Pre-recorded video, animation, music or product demo carries the segment.", "not_sufficient": "The CEO narrating live over slides (that is ceo_speech)."}
+    }
+  },
+  "topic": {
+    "type": "multi_label",
+    "codes": {
+      "product": {"definition": "Names or describes a specific product, chip, model, library or release.", "not_sufficient": "A generic reference to 'AI' or 'technology'."},
+      "future": {"definition": "Makes a claim about what AI will be or do later (next years, 'will', 'soon', 'one day').", "not_sufficient": "A roadmap date for a product alone (that is product)."},
+      "workforce": {"definition": "Refers to work, workers, jobs, engineers, employees, labor, productivity, or who does a task.", "not_sufficient": "'Developers' as the audience being greeted; compute 'workloads'."},
+      "users": {"definition": "Refers to customers, users, patients, consumers or people affected by AI.", "not_sufficient": "A company name used only as a logo or partner."},
+      "state_policy": {"definition": "Refers to government, regulation, nation, sovereignty, tariffs, public policy, energy policy.", "not_sufficient": "A country named as a market or location."},
+      "infrastructure": {"definition": "Refers to data centers, power, networking, chips as capacity, factories, supply chain.", "not_sufficient": "A product name with no capacity or build-out claim."}
+    }
+  },
+  "claim_type": {
+    "type": "multi_label",
+    "codes": {
+      "productivity_augmentation": {"definition": "Says AI makes people, teams or firms more productive, faster, more capable, or works alongside or for them (assistant, copilot, 'helps', 'empowers', 'more productive', 'shortage filled').", "not_sufficient": "A throughput or speed claim about hardware (tokens per second) with no human work in it."},
+      "replacement_displacement": {"definition": "Says AI does the work instead of people, removes jobs or roles, or that people are no longer needed for a task; or names the fear of that.", "not_sufficient": "'Autonomous' agents described without reference to people's work."},
+      "risk_acknowledged": {"definition": "Names a danger, harm, cost or worry about AI (safety, jobs, misuse, energy, concentration of power), including to dismiss it.", "not_sufficient": "'Challenges' meaning engineering problems."},
+      "verification_limits": {"definition": "States a limit, check or condition on AI output (verifiable, human in the loop, guardrails, accuracy, evals).", "not_sufficient": "'Reliable' used as marketing for hardware."}
+    }
+  },
+  "addressee": {
+    "type": "single_label",
+    "note": "Who the segment is built to speak to, judged from address, vocabulary and examples in the segment; cite the cue.",
+    "codes": {
+      "developers": {"definition": "Addresses builders ('you will build', APIs, libraries, SDKs)."},
+      "enterprise_customers": {"definition": "Addresses companies buying or deploying ('your company', industries, case studies)."},
+      "investors_market": {"definition": "Addresses scale, demand, revenue, 'trillion', ecosystem size, supply."},
+      "state_policy": {"definition": "Addresses governments or national interest ('America', 'sovereign', 'policy')."},
+      "general_public": {"definition": "Addresses people as people (everyday life, ethics, story, humor).", "not_sufficient": "A greeting or thanks to the audience."},
+      "none_unclear": {"definition": "No identifiable addressee (music, transition)."}
+    }
+  },
+  "validation_plan": {
+    "hand_coded": "~60 segments: stratified across five GTC events, over-sampling workforce/claim candidates, plus 15 random non-candidates for a recall check",
+    "agreement": "Cohen's kappa per code, student vs model; disagreements listed in the essay's limits",
+    "robustness": "Re-count excluding demo_video and other_speaker spans"
+  }
+}

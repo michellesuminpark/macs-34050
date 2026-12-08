@@ -1,0 +1,681 @@
+Chapter 1: Introduction
+0:2121 secondshey hey hey
+0:5353 seconds[Music]
+0:5454 secondswelcome
+2:042 minutes, 4 seconds[Music]
+2:102 minutes, 10 seconds[Music] [Music]
+3:083 minutes, 8 seconds[Music] hey
+3:483 minutes, 48 secondshey hey
+3:543 minutes, 54 seconds[Music] [Music]
+3:543 minutes, 54 seconds[Music] [Music]
+3:543 minutes, 54 seconds[Music] hey hey hey [Music]
+4:104 minutes, 10 seconds[Music]
+4:134 minutes, 13 seconds[Music] hey hey hey
+4:224 minutes, 22 seconds[Music]
+4:254 minutes, 25 seconds[Music]  
+4:294 minutes, 29 secondsheat heat
+4:564 minutes, 56 seconds[Music]   happy
+5:015 minutes, 1 second[Music] birthday heat heat
+5:355 minutes, 35 seconds[Music]
+5:455 minutes, 45 seconds[Music]
+5:555 minutes, 55 secondsdoo doo doo doo doo doo  doo doo doo doo doo [Music]  
+6:236 minutes, 23 secondslet me do it
+7:387 minutes, 38 seconds[Music]
+7:397 minutes, 39 secondshey come on
+8:128 minutes, 12 seconds[Music]   heat [Music]
+8:248 minutes, 24 secondsheat heat heat [Music]
+9:029 minutes, 2 seconds[Music]
+9:099 minutes, 9 secondshappy
+9:249 minutes, 24 seconds[Music]
+9:349 minutes, 34 seconds[Music]
+9:439 minutes, 43 seconds[Music]
+9:529 minutes, 52 seconds[Music]
+10:0210 minutes, 2 seconds[Music]  
+10:1210 minutes, 12 secondshey hey hey
+10:1910 minutes, 19 seconds[Music]
+10:3310 minutes, 33 seconds[Music]
+10:4610 minutes, 46 secondsoh hey hey
+10:5310 minutes, 53 secondsyou are
+11:1411 minutes, 14 seconds[Music]
+11:2111 minutes, 21 seconds[Music]
+11:2911 minutes, 29 secondsI'm [Music]
+11:4611 minutes, 46 seconds[Music]
+11:5111 minutes, 51 seconds[Music]
+11:5611 minutes, 56 secondsHey over beh
+12:1112 minutes, 11 seconds[Music] what
+12:3612 minutes, 36 seconds[Music]
+12:3712 minutes, 37 secondshey hey hey one one 1 [Music]
+13:1913 minutes, 19 seconds[Music]
+13:2613 minutes, 26 seconds[Music]
+13:3313 minutes, 33 seconds1.11
+13:3813 minutes, 38 seconds[Music]
+13:5013 minutes, 50 secondshere come
+14:1214 minutes, 12 seconds[Music]
+14:1314 minutes, 13 secondsone one one one one one one
+17:5017 minutes, 50 seconds[Music]
+18:2418 minutes, 24 secondshey hey hey
+18:3018 minutes, 30 seconds[Music]
+18:3118 minutes, 31 seconds[Music]
+18:3218 minutes, 32 seconds[Music]
+18:3218 minutes, 32 seconds[Music]
+18:3318 minutes, 33 secondshey hey hey [Music]
+18:3518 minutes, 35 seconds[Music]
+18:3618 minutes, 36 seconds[Music] i [Music]
+18:3818 minutes, 38 secondslove me
+18:3918 minutes, 39 seconds[Music]
+18:4018 minutes, 40 secondscome on hey
+18:4118 minutes, 41 seconds[Music]
+18:4118 minutes, 41 seconds[Music] hey hey hey
+18:4318 minutes, 43 seconds[Music]
+18:4418 minutes, 44 seconds[Music]
+18:4518 minutes, 45 secondshey hey hey hey hey hey hey hey hey hey hey hey
+19:0019 minutes[Music]  
+19:0119 minutes, 1 secondparty don't get Get yourself
+19:4919 minutes, 49 seconds[Music]
+19:5219 minutes, 52 seconds[Music]
+19:5419 minutes, 54 seconds[Music]
+19:5719 minutes, 57 secondshey down Down down
+20:2120 minutes, 21 secondsdown down down down [Music]
+20:5620 minutes, 56 secondscome on come on [Music]
+21:1321 minutes, 13 seconds[Music]
+21:1821 minutes, 18 seconds[Music]  
+21:2421 minutes, 24 secondsdown down down down down down gabbit jump
+21:3521 minutes, 35 seconds[Music]
+21:4121 minutes, 41 seconds[Music]
+21:4821 minutes, 48 secondsdick dick
+22:1022 minutes, 10 seconds[Music]  
+22:1122 minutes, 11 secondsd [Music] down [Music] d Get [Music]
+22:4822 minutes, 48 secondsdown [Music]  
+22:5822 minutes, 58 secondshey hey hey
+23:2623 minutes, 26 seconds[Music]  
+23:2723 minutes, 27 secondsdown hey [Music]
+23:5523 minutes, 55 secondsBlack yeah
+24:1124 minutes, 11 seconds[Music]
+24:2224 minutes, 22 seconds[Music]
+24:3424 minutes, 34 seconds[Music]  
+24:4724 minutes, 47 secondsyeah yeah [Music]
+25:0825 minutes, 8 secondsyeah
+25:1825 minutes, 18 secondsyeah heat heat
+25:4625 minutes, 46 seconds[Music]
+26:2426 minutes, 24 seconds[Music]
+Chapter 2: Code with Claude kickoff
+27:0227 minutes, 2 secondsokay okay [Music]  
+27:1427 minutes, 14 secondsplease welcome to the stage chief  product officer of Anthropic Mike
+27:1827 minutes, 18 seconds[Applause] [Music] Kger good morning everyone  and welcome to Code with Claude Anthropic's  
+27:3227 minutes, 32 secondsfirst developer conference i'm really happy  to see you all here i'm Mike Kger i am chief   product officer here at Anthropic i just hit my  one-year mark which in AI years is about like  
+27:4327 minutes, 43 secondsthree years um but I'm having a blast um and  before this I co-founded Instagram um and also   an AI powered news app called Artifact which is  where I first started getting exposed to a lot of  
+27:5327 minutes, 53 secondsthese AI technologies i joined Anthropic because  of its founders vision building AI systems that  
+28:0028 minutesare powerful as well as helpful and trustworthy  today that vision includes something immediate  
+28:0628 minutes, 6 secondsand concrete a commitment to empower developers  like yourselves to transform how work gets done  
+28:1228 minutes, 12 secondsand how companies get built this transformation is  about augmenting not replacing human creativity ai  
+28:2028 minutes, 20 secondsagents are changing the way we work and the way  we innovate they're expanding what we can build  
+28:2528 minutes, 25 secondsby removing bottlenecks that have limited human  productivity today you'll hear from our product  
+28:3128 minutes, 31 secondsand engineering leaders as well as some of our  customers about how they're pushing the frontier  
+28:3828 minutes, 38 secondsto give you a sense of what you can expect today  at Code with Claude you can attend three technical  
+28:4228 minutes, 42 secondsdeep dives to transform how you build with  Claude and five sessions from leading players  
+28:4928 minutes, 49 secondsalready using Anthropics platform to reshape  their industries and dedicated office hours and  
+28:5428 minutes, 54 secondsworkshops for hands-on experience but before we  talk about some exciting new API API capabilities  
+29:0029 minutesI have for you I want to invite a guest on stage  please welcome our CEO and co-founder Daario Amade
+Chapter 3: Claude 4 models release
+29:1629 minutes, 16 secondshey everyone uh I'm going to be back in 20  minutes for a fireside so uh I'll be I'll be  
+29:2329 minutes, 23 secondsreally really brief with uh with this appearance  um I'm not one to uh hype things up so I'll just  
+29:3029 minutes, 30 secondssay this without any further fanfare i'm  happy to announce that as of exactly this  
+29:3429 minutes, 34 secondsmoment we're releasing Claude 4 Opus and Claude  4 Sonnet on all of our relevant product services
+29:4729 minutes, 47 secondsnow I know that we haven't had an opus model  in a while so just as a reminder opus is the  
+29:5429 minutes, 54 secondsmost capable and intelligent model and sonnet is  the mid-level model that you all know and love  
+30:0030 minutesand have been using for the last uh approximately  year that's a a good balance between intelligence  
+30:0730 minutes, 7 secondsand efficiency um we tried to design both  of them so that there are there are use   cases and times when it's optimal to use each  one so I will talk very briefly about the two  
+30:1830 minutes, 18 secondsof them and then and then turn it back over to  Mike and then I'll be back for the fireside um  
+30:2330 minutes, 23 secondsuh first let's talk about Opus so it is especially  designed for coding and agentic tasks um it gets  
+30:3130 minutes, 31 secondsstate-of-the-art on Sweetbench Terminal Bench some  other things like like that um uh but I think in  
+30:3830 minutes, 38 secondsmany ways uh as we're often finding with large  models the benchmarks don't fully do justice to it  
+30:4430 minutes, 44 secondsum customers who we've previewed it to have found  that it can do tasks that take humans up to six or  
+30:5230 minutes, 52 secondsseven hours autonomously um uh within Enthropic  I've seen some of our most senior engineers be  
+30:5930 minutes, 59 secondssurprised at how much more productive it has made  them and for the first time actually when I've  
+31:0531 minutes, 5 secondsum you know looked and and seen clawude  written internal summaries documents and  
+31:1231 minutes, 12 secondsuh and and ideas you know in the past the quality  was often good but you could never really quite   mistake it for a human because it always had  that that specific style this was the first  
+31:2231 minutes, 22 secondstime I actually got fooled where I actually get  got back and then you know I just read by the   name really fast and I thought it referred  to someone on the team and I'm like no the  
+31:3031 minutes, 30 secondsname was Claude um uh uh so I you know I think I  think there's a there's a there's a lot in opus  
+31:3731 minutes, 37 secondsum on sonnet um I think this will be for  many people a strict update for uh a a strict  
+31:4431 minutes, 44 secondsimprovement from sonnet 3.7 um at the same cost  and better intelligence many customers are simply  
+31:5031 minutes, 50 secondsuh uh switching directly from one to the other it  actually does just as well as Opus on some of the  
+31:5731 minutes, 57 secondsuh coding benchmarks but I think it's leaner and  more narrowly focused um I think in particular it  
+32:0432 minutes, 4 secondsaddresses some of the uh feedback we got on sonnet  3.7 around overeagerness the tendency to do more  
+32:1132 minutes, 11 secondsthan you asked for which is sort of the opposite  of laziness which was which was an earlier problem   and and some of the some of the reward hacking  issues so many of our customers have been trying  
+32:2132 minutes, 21 secondsit out and view it as a strong upgrade from  3.7 for example um you know cursor cursor here  
+32:2832 minutes, 28 secondshas been uh one of our well-known customers  has been trying it and says saying this is   uh this is a state-of-the-art uh this is this is  this is a state-of-the-art coding model um it's a  
+32:3832 minutes, 38 secondsleapuh forward and complex codebase understanding  and we expect developers will experience uh across  
+32:4432 minutes, 44 secondsthe board capability improvements um someone who  was playing with the model in person one customer   said "What the f is this model?" Um it's really  it's really amazing so um uh I'll I'll leave the  
+32:5532 minutes, 55 secondsdetails to others but um the last thing I'll say  is we are going to continue to improve the Clawude  
+33:0133 minutes, 1 second4 series of models we expect to periodically  release perhaps minor version updates ideally  
+33:0833 minutes, 8 secondseven more frequently than we than we have for um  for uh for for Sonnet so it should be out there   you should be able to try it on basically all  all the surfaces as of now except I think free  
+33:1933 minutes, 19 secondstier has has sonnet uh has sonnet only but all  the other surfaces uh all the API surfaces have  
+33:2433 minutes, 24 secondsboth um so uh really hope you enjoy the  model and I'll turn it back over to Mike
+Chapter 4: New API capabilities
+33:3833 minutes, 38 secondsthank you Dario two new models and you heard it  here first um we'll be seeing Dario again as you   mentioned at the end of our agenda for a Q&A where  I'll get to ask him the questions that are likely  
+33:4733 minutes, 47 secondson your mind uh right now as well i'm personally  very excited for our customers to try both Cloud  
+33:5333 minutes, 53 secondsOpus 4 and Sonet 4 our teams have loved working  with them and we think you will too uh now that  
+33:5933 minutes, 59 secondsDario has shared our big model news I'll talk  more about our detailed API roadmap our goals  
+34:0534 minutes, 5 secondsfor building Cloud 4 were clear from the start  wanted to build powerful AI that safely introduces  
+34:1034 minutes, 10 secondsnew model capabilities continue to advance the  frontier for coding and AI agents and ensure   that cloud becomes your virtual collaborator and  that's exactly what we've delivered with Opus 4  
+34:2034 minutes, 20 secondsand Sonnet 4 like uh Sonnet 37 both Cloud 4 models  are what we call hybrid models that have two modes  
+34:2734 minutes, 27 secondsnear instant responses and extended thinking for  when you need deeper reasoning i've been surprised   at how many customers use the deeper reasoning  even for non-coding and non-math use cases  
+34:3734 minutes, 37 secondsopus 4 is great at understanding your codebase  and planning additions it's extremely effective   uh and accurate with everything from migrations  to code refactorings and it's also the right  
+34:4734 minutes, 47 secondschoice for your most complex agentic workflows if  you found you've hit a wall with other models on   your use case I think you'll be really pleasantly  surprised with what you can do with Opus 4 sonnet  
+34:5734 minutes, 57 seconds4 meanwhile excels at everyday coding tasks  app development uh and pair programming it's   also ideal for high volume use cases it perfectly  balances efficiency with performance think of it  
+35:0835 minutes, 8 secondsas your always on coding partner both models  are live today as Daria mentioned in Cloud   and Claude Code as well as the Enthropic API  Amazon Bedrock and Google Cloud's Vert.ex AI  
+35:1835 minutes, 18 secondsthese models bring critical new capabilities for  building AI agents they can use tools like web   search during their reasoning process which is new  handle multiple tools in parallel and when given  
+35:2835 minutes, 28 secondsaccess to local files it can actually maintain  memory across sessions to build knowledge over   time and I'll talk with Dario a little bit about  that memory feature too later these aren't just  
+35:3735 minutes, 37 secondsincremental improvements they fundamentally change  what's possible for AI agents now I know the term  
+35:4335 minutes, 43 secondsagents gets thrown around a lot these days i have  a personal uh joke which is how many minutes into   a meeting can we make at Anthropic without  saying the word agents i think I made it 17  
+35:5235 minutes, 52 secondsminutes or something uh but today what we're  going to focus on is agents beyond the hype   um I think what's really key is with the right  underlying models and the right underlying  
+36:0136 minutes, 1 secondplatform tools AI agents can actually turn human  imagination into tangible reality at unprecedented  
+36:0736 minutes, 7 secondsscale and that's especially important for startups  and developers like yourselves i've been a founder  
+36:1336 minutes, 13 secondsmyself when I think back to Instagram's early  days our famously small team had to make a  
+36:1836 minutes, 18 secondsbunch of very painful eitheror decisions we either  explore uh adding video to the product or focus on  
+36:2636 minutes, 26 secondsour core creativity either focus on our mobile  app and at first our single mobile app or uh  
+36:3236 minutes, 32 secondsexpand into the web it was all very single track  with AI agents startups now can run experiments  
+36:3936 minutes, 39 secondsin parallel learn from users and build products  faster than ever before which is something I've   heard from many of you all and AI agents can give  you the the founders of startups uh access to the  
+36:4936 minutes, 49 secondskind of strategic thinking that you might get from  a high-powered C CFO i see our CFO in the front   row here or head of product uh while they're still  building towards those key positions yourselves  
+36:5736 minutes, 57 secondsyou're not ready for the make those hires but you  can hire uh Claude for some of those roles for now   this transformation is no longer theoretical  i see it in my role and my work every single  
+Chapter 5: Building AI agents
+37:0737 minutes, 7 secondsday i personally spend a lot of time with Claude  maybe more time with Claude than my significant   other it's fine uh in fact uh soon after I  joined Anthropic um I uh sat down with Amazon's  
+37:1737 minutes, 17 secondsAlexa team and they were eager to see how Claude  might become part of their vision for the future   of voice assistants at first my team planned  on presenting some slides talking points kind  
+37:2737 minutes, 27 secondsof the plan we'd make for any other customer but  in the days leading up to the meeting I had this   like persistent thought why not use Claude itself  to build a hands-on demo i thought it'd make the  
+37:3637 minutes, 36 secondsconversation more interesting and bring to life  the potential of Claude and Alexa functionality   together the challenge was building this demo  without any access to Alexa's actual codebase we  
+37:4837 minutes, 48 secondsneeded to create a prototype of the core Alexa  functionality while also integrating Claude's   capabilities all within a tight oneweek timeline  really a tight one weekend timeline claude was  
+37:5837 minutes, 58 secondsthe only reason we were able to pull this off uh  in such a limited time frame our threeperson team   split between San Francisco and London built a  functional prototype that showed the potential  
+38:0838 minutes, 8 secondsand thanks to Claude the effort was a success i  even got to write some of the code you can take   the engineer out of the engineering CT overall  but you can't take it out of me uh and do a lot  
+38:1638 minutes, 16 secondsof the front end development uh for the project  itself and of course a lot more work went into the   partnership after that first meeting um but Claude  is now one of the models that Amazon is using for  
+38:2638 minutes, 26 secondsAlexa plus uh which launched earlier this year  and is now rolling out and we were able I think   to really show the potential thanks to Claude  i've been watching this evolution towards ai  
+38:3638 minutes, 36 secondsfor years now uh when I first got a demo early  access of GitHub Copilot back in 2021 I called  
+38:4138 minutes, 41 secondsit the single most mind-blowing application of  machine learning I've ever seen back in those days   2020 we called it machine learning instead of AI  that was generations ago but it was really clear  
+38:5038 minutes, 50 secondsthe potential for this early glimpse of Agentic  AI i had an even stronger feeling last summer  
+38:5638 minutes, 56 secondswhen we launched Artifacts i could describe what  I wanted for a mini app or visualization hit send  
+39:0139 minutes, 1 secondgo grab coffee and come back to Claude having  built what I'd imagined and over the following   year it's become clear we're not just building  better tools we're creating genuine collaborators  
+39:1239 minutes, 12 secondsand Anthropic's economic research uh confirms  what I've seen firsthand for the majority of   use cases AI is augmenting people's work instead  of replacing it it's much more about tasks than  
+39:2239 minutes, 22 secondsentire roles and this is similar to the influence  that your best colleagues have the most talented   people you work with don't just execute they  understand your context they learn from experience  
+39:3239 minutes, 32 secondsand they know when to take the initiative versus  when to just check in great AI agents like the   ones you can build on our platform should  excel at three capabilities they should have  
+39:4239 minutes, 42 secondscontextual intelligence understanding you and your  organization's unique context and continuously   learning from experience not just following  instructions but comprehending the why and the  
+39:5239 minutes, 52 secondshow that means models that learn and personalize  over time acquiring not just contextual but also   episodic and organizational memory the way  I always put this to the team is your hundth  
+40:0240 minutes, 2 secondstask with an agent should be much better than your  first just like your hundth day with an employee   should be much better than your first if you're  doing the right things around training second  
+40:1040 minutes, 10 secondslongunning execution handling complex multi-hour  tasks without constant management coordinating  
+40:1740 minutes, 17 secondswith other agents and humans as needed so you  have the context and then you can execute it   over a longer period of time and third genuine  collaboration engaging in meaningful dialogue  
+40:2840 minutes, 28 secondsadapting to your working style and providing  transparent reasoning for their actions the key  
+40:3340 minutes, 33 secondsinsight here is that true agency doesn't mean  uncontrolled action and autonomy doesn't mean  
+40:3940 minutes, 39 secondsuh just yoloing it it means intelligent autonomy  balanced with clear checkpoints maintaining human  
+40:4440 minutes, 44 secondsoversight for critical decisions while delegating  the smaller decisions that usually consume so much   of our time now let's talk about those  capabilities we're announcing to serve  
+Chapter 6: Code execution tool
+40:5440 minutes, 54 secondsthose three needs we'll start with our new code  execution tool which is available on the anthropic   API today the code execution tool gives Claude  an environment where it can run code enabling  
+41:0441 minutes, 4 secondsit to act as a data analyst that can transform  raw data into visual insights claude doesn't  
+41:1041 minutes, 10 secondsjust write code anymore now it can execute it it  sees the results and it can iteratively refine the  
+41:1541 minutes, 15 secondsresults and the code to better highlight patterns  in your data here uh we'll show Claude analyzing  
+41:2141 minutes, 21 secondssales data to see how a specific type of product  is performing claude can load your data set clean  
+41:2841 minutes, 28 secondsit generate exploratory charts and drill down into  anomalies all in real time as someone who started   their career as a data visualization analyst this  resonates a bunch with me and the code execution  
+41:3841 minutes, 38 secondstool is even more powerful when combined with  the intelligence of the cloud for models this   is what we mean by agency the ability to take  a complex task and see it through to completion  
+41:4941 minutes, 49 secondsthese are the first models capable of handling  hours of tasks saving you half maybe even full   days when you work alongside them and not just  writing code snippets but refactoring entire  
+41:5941 minutes, 59 secondscode bases or implementing complex features  from scratch to give you a sense of the kind   of progress that we're seeing back in the day when  I started you could delegate maybe minutes of work  
+42:0842 minutes, 8 secondsto Cloud3 cloud3 meanwhile could work autonomously  for about 45 minutes without losing its thread  
+42:1542 minutes, 15 secondsand now we're breaking into hours of work that  Claude can take on autonomously as you saw  
+42:2042 minutes, 20 secondsearlier Rocketin mentioned that they ran Claude  independently for an incredible seven hours with   sustained performance it can do it without losing  the thread especially as it's able to manage its  
+Chapter 7: Claude Code general access
+42:3042 minutes, 30 secondsmemory and its own to-do list we've already  integrated this power where you work hopefully   you're all familiar with Cloud Code our agentic  coding tool that we launched in research preview a  
+42:4042 minutes, 40 secondsfew months ago we're moving cloud code to general  access today this actually started as an internal  
+42:4542 minutes, 45 secondsexploratory project by Boris one of our tech leads  this is his announcement post who wanted Claude to   help them code directly in the terminal um very  early we still called it Claude CLI internally i  
+42:5542 minutes, 55 secondsthink some of our best innovations like artifacts  and cloud code have really come from this kind   of bottoms up experimentation it's part of the  culture we try to foster at anthropic within just  
+43:0443 minutes, 4 secondstwo days of launching it internally our usage  chart went vertical people talk about product   market fit we really often talk about product  anthropic fit like are people internally dog  
+43:1343 minutes, 13 secondsfooding are they using it today most anthropic  employees rely on it for everything from routine   coding to large-scale migrations i've watched some  of our most advanced coders run multiple copies  
+43:2343 minutes, 23 secondsof cloud code across multiple terminal windows  they're moving from just being engineers to being   managers of several autonomous agents tackling  everything from simple coding tasks to complex  
+43:3343 minutes, 33 secondsfull stack development projects across multiple  code bases i realized I was using cloud code and   I would run one in our front-end repo and one  in our backend repo and one of our cloud code  
+43:4143 minutes, 41 secondsengineers is like you're doing it wrong just run  it in the root cloud can figure out where it's   going to be able to do it across all of them and  it does it beautifully and that's that's changed  
+43:4843 minutes, 48 secondshow I've used it already the vast majority of  of anthropic developers use cloud code daily   to give you a sense of the impact it's had on our  team it's shortened our technical onboarding time  
+43:5843 minutes, 58 secondsuh to get engineers up to speed from two to three  weeks to two to three days i've really seen it how   it can help you build an understanding of the  codebase especially a large monolith like ours  
+44:0644 minutes, 6 secondsvery rapidly as it's fantastic at navigating code  and today we're bringing cloud code capabilities  
+44:1244 minutes, 12 secondsdirectly into VS Code and Jet Brains with full  diff views and agentic workflow management built  
+44:1844 minutes, 18 secondsinto the editors and we're also introducing  the Cloud Code SDK so you can build your own  
+44:2344 minutes, 23 secondsapplications on top of the same core agent as  Cloud Code as an example of the possibilities  
+44:2944 minutes, 29 secondsof the SDK you can now run Claude code in GitHub  you can tag Claude in a GitHub pull request or an  
+44:3544 minutes, 35 secondsissue and it will respond to reviewer uh feedback  modified code or implement test coverage we're  
+44:4244 minutes, 42 secondsalso focused on what we call closing the loop  so Cloud Code is now helping build itself and it   demonstrates the power of self-improvement as it  speeds up its own development it's incredible how  
+44:5244 minutes, 52 secondsCloud Code empowers developers like yourselves to  get more done i think back to when I was building   Instagram our team was between two and six  engineers you know before we got acquired  
+45:0145 minutes, 1 secondand we were supporting two mobile platforms we  would have been able to produce prototypes in   days and not weeks if we had agentic coding  products like this we've talked a lot about  
+45:1045 minutes, 10 secondsbuilding performant reliable agents now agency  without responsibility is dangerous especially   when you're talking about something that's  self-improving like our cloud code uh product  
+Chapter 8: Safety and interpretability
+45:1945 minutes, 19 secondsand even more so in enterprise settings with  stringent security and compliance requirements  
+45:2545 minutes, 25 secondsi think widespread adoption of agents will require  improving model discernment and judgment around  
+45:3145 minutes, 31 secondsconfidentiality decision-making and coordination  so our models are already good at this but we'll   continue to improve making sure that they know  what's confidential they know what to reveal  
+45:3945 minutes, 39 secondsum and that you can trust them in a production  setting that's why every feature that we build   around our models incorporates what we call  architectural safety checkpoints and controls  
+45:5045 minutes, 50 secondsnot just cart blanch agents pausing on major  decisions while users can define which actions  
+45:5645 minutes, 56 secondsneed human approvals which we've also built into  the model context protocol they're robust against  
+46:0146 minutes, 1 secondexploitation we test them we battle test them you  know uh a lot around things like prompt injection  
+46:0746 minutes, 7 secondsand they're also transparent by design with  clear feedback loops and observable behavior   when you trust your agents to act autonomously  you're free to focus on in innovation instead of  
+46:1746 minutes, 17 secondsmitigation another area we've invested heavily in  is interpretability the science of understanding  
+46:2346 minutes, 23 secondsexactly what's going on inside the minds of AI  models dario recently wrote about the urgency of   understanding how our AI systems actually work if  you read his essay the urgency of interpretability  
+Chapter 9: Research to product pipeline
+46:3346 minutes, 33 secondswhat he calls the race between model intelligence  and interpretability effectively we want to be   able to give our AI an MRI to see what what  it's thinking about and spot any potential  
+46:4346 minutes, 43 secondsproblems like deception so we can steer it in  the right direction when I joined Enthropic I   was excited about how our research pipeline could  directly fuel our products take Golden Gate Claude  
+46:5346 minutes, 53 secondsi pushed the ship that's in our second my second  week at Enthropic because it didn't feel like it   was just a good research paper it would make a  fantastic demo a visceral demonstration of how  
+47:0147 minutes, 1 secondinterpretability works in action when we amplified  the golden gate bridge feature inside the   uh uh clawed neural network we saw that suddenly  we could see what it means to manipulate the  
+47:1147 minutes, 11 secondsinner workings of AI and in this case make  it deeply obsessed with our favorite bridge   uh the techniques that we used to create Golden  Gate Claude could in the future help us reduce  
+47:2047 minutes, 20 secondsuh model harmful model behaviors or improve model  performance for specific domains and as we start  
+47:2647 minutes, 26 secondsemploying virtual collaborators around companies  my hope is that we can lean on techniques like   interpretability and auditability to be a  cornerstone of their work so we can figure  
+47:3547 minutes, 35 secondsout what they're doing at scale these are the  kinds of breakthroughs that that are going to  
+47:4047 minutes, 40 secondshelp us transform abstract research into tangible  product capabilities as you saw earlier we're now  
+47:4747 minutes, 47 secondsat the point where AI models can handle hours of  autonomous work and that's a capability that's   doubling every several months but raw model  capability alone isn't enough to unlock these  
+47:5747 minutes, 57 secondsmulti-hour workflows in practice agents also need  access to real world information a connection to  
+48:0248 minutes, 2 secondsyour existing systems and costefficient scaling  that's why we're launching four interconnected  
+48:0848 minutes, 8 secondscapabilities to help power agents with context  and help them scale so first off starting today  
+48:1448 minutes, 14 secondsyou can now connect the model context protocol  directly through our API mcp is already being used  
+48:1948 minutes, 19 secondsby Microsoft Google OpenAI Block Atlassian Zapier  Linear and many more this was the dream list when  
+Chapter 10: Platform interconnectedness
+48:2648 minutes, 26 secondswe started creating the MCP protocol and we open  sourced it this was the dream list like maybe one   day we'll get these companies to adopt it it's  less than a year and they they've all um come  
+48:3448 minutes, 34 secondson board mcp acts as the universal translator  and connector for AI agents enabling seamless  
+48:4048 minutes, 40 secondsconnection to your existing system without needing  to write a custom bespoke integration every single   time this lays the foundation of what could  become the agent economy where specialized  
+48:5048 minutes, 50 secondsagents have access to the data and tools they  need to tackle complex challenges second web  
+48:5748 minutes, 57 secondssearch gives Claude real-time access to current  information this is intelligent data augmentation  
+49:0349 minutes, 3 secondsthat allows Claude to reason about current events  market trends and emerging emerging technologies  
+49:0949 minutes, 9 secondsit's really powerful in combination with the MCP  feature as well you can imagine searching across   an internal knowledge source making some uh new  uh insights and then going off and searching the  
+49:1749 minutes, 17 secondsweb to contextualize them third the files API  is available today in the API to streamline how  
+49:2449 minutes, 24 secondsdevelopers access and store documents simplifying  development workflows we're also releasing a   cookbook to help developers build that memory  functionality that I mentioned directly into  
+49:3349 minutes, 33 secondstheir applications these new cloud for models  have shown significant improvement in what we   call self-managed memory so you'll find that this  works surprisingly well and it can be achieved  
+49:4249 minutes, 42 secondswith very little additional overhead by using  the files API as we demonstrate in that cookbook   you'll see claude both read and write to these  memory files and maintain contact context over  
+49:5149 minutes, 51 secondstime last power needs to be practical and scalable  we want to ensure that we can grow with you from  
+49:5849 minutes, 58 secondsprototype to production to millions of users  so that you're able to control cost and improve   efficiency we want cloud to work for you as you  succeed and reach massive scale that's why prompt  
+50:0850 minutes, 8 secondscaching was our most requested feature one of  our most popular API features with prompt caching   customers can provide Claude with more context  uh and background knowledge and example outputs  
+50:1850 minutes, 18 secondsreducing costs by up to 90% and latency by up to  85% for long prompts now every customer I talked  
+50:2550 minutes, 25 secondsto had one very clear request on prompt caching  that we're delivering today which is a longer time   deliver TTL so in addition to the five minute TTL  we had out of the box with prompt caching today  
+50:3450 minutes, 34 secondswe're launching a premium 1hour TTL which is a  12x improvement that dramatically reduces cost for  
+50:3950 minutes, 39 secondslongrunning agent workflows this infrastructure  makes agent applications viable at scale so these  
+50:4750 minutes, 47 secondscapabilities all compound when we think about  building features into the API we don't think   about them as one-off we think about how do they  complement each other how do they form a cohesive  
+50:5450 minutes, 54 secondsstory claude can now execute code understand your  systems access current information on the web   creating the foundation for agents that operate  with full context even for longunning tasks and  
+51:0551 minutes, 5 secondsit can use the files API to maintain memory and  context during that entire execution everything  
+51:1151 minutes, 11 secondsyou've seen this morning is just the beginning  our road map continues to build on three pillars   the first is industry-leading agentic tools and  applications so you can use cloud autonomously to  
+Chapter 11: Roadmap summary
+51:2151 minutes, 21 secondshandle hours of work knowing it can use the code  environment uh code execution tool to execute code  
+51:2651 minutes, 26 secondsin its own environment cloud code is now generally  available integrating with VS Code and Jetrain so  
+51:3251 minutes, 32 secondsyou can use the extensive SDKs to build your own  custom workflows including inside GitHub we'll  
+51:3851 minutes, 38 secondscontinue to push on integrating more context in  the API our updates today allow you to bring the   bring this context via the model context protocol  as well as build on real real-time updates from  
+51:4851 minutes, 48 secondsthe web and execute uh complex workflows across  any data source and across anything in the API via  
+51:5451 minutes, 54 secondsMCP and finally efficient scaling as of today you  can use expanded 1hour prompt caching to optimize  
+52:0152 minutes, 1 secondperformance and cost at scale each advancement  builds on what we've discussed today with Cloud  
+52:0752 minutes, 7 seconds4 as the foundation Opus 4 for your most complex  uh agentic workflows Sonnet 4 as your daily driver  
+52:1452 minutes, 14 secondsfor everyday intelligence we're enabling a new  class of applications code execution expands the  
+52:1952 minutes, 19 secondshours of work that cloud can do mcp expands the  comprehensive information that cloud can retrieve  
+52:2552 minutes, 25 secondsand our platform updates ensure our models become  increasingly efficient for every dollar spent  
+52:3152 minutes, 31 secondswe're actively learning from developers like  yourselves uh to how you use these tools so please   keep the feedback coming i love API feedback if  you don't know this about me like absolutely like  
+52:4152 minutes, 41 secondsping me uh I love hearing the feedback and how we  can continue to improve the API for developers or   yourselves and MCP is a perfect example of this  it started as an internal idea and then began and  
+52:5052 minutes, 50 secondsgraduated to community experimentation and now  it's a core platform feature if you watch the   Microsoft Build keynote they're building MCP into  so much of their uh of their real infrastructure  
+52:5952 minutes, 59 secondsas well we want to create an ecosystem of AI  agents where we have the feedback loops to make  
+53:0453 minutes, 4 secondsthem actually useful for you today we stand at a  major threshold our latest models combined with  
+53:1153 minutes, 11 secondsall the latest tools that we've released are  giving the seeds of a new era the future isn't   about AI doing human work it's about AI helping  humans do superhuman work and I'm really excited  
+Chapter 12: Claude Code demonstration
+53:2153 minutes, 21 secondsto build this vision together with you and I  can't wait to see the kinds of applications it   powers for all of your companies and to show you  what's possible I'm next going to hand the mic  
+53:3053 minutes, 30 secondsto Catwoo from our product team to demonstrate  how accessing our new models inside Cloud Code   transforms your development workflows helping  you ship complex multi-day tasks in a single  
+53:4053 minutes, 40 secondsconversation welcome again to Code with Claude and  thanks again hope you enjoy the rest of your day
+53:5653 minutes, 56 secondshi everyone I'm Cat Woo product manager for  Cloud Code as Mike mentioned we recently  
+54:0354 minutes, 3 secondslaunched Cloud Code our agent coding  tool in research preview claude Code  
+54:0954 minutes, 9 secondsgives developers direct access to the  raw power of Enthropics models right  
+54:1554 minutes, 15 secondswhere they work in their terminals  as of today quad code is generally
+54:2154 minutes, 21 secondsavailable throughout computing history  we've continually moved to higher levels  
+Chapter 13: SDK and GitHub integration
+54:3354 minutes, 33 secondsof abstraction from machine code to assembly  to highlevel languages with cloud code and  
+54:4254 minutes, 42 secondsincreasingly agentic models we're  witnessing another step forward  
+54:4854 minutes, 48 secondsdevelopers are shifting from asking for  specific functions to describing entire  
+54:5454 minutes, 54 secondsfeatures guiding AI and changing how software  is built today we're bringing the new Claude 4  
+55:0355 minutes, 3 secondsmodels to Claude Code making it an even  more powerful and capable coding agent
+55:1655 minutes, 16 secondsand on top of new models we're releasing several  new features in Cloud Code focused on making it  
+55:2255 minutes, 22 secondsa more versatile coding agent across your whole  dev life cycle first Quad Code now integrates with  
+55:3155 minutes, 31 secondsVS Code and Jet Brains bringing it to familiar  interfaces for millions of developers as Cloud  
+55:4055 minutes, 40 secondsCode works you can now see its proposed changes  in line in your editor we're also releasing the  
+55:4955 minutes, 49 secondsQuad Code SDK which allows developers to use Quad  Code as a building block in your applications  
+55:5755 minutes, 57 secondsand workflows the possibilities are endless  with the SDK to showcase these possibilities  
+56:0656 minutes, 6 secondswe're releasing an open-source example of the  SDK in action with Claude Code in GitHub you  
+56:1456 minutes, 14 secondscan tag Claude directly on poll requests and  issues in GitHub and Cloud Code will respond  
+56:2156 minutes, 21 secondsto reviewer feedback fix CI errors and add new  functionality with these additions Cloud Code  
+56:3056 minutes, 30 secondsnow works everywhere you do acting as a virtual  teammate across all surfaces in the terminal for  
+56:3856 minutes, 38 secondsdeep development work in remote environments  like GitHub for automated workflows built on  
+56:4456 minutes, 44 secondsthe SDK and in the IDE for seamless review  all in Quad Code is a versatile coding agent  
+56:5356 minutes, 53 secondsfor accelerating development wherever you are  whether you're working directly with cloud code  
+Chapter 14: The Excalidraw demo
+56:5856 minutes, 58 secondsinteractively or using it asynchronously great  my favorite part let's see what these updates  
+57:0757 minutes, 7 secondslook like in a demo i'm going to show Quad Code  tackling a real dev task in a product that many  
+57:1457 minutes, 14 secondsof you are familiar with we'll use Excaladrol an  open- source whiteboarding tool and ask Quad Code  
+57:2157 minutes, 21 secondsto implement one of their most requested features  adding a table component how many of you have  
+57:2857 minutes, 28 secondsgotten that feature request that's been on your  backlog for ages that you know your users would  
+57:3457 minutes, 34 secondslove but you just haven't had the time to build  this is the kind of task that we can handle much  
+57:4057 minutes, 40 secondsfaster with cloud code normally for a task like  this I would set call to work make some coffee  
+57:4757 minutes, 47 secondscatch up on email and Slack and come back when  the outputs are ready but I only have 10 minutes  
+57:5257 minutes, 52 secondswith you all today so let's show a sped up but  real workflow here's the Excal repo open in VS  
+58:0158 minutes, 1 secondCode let's write a prompt to tell Cloud Code  our requirements we'll ask Quad Code to add a  
+58:0758 minutes, 7 secondstable component that supports custom dimensions  drag to resize and all of Excal's other styling  
+58:1558 minutes, 15 secondsoptions here's where it gets exciting quad  Code will first create a to-do list for how  
+58:2258 minutes, 22 secondsit'll approach the entire problem then we can see  that Quad Code will start to explore the codebase  
+58:3158 minutes, 31 secondsstarting with the file that we already have open  for context the best part of the ID integration  
+58:3958 minutes, 39 secondsis the ability to see diffs in line in the  editor this way you can see the surrounding  
+58:4558 minutes, 45 secondscode for more context so you can accept changes  with confidence or give quad code feedback  
+58:5358 minutes, 53 secondswe can approve each edit as Cloud Code works or  we can let Quad Code continue making edits with  
+59:0159 minutes, 1 secondauto accept mode letting us balance visibility and  control in this demo we gave Quad Code the ability  
+59:0959 minutes, 9 secondsto make edits run lint and tests and make PRs so  Quad Code worked for 90 minutes on this task i  
+59:1959 minutes, 19 secondswish I could show you the whole thing but we need  to speed things up what you're seeing is actual  
+59:2459 minutes, 24 secondsunedited output from quad code an hour and a half  later and it's done it added table functionality  
+59:3559 minutes, 35 secondswrote tests to validate the change and iterated  until lint and test passed this normally required  
+59:4259 minutes, 42 secondsus to understand the codebase architecture and  how every single other tool was implemented  
+59:5059 minutes, 50 secondsin this case cloud code is literally doing  hours of work for us pretty impressive right
+59:5859 minutes, 58 secondsnow now let's run Excal locally and  just make sure the feature works as  
+1:00:071 hour, 7 secondswe expect let's check that we have a fully  functional table component by making a three  
+1:00:131 hour, 13 secondsrow by three column table great we can  reposition the table we can drag to  
+1:00:191 hour, 19 secondsresize we can change the border pattern and  color and we can add text to cells this also  
+1:00:281 hour, 28 secondsintegrates with Excal's existing UI all of  this was done with one prompt in Cloud Code
+1:00:461 hour, 46 seconds[Applause]   next we'll ask Cloud Code to use the GitHub  CLI to create a pull request for this branch  
+1:00:571 hour, 57 secondscool let's click in now we have our pull  request this is where the Quad Code SDK shines  
+1:01:061 hour, 1 minute, 6 secondsit lets us build custom workflows on top of cloud  code including through GitHub actions for this PR  
+1:01:141 hour, 1 minute, 14 secondsI'd like to update the docs instead of going back  to the IDE we can just tag at Claude and ask it to  
+1:01:221 hour, 1 minute, 22 secondsupdate our documentation for us behind the scenes  this triggers a GitHub action that runs Cloud Code  
+1:01:311 hour, 1 minute, 31 secondsclaude comments on the PR as it works and it'll  it'll make a commit for us when it's done you can  
+1:01:381 hour, 1 minute, 38 secondsalso tag at Quad on a GitHub issue and I'll also  make a PR for you there with this feature Quad  
+1:01:461 hour, 1 minute, 46 secondsCode meets users on even more surfaces where  they're already working devs no longer need  
+1:01:521 hour, 1 minute, 52 secondsto context switch in their local environment and  you can even kick off runs on the go this is all  
+1:01:591 hour, 1 minute, 59 secondsbuilt on the Cloud Code SDK beyond powering GitHub  actions we've seen customers do incredible things  
+1:02:061 hour, 2 minutes, 6 secondswith the SDK including running many Quad codes in  parallel to fix flaky tests increase test coverage  
+1:02:151 hour, 2 minutes, 15 secondsand even do on call triage cool it looks like  the action is done running and we can see Quad  
+1:02:231 hour, 2 minutes, 23 secondsCode updating its comments to let us know what it  did let's click into the commit and see cloud's
+1:02:291 hour, 2 minutes, 29 secondschanges it updated the documentation for us in  our PR and committed it without us having to do a
+1:02:391 hour, 2 minutes, 39 secondsthing in just 10 minutes you've seen quad code  tackle a complex tasks that would have taken  
+1:02:501 hour, 2 minutes, 50 secondsdays to implement manually writing hundreds of  lines of code integrating seamlessly with Excal's  
+1:02:581 hour, 2 minutes, 58 secondsexisting features and doing hours of work for us  all of this is available to you today quad code  
+1:03:071 hour, 3 minutes, 7 secondsin GitHub actions powered by our SDK is available  in beta and you can install it by running a simple  
+1:03:141 hour, 3 minutes, 14 secondscommand on the screen within quad the VS code  and Jetrains IDE extensions are also live in beta  
+1:03:231 hour, 3 minutes, 23 secondsjust run quad from your IDE to install  last but not least our latest models  
+1:03:301 hour, 3 minutes, 30 secondsQuad Opus 4 and Claude Sonnet 4  are available to Cloud Code users
+1:03:361 hour, 3 minutes, 36 secondstoday quad code shows what's possible when  AI can truly understand and work with code  
+1:03:521 hour, 3 minutes, 52 secondsto build powerful agents whether coding  assistants or applications in any domain  
+1:03:581 hour, 3 minutes, 58 secondsyou need more than just intelligent models  you need the right platform please welcome  
+Chapter 15: API platform toolkit
+1:04:041 hour, 4 minutes, 4 secondsMichael Gersonenhober who will show  you exactly how we're making that
+1:04:081 hour, 4 minutes, 8 secondspossible thanks so much Cat and good morning  everybody thank you so much for being here  
+1:04:201 hour, 4 minutes, 20 secondsi'm Michael Gersonenhopper head  of product for the API platform at
+1:04:231 hour, 4 minutes, 23 secondsEnthropic how many people here use AI generated  code already to write their applications yeah  
+1:04:341 hour, 4 minutes, 34 secondsand how many of those are using AI at their core  feature delivery like everybody here that's what  
+1:04:411 hour, 4 minutes, 41 secondsI thought most applications in the world will  be built by people already trying to solve the   world's problems whether you pass Ble Code  whiteboard interviews or getting started  
+1:04:511 hour, 4 minutes, 51 secondswith Vibes we're all software engineers now but  writing code is just the start you need to more  
+1:04:581 hour, 4 minutes, 58 secondsquickly build stable secure and maintainable  AI applications and that's why we built the  
+1:05:061 hour, 5 minutes, 6 secondsanthropic platform a complete toolkit designed  for building state-of-the-art AI applications  
+1:05:121 hour, 5 minutes, 12 secondsand agents our platform is already powering  most of the world's AI delivery in every  
+1:05:181 hour, 5 minutes, 18 secondsdomain in finance Turboax helps millions of  customers confidently file taxes with federal  
+1:05:261 hour, 5 minutes, 26 secondstax explainers in healthcare Novo Nordisk is  using Claude to draft clinical study reports in  
+1:05:331 hour, 5 minutes, 33 secondsless than 10 minutes instead of 15 weeks and the  world's best coding assistants run on our platform  
+1:05:411 hour, 5 minutes, 41 secondseach of these companies took Claude's intelligence  and turned it into something uniquely valuable for  
+1:05:461 hour, 5 minutes, 46 secondstheir users at its foundation our platform  provides reliable access to Claude through  
+1:05:531 hour, 5 minutes, 53 secondsour model inference service which includes  the messages API and essential tools like   prompt caching to optimize performance  and costs over 50% of all input tokens  
+1:06:041 hour, 6 minutes, 4 secondsare cached on the platform doubling the  effective context window for our models   notion can put vast amounts of your documents in  the context window but maintain snappy real-time  
+1:06:151 hour, 6 minutes, 15 secondsexecution this lets them adopt your voice  for creative writing and virtually eliminate  
+1:06:201 hour, 6 minutes, 20 secondshallucination starting today we're extending  the cash time to live from 5 minutes to 1 hour
+1:06:321 hour, 6 minutes, 32 secondsyour agents can now maintain complex context  across the entire user session without breaking  
+1:06:381 hour, 6 minutes, 38 secondsthe bank but that's just a foundation to build  powerful agents our platform provides powerful  
+1:06:441 hour, 6 minutes, 44 secondsbuilding blocks as Mike shared we're releasing  two new capabilities the files API and a code  
+1:06:531 hour, 6 minutes, 53 secondsexecution tool just like you and me there are some  problems that are easier to solve by writing a  
+1:06:591 hour, 6 minutes, 59 secondsscript our platform lets your agents write their  own code in production just like you would these  
+1:07:061 hour, 7 minutes, 6 secondsnew features join existing components like web  search for real-time information and citations  
+1:07:141 hour, 7 minutes, 14 secondsfor grounding responses in source documents when  Thompson Reuters provides analysis to attorneys  
+1:07:211 hour, 7 minutes, 21 secondsin co-consel it's critical that they ground this  in their legal research in case law not in the  
+1:07:261 hour, 7 minutes, 26 secondsmodels training data our platform also connects  your agents and your data and businesses business  
+1:07:341 hour, 7 minutes, 34 secondssystems through model context protocol mcp has  taken off within our developer ecosystem with  
+1:07:401 hour, 7 minutes, 40 secondsover 3,000 integrations built by the community  whether your agent is accessing application  
+1:07:501 hour, 7 minutes, 50 secondserrors with Sentry triggering Zapier workflows  or creating Asana tasks the MCP connector enables  
+1:07:581 hour, 7 minutes, 58 secondsthe model to interact with any tool data or app  your task requires and today the platform makes  
+1:08:061 hour, 8 minutes, 6 secondsit even easier by handling all the technical  complexity of tool and API calling for you  
+1:08:131 hour, 8 minutes, 13 secondsone thing that I want to emphasize about the  platform is the composability of the APIs they're   building blocks that work together as well as they  work apart helping to solve unique problems that  
+1:08:221 hour, 8 minutes, 22 secondscan't be coerced into a cookie cutter shape think  of Cloud as the architect and general contractor  
+1:08:281 hour, 8 minutes, 28 secondsfor your agent it doesn't execute predefined  sequences or stack components randomly instead it  
+1:08:341 hour, 8 minutes, 34 secondsintelligently determines which materials you need  in what order and how they fit together to create  
+1:08:401 hour, 8 minutes, 40 secondssomething far more powerful than any individual  element let me show you what I mean when you build  
+1:08:461 hour, 8 minutes, 46 secondsan agent for complex financial analysis Claude  intelligently assesses the task and orchestrates  
+1:08:511 hour, 8 minutes, 51 secondsthe right tools using MCP to access financial  data spinning up code execution for statistical  
+1:08:591 hour, 8 minutes, 59 secondsanalysis searching the web for real-time market  data and grounding insights with citations for  
+1:09:061 hour, 9 minutes, 6 secondsaccuracy and compliance iterating and refining  based on results no hard-coded workflow no  
+1:09:131 hour, 9 minutes, 13 secondsbrittle scripts just intelligent orchestration  that allows you to build powerful agent and is  
+1:09:181 hour, 9 minutes, 18 secondsseamless and seamlessly adopt new capabilities  as our researcher research brings them to life  
+1:09:251 hour, 9 minutes, 25 secondswe understand that prompt quality can make or  break an AI application which is why we created   dev tools like the prompt improver and evaluations  along with new observability features that help  
+1:09:351 hour, 9 minutes, 35 secondsyou get to production and scale faster today  we're already helping developers build faster  
+1:09:411 hour, 9 minutes, 41 secondswith resources like cookbooks and guides that show  you how to implement features like memory into  
+1:09:461 hour, 9 minutes, 46 secondsyour applications in the future we'll adapt these  for programmatic access and host them directly on  
+1:09:521 hour, 9 minutes, 52 secondsthe platform so you can build even more powerful  agents that can research and remember on their own  
+1:09:581 hour, 9 minutes, 58 secondsin production everything we've built centers  on one goal helping you ship better AI faster  
+1:10:061 hour, 10 minutes, 6 secondsthe anthropic platform isn't just tools it's  your path to building industryleading agents so  
+1:10:121 hour, 10 minutes, 12 secondsthank you all for being here today with me at at  Code with Claude i'll be on the floor the rest of   the conference but it's my privilege to welcome  Mario Rodriguez from GitHub to show you exactly  
+Chapter 16: GitHub partnership update
+1:10:211 hour, 10 minutes, 21 secondswhat this looks like in production [Applause]  [Music] thank you thank you Michael and I am here  
+1:10:331 hour, 10 minutes, 33 secondsum thrilled to be with you all we at GitHub are  incredibly excited to be part of this energy and  
+1:10:401 hour, 10 minutes, 40 secondsinnovation and to share more about our deepening  partnership with Anthropic um this amazing team  
+1:10:471 hour, 10 minutes, 47 secondseverything GitHub does is anchor on two core  beliefs right number one is giving developers  
+1:10:521 hour, 10 minutes, 52 secondschoice and number two is giving them the best  developer experience at GitHub Universe last  
+1:10:591 hour, 10 minutes, 59 secondsyear we kicked off the relationship with Anthropic  we announced Cloud Sonet 3.5 support in VS Code  
+1:11:071 hour, 11 minutes, 7 secondsand also in our conversational experiences and we  did this because we share fundamental belief with  
+1:11:141 hour, 11 minutes, 14 secondsAnthropic that AI can be a powerful force and a  force multiplier for developers augmenting their  
+1:11:211 hour, 11 minutes, 21 secondscapabilities not replacing augmenting their  capabilities and freeing them up to focus on   what they do best which is imagination and  creativity are of being a software developer  
+1:11:311 hour, 11 minutes, 31 secondsis being a whizzer since we haven't expanded  since then we have expanded the partnership  
+1:11:361 hour, 11 minutes, 36 secondsand experiences across VS Code Github.com and  our mobile app just to mention a few and today  
+1:11:471 hour, 11 minutes, 47 secondsI am delighted to announce that GitHub copilot  supports Cloud Sonet 4 and Opus 4 available right  
+1:11:531 hour, 11 minutes, 53 secondsnow we just pulled the trigger right when Dario  announced it and every one of those services
+1:12:051 hour, 12 minutes, 5 secondsThat is what SIM shipping is all about let  me tell you it's really hard to do i don't   know if you've done it with every application  that you have done but it's incredibly hard to  
+1:12:141 hour, 12 minutes, 14 secondsdo so thanks to all of the teams that make  that happen now as you all surely know the  
+1:12:201 hour, 12 minutes, 20 secondsfuture of code is what agent an agent mode  in VS Code is our autonomous perprogrammer  
+1:12:271 hour, 12 minutes, 27 secondsthat can perform multi-step coding tasks based  on your natural language commands we've seen  
+1:12:341 hour, 12 minutes, 34 secondsfirsthand how having cloud's intelligence  directly within the editor truly helps  
+1:12:391 hour, 12 minutes, 39 secondsdevelopers understand complex code bases um  get faster code to production and increase  
+1:12:451 hour, 12 minutes, 45 secondstheir productivity without ever leaving the  environment they already know love and trust  
+1:12:521 hour, 12 minutes, 52 secondsbut even that right even that is singlethreaded  and in my opinion the future is multi-threaded you  
+1:13:001 hour, 13 minutesthink about it you're in your editor it becomes a  waiting room you're you're going faster but it's  
+1:13:051 hour, 13 minutes, 5 secondsstill a waiting room and that's why on Monday  we took one step further and announces GitHub's  
+1:13:121 hour, 13 minutes, 12 secondscopilot coding agent now our coding agents this  are autonomous asynchronous peer programmer not  
+1:13:201 hour, 13 minutes, 20 secondspair anymore now it's your peer programmer  embedded directly into GitHub copilo's coding  
+1:13:271 hour, 13 minutes, 27 secondsagent is currently powered by you probably guessed  it cloud sonnet uh and you know the reason we  
+1:13:341 hour, 13 minutes, 34 secondschose that was very clear to me so let me just  walk you through three things that made that   decision possible number one our evaluation showed  that cloud demonstrated three main strengths right  
+1:13:461 hour, 13 minutes, 46 secondsstrong software engineering and coding knowledge  powerful problem solving and that's very important  
+1:13:521 hour, 13 minutes, 52 secondsbecause sometimes you have to go and look at  the code and find the right place to make that  
+1:13:571 hour, 13 minutes, 57 secondsedit and then number three excellent instruction  following and specifically when thinking about  
+1:14:041 hour, 14 minutes, 4 secondstools and MCP so when you're building for ejected  coding dealing with these things and large code  
+1:14:101 hour, 14 minutes, 10 secondsbases and system prompts you also need something  else which is caching right and that prom caching  
+1:14:171 hour, 14 minutes, 17 secondsbless you that prom caching support we get from  the anthropic API let us build these experiences  
+1:14:241 hour, 14 minutes, 24 secondsin a most cost effective way every token counts  and every token counts also on the price side so  
+1:14:311 hour, 14 minutes, 31 secondsthe more we save those the better experience we  could provide our customers now on top of that   cloud was already the most frequently selected  model in agent mode so once we put all of those  
+1:14:401 hour, 14 minutes, 40 secondsthings together it was very clear to us that  cloud set was the right model choice for agent  
+1:14:461 hour, 14 minutes, 46 secondscoding in GitHub scenarios now with cloud set  4 we seen improvement in all of these areas not  
+1:14:541 hour, 14 minutes, 54 secondsjust aggregate benchmarks like sweet benchmarks  but more importantly on our real world evaluation  
+1:14:591 hour, 14 minutes, 59 secondssuites as well now our collaboration goes deeper  than this right it's not just about integrating  
+1:15:061 hour, 15 minutes, 6 secondsmodels directly we've been working closely with  Anthropic to officially adopt and scale MCP we're  
+1:15:131 hour, 15 minutes, 13 secondscombining intelligence if you think about this  like these models are incredibly intelligent you   stack like three PhDs on them with knowledge so  how do you get knowledge into that intelligent  
+1:15:241 hour, 15 minutes, 24 secondsmodel well the answer to us is MCP and tools  and that really unlocks the next acceleration  
+1:15:311 hour, 15 minutes, 31 secondsof developer tools recently Kevin Scott that's  Microsoft CTO made the analogy that MCP is like  
+1:15:381 hour, 15 minutes, 38 secondsthe HTD protocol of the web and I completely  agree with him so if you have not adopted MCP  
+1:15:461 hour, 15 minutes, 46 secondsdo it today right after this keynote go and play  with it it's that important it's the way you get  
+1:15:521 hour, 15 minutes, 52 secondsknowledge into these intelligent models now as  we step into this new era of software development  
+Chapter 17: Future of AI development
+1:15:591 hour, 15 minutes, 59 secondswe're transforming GitHub's platform from an AI  infuse into AI native from creation to deployment  
+1:16:101 hour, 16 minutes, 10 secondswe envision this SDLC powered by an agentic  layer at the top of it that spans that inner  
+1:16:161 hour, 16 minutes, 16 secondswhere you are coding and that outer loop those  asynchronous experiences and you are going to be  
+1:16:221 hour, 16 minutes, 22 secondsan active collaborator every single step of the  way the reason why we say co-pilot is the human  
+1:16:291 hour, 16 minutes, 29 secondsis at the center and then there's agents helping  you that is why we're announcing a new partnership  
+1:16:381 hour, 16 minutes, 38 secondsthat integrates what Kai just showed you cloud  code and the extensible cloud code SDA directly  
+1:16:451 hour, 16 minutes, 45 secondsinto GitHub's agent platform this opens up new  possibilities to customize cloud code remotely  
+1:16:521 hour, 16 minutes, 52 secondsinvoke it from new surfaces that are embedded into  GitHub and our workflows again all on the GitHub  
+1:16:591 hour, 16 minutes, 59 secondsplatform now we're already done a lot uh but the  journey with anthropic is still just beginning in  
+1:17:071 hour, 17 minutes, 7 secondsour opinion we believe that by bringing together  GitHub's deep deep understanding of developers  
+1:17:121 hour, 17 minutes, 12 secondsand Anthropic's AI capabilities through cloud  and the platform APIs we will and we can unlock  
+1:17:201 hour, 17 minutes, 20 secondsa future that is more intuitive more efficient  more ultimately more human that human power is  
+1:17:291 hour, 17 minutes, 29 secondsimportant so I'm excited to see what we continue  to build together and also what each of you  
+1:17:351 hour, 17 minutes, 35 secondsbuilds with us so thank you so much and please  welcome back to the stage Mike Kriger thank you
+Chapter 18: Fireside chat with Dario
+1:17:431 hour, 17 minutes, 43 secondssir hello again and thanks again to Mario  to Michael and to Cat um I love the GitHub  
+1:17:541 hour, 17 minutes, 54 secondsintegration the last project I did I actually was  like "Oh I can actually just install cloud code   into a GitHub code space." And all of a sudden  I have Cloud Code against the repo that I've  
+1:18:021 hour, 18 minutes, 2 secondsalready been building it was really great to hear  from each of them and hear all about the exciting   work being done with Cloud so to close out the  show I'd like to dive a little bit deeper into  
+1:18:111 hour, 18 minutes, 11 secondsCloud 4 our research direction uh and what  developers can expect next from Enthropic um  
+1:18:161 hour, 18 minutes, 16 secondsso please help me welcome back to the stage Dario  for our one-on-one conversation welcome back Dario
+1:18:261 hour, 18 minutes, 26 secondshello again this is great this is like our  one-on-one in front of the whole audience this is  
+1:18:301 hour, 18 minutes, 30 secondsgreat um so Cloud 4 uh uh is out cloud Sonet 4 and  Cloud Cloud Opus 4 are available um what excites  
+1:18:391 hour, 18 minutes, 39 secondsyou the most about the Cloud 4 models and how does  it change your thinking about what's possible in   the next 12 months yeah so um I I think abstractly  the thing I'm most excited about is you know every  
+1:18:491 hour, 18 minutes, 49 secondstime you have a new class of models there's like  more you can do with it right so uh uh you know   we're we're we're going to be releasing uh models  after Claude 4 there'll probably be a Claude 4.1  
+1:18:591 hour, 18 minutes, 59 secondsat some point just like we did with uh with Sonnet  uh uh 3.5 and I think we're just at the beginning  
+1:19:051 hour, 19 minutes, 5 secondsof of of of you know what what what we can do  with the new the new generation of model in  
+1:19:101 hour, 19 minutes, 10 secondsterms of tasks i think the autonomy is going to  go uh uh is going to go much further than it has  
+1:19:161 hour, 19 minutes, 16 secondsalready just the ability to give you know set  your model free and and give it the ability to  
+1:19:221 hour, 19 minutes, 22 secondsyou know do something for for a long period of  time i think we're I think we're very much very  
+1:19:271 hour, 19 minutes, 27 secondsmuch still still at the beginning of that um uh  I'm I'm actually increasingly excited about the  
+1:19:321 hour, 19 minutes, 32 secondsmodels for cyber security tasks i mean you can  think of cyber security as like a a subset of of  
+1:19:381 hour, 19 minutes, 38 secondsof of coding tasks but they tend to be higherend  coding tasks and so I think we're maybe finally  
+1:19:441 hour, 19 minutes, 44 secondshitting the threshold for that and then as a  as a former biologist I'm I'm always excited  
+1:19:491 hour, 19 minutes, 49 secondsabout use of the models for uh for you know  biomedical and kind of kind of kind of detailed  
+1:19:551 hour, 19 minutes, 55 secondsuh scientific research work which I think opus  and opus in particular is going to be good opus  
+1:20:011 hour, 20 minutes, 1 secondin particular I think is going to be particularly  particularly strong at that um it really connects   I think to machines of loving grace so how does  cloud 4 fit into that trajectory overall i like  
+1:20:091 hour, 20 minutes, 9 secondsto joke that people think of Machines of Loving  Grace as an essay and I think of it as a product   road map for the next few years and curious how  Cloud 4 fits into that journey yeah it was sort  
+1:20:171 hour, 20 minutes, 17 secondsof a product road map that I wrote without knowing  how to how to actually get to it and and kind of  
+1:20:221 hour, 20 minutes, 22 secondssaid all right guys then this is your work this  is your job um uh yeah uh you know we're I think  
+1:20:291 hour, 20 minutes, 29 secondswe're increasingly thinking about on the biology  side of things and and software is part of that  
+1:20:351 hour, 20 minutes, 35 secondsright where and you know increasing amount because  biology increasingly involves data even involved   data 10 years ago when when I uh when I was  a biologist uh uh I I think I think I think  
+1:20:461 hour, 20 minutes, 46 secondsmore and more of it is is is going to be okay we  have these models that know a lot about biology   and they can help write code and so if you're a  computational biologist I think these models will  
+1:20:551 hour, 20 minutes, 55 secondswill really accelerate what what you can do and  you know we have a number of customers who are   who are who are trying out the models for for  these tasks i guess we'll we'll get to that in  
+1:21:031 hour, 21 minutes, 3 secondsa bit yeah I think uh one of the first hackathons  we did after we uh released MCP somebody hooked   up MCP to one of those like plotters that so to do  drawing and so cloud could draw for it's actually  
+1:21:131 hour, 21 minutes, 13 secondsreally fun to like see what cloud draws for itself  but it was like the first one was like MCPs don't   just have to be connecting to digital systems they  could also be connecting to the real world so like  
+1:21:221 hour, 21 minutes, 22 secondswhen you'll be able to drive lab equipment VMCP I  think is an interesting uh question for the soon  
+1:21:261 hour, 21 minutes, 26 secondswe'll be able to test Claude by connecting it to  a polygraph yeah I love that idea are you lying
+1:21:351 hour, 21 minutes, 35 secondswho needs interpretability  when we have the polygraph um uh you mentioned that moment where you were  you know convinced that Claude the claude  
+1:21:451 hour, 21 minutes, 45 secondswritten content was was human written um any other  breakthrough moments in watching us all you know   uh dog food uh Cloud 4 or even try it yourself  that made you realize this model felt different  
+1:21:551 hour, 21 minutes, 55 secondsum you know I I didn't actually understand I  didn't actually understand the details but like   there were several people in our side there was  a moment a few weeks before the model launched  
+1:22:041 hour, 22 minutes, 4 secondswhere someone said "Oh my god this model just  like oneshotted this like incredibly difficult   performance engineering task." And and no model  had ever had ever done anything like that before  
+1:22:141 hour, 22 minutes, 14 secondsi I I will say that there there's there's this  almost almost like superstitious process in the  
+1:22:191 hour, 22 minutes, 19 secondsmodel development where like it it it it somehow  all comes together at the last moment even if the   training plot process is all planned out like just  some of the models abilities maybe it's something  
+1:22:301 hour, 22 minutes, 30 secondsabout their interaction with people maybe it's  something about like just making it the last bit   better matters maybe it's people getting used  to the model and prompting it but but you you  
+1:22:391 hour, 22 minutes, 39 secondsalways find the the early versions of the model  um you know people are struggling to figure out   how to use them and then and then you finally get  to a point and people are like this works for me  
+1:22:491 hour, 22 minutes, 49 secondsall the time and there's that there's that alchemy  that happens somehow always the last moment if you   read uh the Creativity Inc by Ed Catmol he talks  about the same process with all the Pixar movies  
+1:22:581 hour, 22 minutes, 58 secondslike they're really bad until like two days before  they're supposed to go out and I feel the same   way about our models not that they're really bad  but they're like there's like they're not quite  
+1:23:051 hour, 23 minutes, 5 secondsthere and then suddenly they click and we're  like I can't wait to get this out to people it   it doesn't make it doesn't make any sense because  like the training process is uniform and you know  
+1:23:141 hour, 23 minutes, 14 secondsyou know you you would think that that it doesn't  work that way that it's all a rational process   but it's absolutely not there's no point on the  RL curve at all that that they come together it  
+1:23:231 hour, 23 minutes, 23 secondscomes together at the last minute i don't know why  it's a real moment um many people in the audience   are developers here and a question that I know has  come up internally as people you know think about  
+1:23:321 hour, 23 minutes, 32 secondsuh how AI is developing is which parts of the  software engineering job will AI take over um   and what becomes more important in a world where  we have autonomous agents being able to do do a  
+1:23:411 hour, 23 minutes, 41 secondslot of software engineering yeah um so probably  like many people here I I read with great interest  
+1:23:471 hour, 23 minutes, 47 secondsuh Steve Jay's blog post a couple months ago uh  revenge of the junior developer uh he had some  
+1:23:521 hour, 23 minutes, 52 secondsuh he had some similar blog posts uh he had some  similar blog posts around that actually uh came in  
+1:23:571 hour, 23 minutes, 57 secondsto visit us even um uh um uh uh and and that laid  out I think the vision of where things are going  
+1:24:051 hour, 24 minutes, 5 secondsmaybe maybe even better than I could which is that  we're gradually go we're gradually going to more   and more autonomy of the models right we had this  phase where you would do basically autocomplete  
+1:24:141 hour, 24 minutes, 14 secondsnow there's this thing that I guess people have  called vibe coding um uh uh uh and and you know  
+1:24:201 hour, 24 minutes, 20 secondsthen then we're going more to kind of like you can  dispatch the agents to to do things and I think   with with claude code we're going to go go more  in the direction of you know you can dispatch the  
+1:24:291 hour, 24 minutes, 29 secondsagents to do things and I'm sure we'll have other  product surfaces that that that allow you to do   that as well and I think we're we're heading to a  world where a human developer can kind of manage a  
+1:24:381 hour, 24 minutes, 38 secondsfleet of agents and say you go off and do this you  go off and do this you go off and do that but but   I think continued human involvement is going to  be going to be important for the quality control  
+1:24:481 hour, 24 minutes, 48 secondsto make sure they do the right things to get the  details right and so you know working together   on both the models and the product surface around  it to get the details right is going to be really  
+1:24:571 hour, 24 minutes, 57 secondsimportant i think it's also highlighted to me it  makes the stuff that is inefficient in your work   way more painful because it's taking you away  from like this flow of building and so at least  
+1:25:051 hour, 25 minutes, 5 secondsit's made me realize like where we're spending  too much time on crossunctional alignment and   you know road mapping when like we just should  be trying to get more building so it's I've I've  
+1:25:151 hour, 25 minutes, 15 secondsit's become more painful as the engineering part  has has been sped up as well um so there's endless   debate uh you know around the industry around you  know uh bigger models or smaller architectures  
+1:25:251 hour, 25 minutes, 25 secondswhich will win in the long run um you're famous  for you know popularizing and and pioneering the  
+1:25:301 hour, 25 minutes, 30 secondsscaling laws paper what's your current take on  you know the extreme being is pre-training dead   is pre-training all that matter still and its  role you know relative to to post-training i  
+1:25:401 hour, 25 minutes, 40 secondsmean without getting too specific I would say that  you know the Clawed 4 models embody advances in  
+1:25:461 hour, 25 minutes, 46 secondsboth pre-training and post-training um so we're  continuing to see the pre-training scaling laws  
+1:25:511 hour, 25 minutes, 51 secondswork the way that they've worked before um uh and  we're also continuing to see continued advances in  
+1:25:571 hour, 25 minutes, 57 secondsuh post-training and and they kind of they kind of  complement each other uh and I I think we're going   to continue seeing advances in both of those i  think we're also going to continue to scale up so  
+1:26:071 hour, 26 minutes, 7 secondswe have these these multiple trends these multiple  sources of exponential growth and they're they're   all going to compound with each other right that's  that's why I think all of this is going to go very  
+1:26:171 hour, 26 minutes, 17 secondsfast one of the reasons I liked Jiega's blog post  is that it was someone who was not me repeating   the mantra of like it's only going to be a year  or two until until these things are like you know  
+1:26:271 hour, 26 minutes, 27 secondsare basically peers to us it's insane that 37  was just in February right it's it feels like   a year ago but it was just three months ago i I I  know it i know it feels like it's like oh this is  
+1:26:371 hour, 26 minutes, 37 secondsthis feels like an obsolete model or something  and you know it was it's less is like two and   a half months or something it's like the the time  scales are the time scales are compressing and I  
+1:26:451 hour, 26 minutes, 45 secondsoften say that uh being in the AI field I will go  on a very brief digress be being in the AI field  
+1:26:511 hour, 26 minutes, 51 secondsit feels like you're getting on a a spaceship  from leaving Earth at relativistic speeds and  
+1:26:571 hour, 26 minutes, 57 secondsuh you know one day you wake up and you know it's  like you know one day on your spaceship two days   on Earth so you have to take in the news of two  days it accelerates one day on your spaceship  
+1:27:071 hour, 27 minutes, 7 secondsthree days on Earth and and and you know that  that's that's just what it feels like being   being on this ride that resonates i've heard the  metaphor before but it absolutely does um maybe on  
+1:27:161 hour, 27 minutes, 16 secondsthe post- training front one of the things that I  got really excited about seeing developed in Cloud   4 has been this concept of memory and having  the the model being able to manage it memory  
+1:27:231 hour, 27 minutes, 23 secondsmaybe talk a sec about why that's important  and what that kind of enables uh sorry repeat   the question like for uh the model to be able to  manage its own memory and be able to handle those  
+1:27:321 hour, 27 minutes, 32 secondslong horizon tasks as well yes yes we have found  that to be uh very useful i think one one place  
+1:27:381 hour, 27 minutes, 38 secondswe found it to be useful is Pokemon right um uh  where the model's able to like remember its state  
+1:27:431 hour, 27 minutes, 43 secondsbut you know presumably it's it's useful for many  things other than just Pokemon um uh uh but uh um  
+1:27:501 hour, 27 minutes, 50 secondsno I think I think it's great that you know the  model you know just as a human would like when I'm   thinking I'll write a bunch of notes and uh you  know then I'll like recall those notes at a later  
+1:28:001 hour, 28 minutestime or you know that there's just a lot of lot  of intermediate work that I have to do that that   you know and models do that to some extent when  they when they reason when they have you know like  
+1:28:101 hour, 28 minutes, 10 secondsour our reasoning traces but uh you know not not  everything I do can be incorporated in one scratch  
+1:28:161 hour, 28 minutes, 16 secondspad right there's like presentations there's um  you know individual documents that I that I write  
+1:28:221 hour, 28 minutes, 22 secondsand so models are the same right the the idea for  them to kind of you know be able to create files  
+1:28:281 hour, 28 minutes, 28 secondsto do things with those files to load data and to  kind of seamlessly interle those things right the  
+1:28:341 hour, 28 minutes, 34 secondsthe one of the new features that we have is this  this kind of interled re interled reasoning and  
+1:28:401 hour, 28 minutes, 40 secondstaking actions and some of those actions can be  storing data recalling data again the affordances  
+1:28:471 hour, 28 minutes, 47 secondsthat the models have are gradually converging  towards the affordances that a human has which   I think is is the way that it should be one of  my mind-blowing moments in Cloud 4 so far was  
+1:28:571 hour, 28 minutes, 57 secondswe added like basically a to-do list scratch pad  to cloud code and just watching it turn through   the to-do list and then as it thought of more  things to do add to the to-do list check things  
+1:29:061 hour, 29 minutes, 6 secondsoff strike out what was no longer relevant it  really mimicked I think how people managed their   own work and how they think about uh completion  along the way and then the interled reasoning uh  
+1:29:151 hour, 29 minutes, 15 secondsand tool use as well i saw a write up this morning  on Mac stories where it was using a tool it was an   MCP and it hit a rate limit with the backend MCP  server and because it was doing the reasoning it  
+1:29:241 hour, 29 minutes, 24 secondswas long I was like hm I probably hit a rate limit  let me try this other approach to do this as well   and so like that ability to reason and remediate  as part of tool use I think is is really powerful  
+1:29:331 hour, 29 minutes, 33 secondsum I'd love to touch on race at the top so um uh  safety and and capabilities are often you know  
+1:29:391 hour, 29 minutes, 39 secondsuh thought of as being at odds with each other and  your thesis is exactly the opposite and that these   two things can move in tandem i found that very  inspiring and one of the reasons I joined here  
+1:29:471 hour, 29 minutes, 47 secondsbut maybe touch on how you think of of race to the  top yeah so you know I think I think it it it uh  
+1:29:531 hour, 29 minutes, 53 secondsapplies to things you know from the from the uh  from the very mundane and simple and commercial  
+1:29:581 hour, 29 minutes, 58 secondsto kind of you know the grand directions that  that that that that that that AI is going in  
+1:30:041 hour, 30 minutes, 4 secondsthe future um so you know I you know I think  I think when we when we talk to customers we   have a number of customers who you know care a  lot about making sure that the behavior of their  
+1:30:141 hour, 30 minutes, 14 secondsAI models is predictable that it's trustworthy  um uh and I think that's aligned with what some  
+1:30:191 hour, 30 minutes, 19 secondsof we're what what we're trying to do in the long  term for uh you know making sure that models in  
+1:30:251 hour, 30 minutes, 25 secondsa more grand sense stay in line with human intent  um so there's there's this nice there's this nice   synergy here and you know I think whenever  we're able to do so whenever we think it's  
+1:30:351 hour, 30 minutes, 35 secondsreasonable or responsible to do so we do want to  provide tools for the community so M MC MCP MCP  
+1:30:401 hour, 30 minutes, 40 secondsis an example of that um I I myself was actually  surprised at the the pace at which everyone seems  
+1:30:461 hour, 30 minutes, 46 secondsto have standardized around around MCP i mean it  was it was very strange we released it in November  
+1:30:521 hour, 30 minutes, 52 secondsi wouldn't say there was like a huge reaction  immediately but then but then within 3 or 4 months  
+1:30:581 hour, 30 minutes, 58 secondsyou know it kind of become it kind of become the  standard again there's again this this feeling   of like being on the spaceship accelerating from  Earth and and and you know experiencing you know  
+1:31:091 hour, 31 minutes, 9 secondslarger and larger time time dilation constants  yeah um where it's you know like you know think   of like USB and other standards you know think  of like standards in the '9s or the two like you  
+1:31:181 hour, 31 minutes, 18 secondsknow this would take it would take years for  people to converge on something yeah and even   in talking to other participants in the industry  around MCP they're like we don't want to slow down  
+1:31:261 hour, 31 minutes, 26 secondswhatever is working on MCP like we do want like  some you know help on steering but like this is   you've captured lightning in a bottle let's make  sure it becomes the new protocol and the standard  
+1:31:341 hour, 31 minutes, 34 secondsby which we interoperate agents as well um uh  maybe tied together the race to the top i loved   your urgency of interpretability essay you have a  background in neuroscience as well can you talk a  
+1:31:441 hour, 31 minutes, 44 secondslittle bit about how you see the co-development of  interpretability and um machine intelligence yeah  
+1:31:501 hour, 31 minutes, 50 secondsso um you know I think 10 years ago uh many people  thought that neuroscience would tell us about how  
+1:31:581 hour, 31 minutes, 58 secondsto do AI um uh and indeed there you know are a  number of former neuroscientists in the field i'm  
+1:32:031 hour, 32 minutes, 3 secondsnot I'm not the only one there you know there are  other lab leaders some who have that uh who have   that background um and you know I found at a high  level there's some inspiration but I wouldn't say  
+1:32:141 hour, 32 minutes, 14 secondsI've said oh you know this is how the you know  this thing we know from the hypothalamus we can   use for you know for for for making these models  it's it's all been pretty much from scratch but  
+1:32:241 hour, 32 minutes, 24 secondsinterestingly things have gone the other way more  which is that using interpretability we're able  
+1:32:301 hour, 32 minutes, 30 secondsto see inside models and although of course  they're not ex made in exactly the same way  
+1:32:361 hour, 32 minutes, 36 secondsthe human brain is at at a you know the a kind  of superficial level there's there's a lot of  
+1:32:421 hour, 32 minutes, 42 secondsdifferences a lot of the conceptual patterns we  have found inside models sometimes they then get  
+1:32:491 hour, 32 minutes, 49 secondsreplicated in replicated in neuroscience research  there was something about like high low frequency  
+1:32:541 hour, 32 minutes, 54 secondsdetectors in vision um that uh was found via  interpretability via via one of one of the  
+1:33:021 hour, 33 minutes, 2 secondspeople on Chris Ola's team and then a couple years  later a neuroscientist actually replicated it in  
+1:33:081 hour, 33 minutes, 8 secondsin animal brains um the idea that for example  vision models separate out you know they have  
+1:33:141 hour, 33 minutes, 14 secondsone path that that tends to correspond to color  and you know another path that corresponds to  
+1:33:221 hour, 33 minutes, 22 secondsuh you know uh h a brightness or to the boundaries  between objects these seem to be natural  
+1:33:291 hour, 33 minutes, 29 secondsdistinctions in the world right that are that are  kind of there to be discovered and anytime you   have any kind of abstract learning system whether  it's artificial or biological you kind of discover  
+1:33:391 hour, 33 minutes, 39 secondsthe same thing so it's very interesting i'm really  curious how the circuits paper ends up affecting   neuroscience research as well um let's move into  the 5 to 10 year time horizon um to the extent  
+1:33:481 hour, 33 minutes, 48 secondsthat that is even possible in AI as as we move  relativistically maybe relativistically that's   probably one year in real time um when do you  think there'll be the first billion dollar company  
+1:33:561 hour, 33 minutes, 56 secondswith one human employee 2026 yeah I absolutely  buy that um do you have any advice for people  
+1:34:071 hour, 34 minutes, 7 secondsbuilding with Claude um for the next year how to  think about building at that frontier as well yeah  
+1:34:121 hour, 34 minutes, 12 secondsum I you know I think there's like a lot of very  specific things you could say about like how about  
+1:34:181 hour, 34 minutes, 18 secondshow to use the models but I feel like because of  this whole like relativistic time dilation thing  
+1:34:241 hour, 34 minutes, 24 secondsthis like speeding things up like almost all the  advice is drowned out by like one sentence which  
+1:34:311 hour, 34 minutes, 31 secondsis or maybe two words which is just be ambitious  um like build something that's greater than you   think is is possible and even if it doesn't  quite work yet another model will come out  
+1:34:421 hour, 34 minutes, 42 secondsin the next generation which right now is three  months but like probably it's going to go down   to two months then one month and you know then  then if I want to come up this year maybe I'll  
+1:34:501 hour, 34 minutes, 50 secondsbe giving advice that's like oh you know don't  build anything today you know we're releasing   something today but by tonight it'll be you know  you won't want to be building with this tonight  
+1:35:011 hour, 35 minutes, 1 secondi talked to a founder who started a company two  years ago in the sort of autonomous AI coding   agent space and he basically tried every single  model and his startup wasn't working and then it  
+1:35:091 hour, 35 minutes, 9 secondswas actually 37 where he's like my startup works  now and it was the same thing of like this thing   that I was trying that was really hard all of a  sudden is now um possible but hitting your head  
+1:35:171 hour, 35 minutes, 17 secondsagainst the wall actually sometimes can be useful  because you put all the other pieces in place and  
+1:35:231 hour, 35 minutes, 23 secondsand everything works except the model and then  when the model works it's almost like you've   built something that's like more robust than it  needs to And that can be like a positive property  
+1:35:321 hour, 35 minutes, 32 secondsum so so you know as much as I joke about like  oh you should you know you can just wait for the   next model actually hitting your head against the  wall as long as it's something that's like almost  
+1:35:401 hour, 35 minutes, 40 secondspossible if it's not like you know like three  years out from from what's possible um I think it   can actually be productive we saw that even with  advanced research internally like our our research  
+1:35:501 hour, 35 minutes, 50 secondsand cloud skills team had built a prototype of  this the model kind of lost its way it wasn't   good at using tools and then with 37 especially  with cloud 4 I think you'll find that it does  
+1:35:581 hour, 35 minutes, 58 secondsadvanced research really really well as well and  it's because we were trying and kind of failing   along the way as well yeah it's it's almost as if  you want to run your you want to run your startup  
+1:36:061 hour, 36 minutes, 6 secondsas like speculative execution against the next  model right there's some kind of like I don't know   I love that yeah I think that's exactly right um  all right so last question to wrap up um for many  
+Chapter 19: Closing remarks
+1:36:161 hour, 36 minutes, 16 secondsof us today um who aren't Dario we couldn't have  imagined the progress that AI has made and the   rapid pace of change what are you most excited  about for the coming year and in the next five  
+1:36:241 hour, 36 minutes, 24 secondsyears um yeah so uh I think for in the next coming  year uh we are going to see incredible things in  
+1:36:331 hour, 36 minutes, 33 secondsin in code i would refer again to kind of the you  know taking where we are with cloud code and where  
+1:36:391 hour, 36 minutes, 39 secondswe are with the coding models and going from there  to kind of to kind of the agent fleets um I think   this will have an interesting effect in the world  which is I don't know that we've thought carefully  
+1:36:491 hour, 36 minutes, 49 secondslike from an economic or business perspective  about what happens when the cost of producing   software goes down it's kind of an assumption  an article of faith that you only make software  
+1:37:001 hour, 37 minutesif it's only worth it to make it if millions of  people use it or at least hundreds of thousands   or maybe tens of thousands like you wouldn't make  you you know you you you you like wouldn't make a  
+1:37:111 hour, 37 minutes, 11 secondswhole piece of software for this event right like  you might throw together something but like when   it just becomes really cheap when it costs you  20 cents to like oh let's just let's just throw  
+1:37:201 hour, 37 minutes, 20 secondslet's just throw together something that you  know you know changes you know ch changes my   vision for this particular event or something  like that um uh I think the world is going to  
+1:37:301 hour, 37 minutes, 30 secondsbe very different when these things can be made ad  hoc on a on a one one one oneoff basis in like a   few seconds for for less than a for for for less  than a dollar what are what is the role of the  
+1:37:401 hour, 37 minutes, 40 secondsdeveloper there what is the role of businesses  what is the role of startups um and what is what   is the experience of the of the you know of the  of the people using it i think we don't know the  
+1:37:491 hour, 37 minutes, 49 secondsanswer to any of those questions so that's  very interesting on the on the fiveyear time   scale I will return again to biology i think the  biomedical stuff will not be revolutionized in the  
+1:38:001 hour, 38 minutesnext year because it's it's kind of you know slow  to slow to happen but uh yeah yeah I hope that uh  
+1:38:061 hour, 38 minutes, 6 secondsfive years from now we will have uh vanquished uh  many of the diseases that now uh that now exist i   love we'll leave it at that unfortunately we do  have to wrap up i feel like we could talk for  
+1:38:141 hour, 38 minutes, 14 secondsanother 40 minutes so first I want to thank Daario  for spending time with us today thank you Dario
+1:38:241 hour, 38 minutes, 24 secondsi also want to thank all of you who are here  in person and those watching via liveream uh   but before we close I almost forgot one thing um  as a special thank you to everyone who joined us  
+1:38:341 hour, 38 minutes, 34 secondstoday at Code with Cloud in person i'm excited  to announce that each of you will receive free  
+1:38:371 hour, 38 minutes, 37 secondsaccess to Max 20X our highest tier plan  for three months so look out for that
+1:38:501 hour, 38 minutes, 50 secondsi especially love using Macs with cloud  code so you'll be able to do that as well   so we can't wait to see what you build have  a great rest of your day with the different  
+1:38:561 hour, 38 minutes, 56 secondsum sessions and welcome again to Code with Claude  thanks for coming thanks for coming everyone
+1:39:081 hour, 39 minutes, 8 seconds[Music] [Music]
+1:39:081 hour, 39 minutes, 8 seconds[Music] oh yeah oh
+1:39:401 hour, 39 minutes, 40 seconds[Music]
+1:39:411 hour, 39 minutes, 41 secondsoh
+1:39:441 hour, 39 minutes, 44 secondshey hey
+1:40:011 hour, 40 minutes, 1 second[Music]
+1:40:051 hour, 40 minutes, 5 seconds[Music]  
+1:40:101 hour, 40 minutes, 10 secondshey hey hey
+

@@ -1,0 +1,13 @@
+# YouTube-derived files stay on Midway scratch, never in git
+keynote_data/
+*.mp4
+*.json3
+*.vtt
+*.info.json
+midway/logs/*.out
+__pycache__/
+.DS_Store
+
+# course readings (PDFs): local only
+readings/
+data/frames_raw/

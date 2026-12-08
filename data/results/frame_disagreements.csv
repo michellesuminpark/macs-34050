@@ -1,0 +1,9 @@
+frame_id,hand,claude,note_hand,variable
+f02,product,nvidia_media,,frame_content
+f08,product,slide,Picasso product showing. Is it a digital agent?,frame_content
+f12,product,nvidia_media,Seems like a video— cctv of storage/hardware,frame_content
+f15,huang_screen,huang_alone,Not a screen technically,frame_content
+f25,product,nvidia_media,,frame_content
+f02,robot_digital,none,,worker_shown
+f08,robot_digital,none,Picasso product showing. Is it a digital agent?,worker_shown
+f60,yes,no,Demo of how they are using it in their project?,footage_or_demo

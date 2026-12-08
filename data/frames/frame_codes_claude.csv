@@ -1,0 +1,61 @@
+frame_id,event_id,filename,frame_content,worker_shown,footage_or_demo,audience_visible,note,coder
+f01,nvda_gtc23,f01_nvda_gtc23_01133.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f02,nvda_gtc23,f02_nvda_gtc23_01535.png,nvidia_media,none,no,no,3D diagram render,claude_from_contact_sheet
+f03,nvda_gtc23,f03_nvda_gtc23_01849.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f04,nvda_gtc23,f04_nvda_gtc23_01936.png,nvidia_media,none,no,no,3D diagram render,claude_from_contact_sheet
+f05,nvda_gtc23,f05_nvda_gtc23_02158.png,nvidia_media,none,yes,no,surgical-type footage with AI labels,claude_from_contact_sheet
+f06,nvda_gtc23,f06_nvda_gtc23_02613.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f07,nvda_gtc23,f07_nvda_gtc23_02838.png,product,none,no,no,Huang's hand holding a chip board,claude_from_contact_sheet
+f08,nvda_gtc23,f08_nvda_gtc23_04023.png,slide,none,no,no,AI Foundations cloud graphic with partner logos,claude_from_contact_sheet
+f09,nvda_gtc23,f09_nvda_gtc23_04426.png,slide,none,no,no,app screenshots arranged as a slide; ambiguous with footage_or_demo,claude_from_contact_sheet
+f10,nvda_gtc23,f10_nvda_gtc23_05008.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f11,nvda_gtc23,f11_nvda_gtc23_05406.png,nvidia_media,none,yes,no,basketball-court footage,claude_from_contact_sheet
+f12,nvda_gtc23,f12_nvda_gtc23_10010.png,nvidia_media,none,yes,no,grid of factory/warehouse views,claude_from_contact_sheet
+f13,nvda_gtc24,f13_nvda_gtc24_00333.png,nvidia_media,none,no,no,title text 'i am ai' from the opening film,claude_from_contact_sheet
+f14,nvda_gtc24,f14_nvda_gtc24_01450.png,nvidia_media,none,yes,yes,statue video on stage screen; audience silhouettes at bottom,claude_from_contact_sheet
+f15,nvda_gtc24,f15_nvda_gtc24_01858.png,huang_alone,none,no,yes,Huang full-length in spotlight; audience behind,claude_from_contact_sheet
+f16,nvda_gtc24,f16_nvda_gtc24_02619.png,huang_screen,none,no,yes,chip graphics; Huang small on stage and on side screens,claude_from_contact_sheet
+f17,nvda_gtc24,f17_nvda_gtc24_03226.png,product,none,no,no,chip board close-up,claude_from_contact_sheet
+f18,nvda_gtc24,f18_nvda_gtc24_04440.png,huang_alone,none,no,yes,,claude_from_contact_sheet
+f19,nvda_gtc24,f19_nvda_gtc24_04657.png,huang_screen,none,no,yes,,claude_from_contact_sheet
+f20,nvda_gtc24,f20_nvda_gtc24_04852.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f21,nvda_gtc24,f21_nvda_gtc24_05257.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f22,nvda_gtc24,f22_nvda_gtc24_10119.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f23,nvda_gtc24,f23_nvda_gtc24_12643.png,slide,none,no,no,agent diagram with a digital-human avatar icon as a node (not coded as worker),claude_from_contact_sheet
+f24,nvda_gtc24,f24_nvda_gtc24_13452.png,huang_screen,none,no,yes,,claude_from_contact_sheet
+f25,nvda_gtc25,f25_nvda_gtc25_00207.png,nvidia_media,robot_digital,yes,no,legged robot in a lab,claude_from_contact_sheet
+f26,nvda_gtc25,f26_nvda_gtc25_01215.png,huang_alone,none,no,no,'AGENTIC AI' text behind him,claude_from_contact_sheet
+f27,nvda_gtc25,f27_nvda_gtc25_01915.png,huang_screen,none,no,no,hand-drawn scaling-laws slide,claude_from_contact_sheet
+f28,nvda_gtc25,f28_nvda_gtc25_03116.png,nvidia_media,human_working,yes,no,"person at monitors, headphones",claude_from_contact_sheet
+f29,nvda_gtc25,f29_nvda_gtc25_04053.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f30,nvda_gtc25,f30_nvda_gtc25_10503.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f31,nvda_gtc25,f31_nvda_gtc25_11108.png,huang_alone,none,no,no,'0' and '100' text overlay,claude_from_contact_sheet
+f32,nvda_gtc25,f32_nvda_gtc25_12459.png,huang_screen,none,no,no,Blackwell Ultra slide,claude_from_contact_sheet
+f33,nvda_gtc25,f33_nvda_gtc25_13701.png,huang_alone,none,no,no,holding cables; 'Silicon Photonics' text behind,claude_from_contact_sheet
+f34,nvda_gtc25,f34_nvda_gtc25_13924.png,huang_screen,none,no,no,photonics diagram,claude_from_contact_sheet
+f35,nvda_gtc25,f35_nvda_gtc25_14229.png,huang_screen,none,no,no,photonics product slide,claude_from_contact_sheet
+f36,nvda_gtc25,f36_nvda_gtc25_14945.png,huang_screen,none,yes,no,big screen shows laptop and software window; small figure on stage; ambiguous,claude_from_contact_sheet
+f37,nvda_gtcdc25,f37_nvda_gtcdc25_01422.png,huang_screen,none,yes,no,Earth render,claude_from_contact_sheet
+f38,nvda_gtcdc25,f38_nvda_gtcdc25_01800.png,huang_alone,none,no,no,full-length on dark stage,claude_from_contact_sheet
+f39,nvda_gtcdc25,f39_nvda_gtcdc25_02639.png,huang_alone,none,no,no,logo wall incl. national labs; government disclaimer text,claude_from_contact_sheet
+f40,nvda_gtcdc25,f40_nvda_gtcdc25_04559.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f41,nvda_gtcdc25,f41_nvda_gtcdc25_04822.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f42,nvda_gtcdc25,f42_nvda_gtcdc25_10557.png,nvidia_media,human_working,yes,no,Foxconn assembly worker,claude_from_contact_sheet
+f43,nvda_gtcdc25,f43_nvda_gtcdc25_10842.png,huang_alone,none,no,no,holding a board,claude_from_contact_sheet
+f44,nvda_gtcdc25,f44_nvda_gtcdc25_11334.png,product,none,no,no,hardware on display; Huang small,claude_from_contact_sheet
+f45,nvda_gtcdc25,f45_nvda_gtcdc25_11500.png,huang_screen,none,yes,no,aerial render of factory campus,claude_from_contact_sheet
+f46,nvda_gtcdc25,f46_nvda_gtcdc25_12140.png,huang_alone,none,no,no,map of lights behind him,claude_from_contact_sheet
+f47,nvda_gtcdc25,f47_nvda_gtcdc25_13222.png,huang_screen,robot_digital,yes,no,Caterpillar digital-twin slide; robot arms only in a small inset,claude_from_contact_sheet
+f48,nvda_gtcdc25,f48_nvda_gtcdc25_14243.png,slide,none,no,no,logo collage; photo of Huang and Foxconn chair jumping,claude_from_contact_sheet
+f49,nvda_gtc26,f49_nvda_gtc26_00224.png,nvidia_media,none,yes,no,rocket engine flame footage,claude_from_contact_sheet
+f50,nvda_gtc26,f50_nvda_gtc26_01220.png,huang_alone,none,no,no,'RTX 50' text behind him,claude_from_contact_sheet
+f51,nvda_gtc26,f51_nvda_gtc26_02001.png,huang_screen,none,no,no,partner quote and chart slide,claude_from_contact_sheet
+f52,nvda_gtc26,f52_nvda_gtc26_03711.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f53,nvda_gtc26,f53_nvda_gtc26_04426.png,huang_screen,none,no,no,ecosystem graphic,claude_from_contact_sheet
+f54,nvda_gtc26,f54_nvda_gtc26_04805.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f55,nvda_gtc26,f55_nvda_gtc26_11817.png,huang_alone,none,no,no,hardware boards beside him,claude_from_contact_sheet
+f56,nvda_gtc26,f56_nvda_gtc26_12239.png,huang_alone,none,no,no,'High' / MoE text behind him,claude_from_contact_sheet
+f57,nvda_gtc26,f57_nvda_gtc26_15155.png,huang_alone,none,no,no,,claude_from_contact_sheet
+f58,nvda_gtc26,f58_nvda_gtc26_15635.png,huang_screen,none,no,no,agent architecture slide (NemoClaw),claude_from_contact_sheet
+f59,nvda_gtc26,f59_nvda_gtc26_15713.png,huang_screen,none,no,no,leaderboard graphic,claude_from_contact_sheet
+f60,nvda_gtc26,f60_nvda_gtc26_15751.png,slide,none,no,no,grid of app/model demo cards,claude_from_contact_sheet

@@ -1,0 +1,523 @@
+Chapter 1: GTC 2023 Keynote Introduction
+0:000 secondsFor nearly four decades Moore’s Law has been the governing dynamics of the computer industry which in turn has impacted every industry.
+0:1313 secondsThe exponential performance increase at constant cost and power has slowed.
+0:2020 secondsYet, computing advance has gone to lightspeed.
+0:2525 secondsThe warp drive engine is accelerated computing and the energy source is AI.
+0:3232 secondsThe arrival of accelerated computing and AI is timely as industries tackle powerful dynamics sustainability
+0:4141 secondsgenerative AI and digitalization.
+0:4545 secondsWithout Moore’s Law, as computing surges, data center power is skyrocketing and companies struggle to achieve Net Zero.
+0:5454 secondsThe impressive capabilities of Generative AI created a sense of urgency for companies to reimagine their products and business models.
+1:031 minute, 3 secondsIndustrial companies are racing to digitalize and reinvent into software-driven tech companies
+1:121 minute, 12 secondsto be the disruptor and not the disrupted.
+1:161 minute, 16 secondsToday, we will discuss how accelerated computing and AI are powerful tools for tackling these challenges and engaging the enormous opportunities ahead.
+1:271 minute, 27 secondsWe will share new advances in NVIDIA’s full-stack, datacenter-scale, accelerated computing platform.
+1:341 minute, 34 secondsWe will reveal new chips and systems, acceleration libraries, cloud and AI services and partnerships that open new markets.
+1:441 minute, 44 secondsWelcome to GTC! GTC is our conference for developers.
+1:501 minute, 50 secondsThe global NVIDIA ecosystem spans 4 million developers, 40,000 companies and 14,000 startups.
+1:591 minute, 59 secondsThank you to our Diamond sponsors for supporting us and making GTC 2023 a huge success.
+2:072 minutes, 7 secondsWe’re so excited to welcome more than 250,000 of you to our conference. GTC has grown incredibly.
+2:152 minutes, 15 secondsOnly four years ago, our in-person GTC conference had 8,000 attendees.
+2:222 minutes, 22 secondsAt GTC 2023, we’ll learn from leaders like Demis Hassabis of DeepMind Valeri Taylor of Argonne Labs
+2:312 minutes, 31 secondsScott Belsky of Adobe Paul Debevec of Netflix Thomas Schulthess of ETH Zurich
+2:392 minutes, 39 secondsand a special fireside chat I’m having with Ilya Sutskever co-founder of OpenAI, the creator of ChatGPT.
+2:492 minutes, 49 secondsWe have 650 amazing talks from the brightest minds in academia and the world’s largest industries: There are more than 70 talks on Generative AI alone.
+3:023 minutes, 2 secondsOther great talks, like pre-trained multi-task models for robotics…
+3:073 minutes, 7 secondssessions on synthetic data generation, an important method for advancing AI
+3:133 minutes, 13 secondsincluding one on using Isaac Sim to generate physically based lidar point clouds
+3:183 minutes, 18 secondsa bunch of talks on digital twins, from using AI to populate virtual factories of the future
+3:253 minutes, 25 secondsto restoring lost Roman mosaics of the past cool talks on computational instruments, including a giant optical telescope and a photon-counting CT
+3:373 minutes, 37 secondsmaterials science for carbon capture and solar cells, to climate science, including our work on Earth-2
+3:463 minutes, 46 secondsimportant works by NVIDIA Research on trustworthy AI and AV safety
+3:533 minutes, 53 secondsFrom computational lithography for micro-chips, to make the smallest machines to AI at the Large Hadron Collider to explain the universe.
+4:044 minutes, 4 secondsThe world’s most important companies are here from auto and transportation healthcare, manufacturing, financial services,
+4:144 minutes, 14 secondsretail, apparel, media and entertainment, telco and of course, the world’s leading AI companies.
+4:234 minutes, 23 secondsThe purpose of GTC is to inspire the world on the art-of-the-possible of accelerating computing
+4:314 minutes, 31 secondsand to celebrate the achievements of the scientists and researchers that use it.
+4:464 minutes, 46 secondsI am a translator.
+4:524 minutes, 52 secondsTransforming text into creative discovery, movement into animation,
+5:075 minutes, 7 secondsand direction into action. I am a healer.
+5:185 minutes, 18 secondsExploring the building blocks that make us unique modeling new threats before they happen
+5:335 minutes, 33 secondsand searching for the cures to keep them at bay. I am a visionary.
+5:445 minutes, 44 secondsGenerating new medical miracles and giving us a new perspective on our sun to keep us safe here on earth.
+6:026 minutes, 2 secondsI am a navigator. Discovering a unique moment in a sea of content
+6:106 minutes, 10 secondswe’re announcing the next generation and the perfect setting for any story.
+6:216 minutes, 21 secondsI am a creator. Building 3D experiences from snapshots
+6:326 minutes, 32 secondsand adding new levels of reality to our virtual selves. I am a helper.
+6:436 minutes, 43 secondsBringing brainstorms to life
+6:546 minutes, 54 secondssharing the wisdom of a million programmers and turning ideas into virtual worlds.
+7:047 minutes, 4 secondsBuild northern forest. I even helped write this script
+7:187 minutes, 18 secondsbreathed life into the words and composed the melody.
+7:327 minutes, 32 secondsI am AI. Brought to life by NVIDIA, deep learning, and brilliant minds everywhere.
+Chapter 2: Acceleration Libraries
+7:477 minutes, 47 secondsNVIDIA invented accelerated computing to solve problems that normal computers can’t.
+7:537 minutes, 53 secondsAccelerated computing is not easy it requires full-stack invention from chips, systems, networking, acceleration libraries, to refactoring the applications.
+8:088 minutes, 8 secondsEach optimized stack accelerates an application domain from graphics, imaging, particle or fluid dynamics quantum physics, to data processing and machine learning.
+8:228 minutes, 22 secondsOnce accelerated, the application can enjoy incredible speed-up, as well as scale-up across many computers.
+8:308 minutes, 30 secondsThe combination of speed-up and scale-up has enabled us to achieve a million-X for many applications over the past decade helping solve problems previously impossible.
+8:438 minutes, 43 secondsThough there are many examples, the most famous is deep learning.
+8:488 minutes, 48 secondsIn 2012, Alex Kerchevsky, Ilya Suskever, and Geoff Hinton needed an insanely fast computer to train the AlexNet computer vision model.
+8:598 minutes, 59 secondsThe researchers trained AlexNet with 14 million images on GeForce GTX 580
+9:089 minutes, 8 seconds processing 262 quadrillion floating-point operations, and the trained model won the ImageNet challenge by a wide margin, and ignited the Big Bang of AI.
+9:249 minutes, 24 secondsA decade later, the transformer model was invented. And Ilya, now at OpenAI, trained the GPT-3 large language model to predict the next word.
+9:369 minutes, 36 seconds323 sextillion floating-point operations were required to train GPT-3.
+9:449 minutes, 44 secondsOne million times more floating-point operations than to train AlexNet.
+9:499 minutes, 49 secondsThe result this time – ChatGPT, the AI heard around the world.
+9:579 minutes, 57 secondsA new computing platform has been invented. The iPhone moment of AI has started.
+10:0510 minutes, 5 secondsAccelerated computing and AI have arrived. Acceleration libraries are at the core of accelerated computing.
+10:1410 minutes, 14 secondsThese libraries connect to applications which connect to the world’s industries, forming a network of networks.
+10:2310 minutes, 23 secondsThree decades in the making, several thousand applications are now NVIDIA accelerated with libraries in almost every domain of science and industry.
+10:3410 minutes, 34 secondsAll NVIDIA GPUs are CUDA-compatible, providing a large install base and significant reach for developers.
+10:4310 minutes, 43 secondsA wealth of accelerated applications attract end users, which creates a large market for cloud service providers and computer makers to serve.
+10:5310 minutes, 53 secondsA large market affords billions in R&D to fuel its growth. NVIDIA has established the accelerated computing virtuous cycle.
+11:0411 minutes, 4 secondsOf the 300 acceleration libraries and 400 AI models that span ray tracing and neural rendering
+11:1211 minutes, 12 secondsphysical, earth, and life sciences, quantum physics and chemistry, computer vision
+11:1811 minutes, 18 secondsdata processing, machine learning and AI, we updated 100 we updated 100 this year that increase performance and features for our entire installed base.
+11:3111 minutes, 31 secondsLet me highlight some acceleration libraries that solve new challenges and open new markets.
+11:3811 minutes, 38 secondsThe auto and aerospace industries use CFD for turbulence and aerodynamics simulation.
+11:4411 minutes, 44 secondsThe electronics industry uses CFD for thermal management design. This is Cadence’s slide of their new CFD solver accelerated by CUDA.
+11:5511 minutes, 55 secondsAt equivalent system cost, NVIDIA A100 is 9X the throughput of CPU servers.
+12:0212 minutes, 2 secondsOr at equivalent simulation throughput, NVIDIA is 9X lower cost or 17X less energy consumed.
+12:1212 minutes, 12 secondsAnsys, Siemens, Cadence, and other leading CFD solvers are now CUDA-accelerated.
+12:1912 minutes, 19 secondsWorldwide, industrial CAE uses nearly 100 billion CPU core hours yearly.
+12:2712 minutes, 27 secondsAcceleration is the best way to reclaim power and achieve sustainability and Net Zero.
+12:3412 minutes, 34 secondsNVIDIA is partnering with the global quantum computing research community.
+12:3912 minutes, 39 secondsThe NVIDIA Quantum platform consists of libraries and systems for researchers to advance quantum programming models, system architectures, and algorithms.
+12:5012 minutes, 50 secondscuQuantum is an acceleration library for quantum circuit simulations.
+12:5512 minutes, 55 secondsIBM Qiskit, Google Cirq, Baidu Quantum Leaf, QMWare, QuEra, Xanadu Pennylane, Agnostiq, and AWS Bracket have integrated cuQuantum into their simulation frameworks.
+13:1213 minutes, 12 secondsOpen Quantum CUDA is our hybrid GPU-Quantum programming model.
+13:1813 minutes, 18 secondsIonQ, ORCA Computing, Atom, QuEra, Oxford Quantum Circuits, IQM, Pasqal, Quantum Brilliance, Quantinuum, Rigetti, Xanadu, and Anyon have integrated Open Quantum CUDA.
+13:3513 minutes, 35 secondsError correction on a large number of qubits is necessary to recover data from quantum noise and decoherence.
+13:4213 minutes, 42 secondsToday, we are announcing a quantum control link, developed in partnership with Quantum Machines that connects NVIDIA GPUs to a quantum computer to do error correction at extremely high speeds.
+13:5613 minutes, 56 secondsThough commercial quantum computers are still a decade or two away, we are delighted to support this large and vibrant research community with NVIDIA Quantum.
+14:0514 minutes, 5 secondsEnterprises worldwide use Apache Spark to process data lakes and warehouses SQL queries, graph analytics, and recommender systems.
+14:1614 minutes, 16 secondsSpark-RAPIDS is NVIDIA’s accelerated Apache Spark data processing engine.
+14:2214 minutes, 22 secondsData processing is the leading workload of the world’s $500B cloud computing spend.
+14:3014 minutes, 30 secondsSpark-RAPIDS now accelerates major cloud data processing platforms, including GCP Dataproc Amazon EMR, Databricks, and Cloudera.
+14:4314 minutes, 43 secondsRecommender systems use vector databases to store, index, search, and retrieve massive datasets of unstructured data.
+14:5114 minutes, 51 secondsA new important use-case of vector databases is large language models to retrieve domain-specific or proprietary facts that can be queried during text generation.
+15:0415 minutes, 4 secondsWe are introducing a new library, RAFT, to accelerate indexing, loading the data and retrieving a batch of neighbors for a single query.
+15:1515 minutes, 15 secondsWe are bringing the acceleration of RAFT to Meta’s open-source FAISS AI Similarity Search, Milvus open-source vector DB
+15:2515 minutes, 25 secondsused by over 1,000 organizations, and Redis with over 4B docker pulls.
+15:3215 minutes, 32 secondsVector databases will be essential for organizations building proprietary large language models.
+15:3815 minutes, 38 secondsTwenty-two years ago, operations research scientists Li and Lim posted a series of challenging pickup and delivery problems.
+15:4815 minutes, 48 secondsPDP shows up in manufacturing, transportation, retail and logistics, and even disaster relief.
+15:5515 minutes, 55 secondsPDP is a generalization of the Traveling Salesperson Problem and is NP-hard meaning there is no efficient algorithm to find an exact solution.
+16:0616 minutes, 6 secondsThe solution time grows factorially as the problem size increases.
+16:1116 minutes, 11 secondsUsing an evolution algorithm and accelerated computing to analyze 30 billion moves per second
+16:1816 minutes, 18 seconds NVIDIA cuOpt has broken the world record and discovered the best solution for Li&Lim’s challenge.
+16:2616 minutes, 26 secondsAT&T routinely dispatches 30,000 technicians to service 13 million customers across 700 geographic zones.
+16:3716 minutes, 37 secondsToday, running on CPUs, AT&T’s dispatch optimization takes overnight.
+16:4316 minutes, 43 secondsAT&T wants to find a dispatch solution in real time that continuously optimizes for urgent customer needs
+16:5116 minutes, 51 secondsand overall customer satisfaction, while adjusting for delays and new incidents that arise.
+16:5816 minutes, 58 secondsWith cuOpt, AT&T can find a solution 100X faster and update their dispatch in real time.
+17:0817 minutes, 8 secondsAT&T has adopted a full suite of NVIDIA AI libraries.
+17:1217 minutes, 12 secondsIn addition to Spark-RAPIDS and cuOPT, they’re using Riva for conversational AI and Omniverse for digital avatars.
+17:2217 minutes, 22 secondsAT&T is tapping into NVIDIA accelerated computing and AI for sustainability, cost savings, and new services.
+17:3117 minutes, 31 secondscuOpt can also optimize logistic services. 400 billion parcels are delivered to 377 billion stops each year.
+17:4217 minutes, 42 secondsDeloitte, Capgemini, Softserve, Accenture, and Quantiphi are using NVIDIA cuOpt to help customers optimize operations.
+17:5317 minutes, 53 secondsNVIDIA’s inference platform consists of three software SDKs. NVIDIA TensorRT is our inference runtime that optimizes for the target GPU.
+18:0318 minutes, 3 secondsNVIDIA Triton is a multi-framework data center inference serving software supporting GPUs and CPUs.
+18:1218 minutes, 12 secondsMicrosoft Office and Teams, Amazon, American Express, and the U.S. Postal Service are among the 40,000 customers using TensorRT and Triton.
+18:2318 minutes, 23 secondsUber uses Triton to serve hundreds of thousands of ETA predictions per second.
+18:2918 minutes, 29 secondsWith over 60 million daily users, Roblox uses Triton to serve models for game recommendations build avatars, and moderate content and marketplace ads.
+18:4118 minutes, 41 secondsWe are releasing some great new features – model analyzer support for model ensembles, multiple concurrent model serving,
+18:5018 minutes, 50 secondsand multi-GPU, multi-node inference for GPT-3 large language models.
+18:5818 minutes, 58 secondsNVIDIA Triton Management Service is our new software that automates the scaling and orchestration of Triton inference instances across a data center.
+19:0919 minutes, 9 secondsTriton Management Service will help you improve the throughput and cost efficiency of deploying your models.
+19:1619 minutes, 16 seconds50-80% of cloud video pipelines are processed on CPUs consuming power and cost and adding latency.
+19:2519 minutes, 25 secondsCV-CUDA for computer vision, and VPF for video processing, are new cloud-scale acceleration libraries.
+19:3519 minutes, 35 secondsCV-CUDA includes 30 computer vision operators for detection, segmentation, and classification.
+19:4319 minutes, 43 secondsVPF is a python video encode and decode acceleration library.
+19:4919 minutes, 49 secondsTencent uses CV-CUDA and VPF to process 300,000 videos per day.
+19:5619 minutes, 56 secondsMicrosoft uses CV-CUDA and VPF to process visual search.
+20:0120 minutes, 1 secondRunway is a super cool company that uses CV-CUDA and VPF to process video for their cloud Generative AI video editing service.
+20:1220 minutes, 12 secondsAlready, 80% of internet traffic is video. User-generated video content is driving significant growth and consuming massive amounts of power.
+20:2220 minutes, 22 secondsWe should accelerate all video processing and reclaim the power. CV-CUDA and VPF are in early access.
+20:3220 minutes, 32 secondsNVIDIA accelerated computing helped achieve a genomics milestone now doctors can draw blood and sequence a patient’s DNA in the same visit.
+20:4220 minutes, 42 secondsIn another milestone, NVIDIA-powered instruments reduced the cost of whole genome sequencing to just $100.
+20:5020 minutes, 50 secondsGenomics is a critical tool in synthetic biology with applications ranging from drug discovery and agriculture to energy production.
+21:0021 minutesNVIDIA Parabricks is a suite of AI-accelerated libraries for end-to-end genomics analysis in the cloud or in-instrument.
+21:1021 minutes, 10 secondsNVIDIA Parabricks is available in every public cloud and genomics platforms like Terra, DNAnexus, and FormBio.
+21:2021 minutes, 20 secondsToday, we’re announcing Parabricks 4.1 and will run on NVIDIA-accelerated genomics instruments
+21:2721 minutes, 27 secondsfrom PacBio, Oxford Nanopore, Ultima, Singular, BioNano, and Nanostring.
+21:3621 minutes, 36 secondsThe world’s $250B medical instruments market is being transformed. Medical instruments will be software-defined and AI powered.
+21:4621 minutes, 46 secondsNVIDIA Holoscan is a software library for real-time sensor processing systems.
+21:5321 minutes, 53 secondsOver 75 companies are developing medical instruments on Holoscan.
+21:5821 minutes, 58 secondsToday, we are announcing Medtronic, the world leader in medical instruments, and NVIDIA are building their AI platform for software-defined medical devices.
+22:1122 minutes, 11 secondsThis partnership will create a common platform for Medtronic systems, ranging from surgical navigation to robotic-assisted surgery.
+22:2022 minutes, 20 secondsToday, Medtronic announced that its next-generation GI Genius system, with AI for early detection of colon cancer is built on NVIDIA Holoscan and will ship around the end of this year.
+22:3422 minutes, 34 secondsThe chip industry is the foundation of nearly every industry.
+22:3822 minutes, 38 secondsChip manufacturing demands extreme precision, producing features 1,000 times smaller than a bacterium and on the order of a single gold atom or a strand of human DNA.
+22:5222 minutes, 52 secondsLithography, the process of creating patterns on a wafer, is the beginning of the chip manufacturing process and consists of two stages – photomask making and pattern projection.
+23:0523 minutes, 5 secondsIt is fundamentally an imaging problem at the limits of physics.
+23:0923 minutes, 9 secondsThe photomask is like a stencil of a chip. Light is blocked or passed through the mask to the wafer to create the pattern.
+23:1923 minutes, 19 secondsThe light is produced by the ASML EUV extreme ultraviolet lithography system.
+23:2523 minutes, 25 secondsEach system is more than a quarter-of-a-billion dollars. ASML EUV uses a radical way to create light.
+23:3323 minutes, 33 secondsLaser pulses firing 50,000 times a second at a drop of tin, vaporizing it, creating a plasma that emits 13.5nm EUV light nearly X-ray.
+23:4723 minutes, 47 secondsMultilayer mirrors guide the light to the mask.
+23:5123 minutes, 51 secondsThe multilayer reflectors in the mask reticle take advantage of interference patterns of the 13.5nm light to create finer features down to 3nm.
+24:0424 minutes, 4 secondsMagic. The wafer is positioned within a quarter of a nanometer and aligned 20,000 times a second to adjust for any vibration.
+24:1624 minutes, 16 secondsThe step before lithography is equally miraculous.
+24:2024 minutes, 20 secondsComputational lithography applies inverse physics algorithms to predict the patterns on the mask that will produce the final patterns on the wafer.
+24:3124 minutes, 31 secondsIn fact, the patterns on the mask do not resemble the final features at all.
+24:3724 minutes, 37 secondsComputational lithography simulates Maxwell’s equations of the behavior of light passing through optics and interacting with photoresists.
+24:4724 minutes, 47 secondsComputational lithography is the largest computation workload in chip design and manufacturing consuming tens of billions of CPU hours annually.
+24:5724 minutes, 57 secondsMassive data centers run 24/7 to create reticles used in lithography systems.
+25:0325 minutes, 3 secondsThese data centers are part of the nearly $200 billion annual CAPEX invested by chip manufacturers.
+25:1125 minutes, 11 secondsComputational lithography is growing fast as algorithm complexity increases enabling the industry to go to 2nm and beyond.
+25:2025 minutes, 20 secondsNVIDIA today is announcing cuLitho, a library for computational lithography.
+25:2625 minutes, 26 secondscuLitho, a massive body of work that has taken nearly four years, and with close collaborations with TSMC,
+25:3325 minutes, 33 secondsASML, and Synopsys, accelerates computational lithography by over 40X.
+25:4025 minutes, 40 secondsThere are 89 reticles for the NVIDIA H100. Running on CPUs, a single reticle currently takes two weeks to process.
+25:5225 minutes, 52 secondscuLitho, running on GPUs, can process a reticle in a single 8-hour shift.
+25:5925 minutes, 59 secondsTSMC can reduce their 40,000 CPU servers used for computational lithography by accelerating with cuLitho
+26:0826 minutes, 8 secondson just 500 DGX H100 systems, reducing power from 35MW to just 5MW.
+26:1726 minutes, 17 secondsWith cuLitho, TSMC can reduce prototype cycle time, increase throughput and reduce the carbon footprint of their manufacturing, and prepare for 2nm and beyond.
+26:2926 minutes, 29 secondsTSMC will be qualifying cuLitho for production starting in June.
+26:3426 minutes, 34 secondsEvery industry needs to accelerate every workload, so that we can reclaim power and do more with less.
+Chapter 3: Data Center Hardware
+26:4326 minutes, 43 secondsOver the past ten years, cloud computing has grown 20% annually into a massive $1T industry.
+26:5226 minutes, 52 secondsSome 30 million CPU servers do the majority of the processing. There are challenges on the horizon.
+26:5926 minutes, 59 secondsAs Moore’s Law ends, increasing CPU performance comes with increased power.
+27:0627 minutes, 6 secondsAnd the mandate to decrease carbon emissions is fundamentally at odds with the need to increase data centers.
+27:1427 minutes, 14 secondsCloud computing growth is power-limited. First and foremost, data centers must accelerate every workload.
+27:2227 minutes, 22 secondsAcceleration will reclaim power. The energy saved can fuel new growth. Whatever is not accelerated will be processed on CPUs.
+27:3127 minutes, 31 secondsThe CPU design point for accelerated cloud datacenters differs fundamentally from the past.
+27:3727 minutes, 37 secondsIn AI and cloud services, accelerated computing offloads parallelizable workloads, and CPUs process other workloads, like web RPC and database queries.
+27:5127 minutes, 51 secondsWe designed the Grace CPU for an AI and cloud-first world, where AI workloads are GPU-accelerated and Grace excels at single-threaded execution and memory processing.
+28:0428 minutes, 4 secondsIt’s not just about the CPU chip. Datacenter operators optimize for throughput and total cost of ownership of the entire datacenter.
+28:1428 minutes, 14 secondsWe designed Grace for high energy-efficiency at cloud datacenter scale.
+28:1928 minutes, 19 secondsGrace comprises 72 Arm cores connected by a super high-speed on-chip scalable coherent fabric that delivers 3.2 TB/sec of cross-sectional bandwidth.
+28:3028 minutes, 30 secondsGrace Superchip connects 144 cores between two CPU dies over a 900 GB/sec low-power chip-to-chip coherent interface.
+28:4228 minutes, 42 secondsThe memory system is LPDDR low-power memory, like used in cellphones, that we specially enhanced for use in datacenters.
+28:5028 minutes, 50 secondsIt delivers 1 TB/s, 2.5x the bandwidth of today’s systems at 1/8th the power.
+28:5828 minutes, 58 secondsThe entire 144-core Grace Superchip module with 1TB of memory is only 5x8 inches.
+29:0829 minutes, 8 secondsIt is so low power it can be air cooled. This is the computing module with passive cooling.
+29:1529 minutes, 15 secondsTwo Grace Superchip computers can fit in a single 1U air-cooled server.
+29:2129 minutes, 21 secondsGrace’s performance and power efficiency are excellent for cloud and scientific computing applications.
+29:2729 minutes, 27 secondsWe tested Grace on a popular Google benchmark, which tests how quickly cloud microservices communicate and the Hi-Bench suite that tests Apache Spark memory-intensive data processing.
+29:4029 minutes, 40 secondsThese kinds of workloads are foundational for cloud datacenters.
+29:4429 minutes, 44 secondsAt microservices, Grace is 1.3X faster than the average of the newest generation x86 CPUs
+29:5329 minutes, 53 secondsand 1.2X faster at data processing And that higher performance is achieved using only 60% of the power measured at the full server node.
+30:0530 minutes, 5 secondsCSPs can outfit a power-limited data center with 1.7X more Grace servers, each delivering 25% higher throughput.
+30:1830 minutes, 18 secondsAt iso-power, Grace gives CSPs 2X the growth opportunity. Grace is sampling.
+30:2630 minutes, 26 secondsAnd Asus, Atos, Gigabyte, HPE, QCT, Supermicro, Wistron, and ZT are building systems now.
+30:3630 minutes, 36 secondsIn a modern software-defined data center, the operating system doing virtualization, network, storage, and security can consume nearly half of the datacenter’s CPU cores and associated power.
+30:5030 minutes, 50 secondsDatacenters must accelerate every workload to reclaim power and free CPUs for revenue-generating workloads.
+30:5930 minutes, 59 secondsNVIDIA BlueField offloads and accelerates the datacenter operating system and infrastructure software.
+31:0531 minutes, 5 secondsOver two dozen ecosystem partners, including Check Point, Cisco, DDN, Dell EMC
+31:1331 minutes, 13 secondsJuniper, Palo Alto Networks, Red Hat, and VMWare, use BlueField’s datacenter acceleration technology to run their software platforms more efficiently.
+31:2431 minutes, 24 secondsBlueField-3 is in production and adopted by leading cloud service providers, Baidu, CoreWeave, JD.com, Microsoft Azure, Oracle OCI, and Tencent Games, to accelerate their clouds.
+Chapter 4: DGX AI Supercomputer
+31:3931 minutes, 39 secondsNVIDIA accelerated computing starts with DGX the world’s AI supercomputer the engine behind the large language model breakthrough.
+31:4931 minutes, 49 secondsI hand-delivered the world’s first DGX to OpenAI. Since then, half of the Fortune 100 companies have installed DGX AI supercomputers.
+31:5931 minutes, 59 secondsDGX has become the essential instrument of AI. The GPU of DGX is eight H100 modules.
+32:0832 minutes, 8 secondsH100 has a Transformer Engine designed to process models like the amazing ChatGPT, which stands for Generative Pre-trained Transformers.
+32:2032 minutes, 20 secondsThe eight H100 modules are NVLINK’d to each other across NVLINK switches to allow fully non-blocking transactions.
+32:2932 minutes, 29 secondsThe eight H100s work as one giant GPU. The computing fabric is one of the most vital systems of the AI supercomputer.
+32:3832 minutes, 38 seconds400 Gbps ultra-low latency NVIDIA Quantum InfiniBand with in-network processing
+32:4632 minutes, 46 secondsconnects hundreds and thousands of DGX nodes into an AI supercomputer.
+32:5232 minutes, 52 secondsNVIDIA DGX H100 is the blueprint for customers building AI infrastructure worldwide.
+32:5932 minutes, 59 secondsIt is now in full production. I am thrilled that Microsoft announced Azure is opening private previews to their H100 AI supercomputer.
+33:0933 minutes, 9 secondsOther systems and cloud services will soon come from Atos, AWS, Cirrascale, CoreWeave, Dell, Gigabyte, Google, HPE, Lambda Labs, Lenovo, Oracle, Quanta, and SuperMicro.
+33:2633 minutes, 26 secondsThe market for DGX AI supercomputers has grown significantly.
+33:3133 minutes, 31 secondsOriginally used as an AI research instrument, DGX AI supercomputers are expanding into operation
+33:4033 minutes, 40 secondsrunning 24/7 to refine data and process AI.
+33:4633 minutes, 46 secondsDGX supercomputers are modern AI factories. We are at the iPhone moment of AI.
+Chapter 5: DGX Cloud & Generative AI
+33:5633 minutes, 56 secondsStart-ups are racing to build disruptive products and business models, while incumbents are looking to respond.
+34:0334 minutes, 3 secondsGenerative AI has triggered a sense of urgency in enterprises worldwide to develop AI strategies.
+34:1134 minutes, 11 secondsCustomers need to access NVIDIA AI easier and faster.
+34:1734 minutes, 17 secondsWe are announcing NVIDIA DGX Cloud through partnerships with Microsoft Azure, Google GCP, and Oracle OCI
+34:2734 minutes, 27 secondsto bring NVIDIA DGX AI supercomputers to every company, instantly, from a browser.
+34:3634 minutes, 36 secondsDGX Cloud is optimized to run NVIDIA AI Enterprise, the world’s leading acceleration library suite for end-to-end development and deployment of AI.
+34:4934 minutes, 49 secondsDGX Cloud offers customers the best of NVIDIA AI and the best of the world’s leading cloud service providers.
+34:5734 minutes, 57 secondsThis partnership brings NVIDIA’s ecosystem to the CSPs, while amplifying NVIDIA’s scale and reach.
+35:0635 minutes, 6 secondsThis win-win partnership gives customers racing to engage Generative AI instant access to NVIDIA in global-scale clouds.
+35:1635 minutes, 16 secondsWe’re excited by the speed, scale, and reach of this cloud extension of our business model.
+35:2335 minutes, 23 secondsOracle Cloud Infrastructure, OCI, will be the first NVIDIA DGX Cloud.
+35:3035 minutes, 30 secondsOCI has excellent performance. They have a two-tier computing fabric and management network.
+35:3735 minutes, 37 secondsNVIDIA’s CX-7, with the industry’s best RDMA, is the computing fabric. And BlueField-3 will be the infrastructure processor for the management network.
+35:4935 minutes, 49 secondsThe combination is a state-of-the-art DGX AI supercomputer that can be offered as a multi-tenant cloud service.
+35:5735 minutes, 57 secondsWe have 50 early access enterprise customers, spanning consumer internet and software, healthcare media and entertainment, and financial services.
+36:0736 minutes, 7 secondsChatGPT, Stable Diffusion, DALL-E, and Midjourney have awakened the world to Generative AI.
+36:1736 minutes, 17 secondsThese applications’ ease-of-use and impressive capabilities attracted over a hundred million users in just a few months - ChatGPT is the fastest-growing application in history.
+36:3236 minutes, 32 secondsNo training is necessary. Just ask these models to do something.
+36:3736 minutes, 37 secondsThe prompts can be precise or ambiguous. If not clear, through conversation, ChatGPT learns your intentions.
+36:4536 minutes, 45 secondsThe generated text is beyond impressive.
+36:4936 minutes, 49 secondsChatGPT can compose memos and poems, paraphrase a research paper, solve math problems, highlight key points of a contract, and even code software programs.
+37:0237 minutes, 2 secondsChatGPT is a computer that not only runs software but writes software.
+37:1037 minutes, 10 secondsMany breakthroughs led to Generative AI. Transformers learn context and meaning from the relationships and dependencies of data, in parallel and at large scale.
+37:2237 minutes, 22 secondsThis led to large language models that learn from so much data they can perform downstream tasks without explicit training.
+37:3137 minutes, 31 secondsAnd diffusion models, inspired by physics, learn without supervision to generate images.
+37:3837 minutes, 38 secondsIn just over a decade, we went from trying to recognize cats to generating realistic images of a cat
+37:4637 minutes, 46 secondsin a space suit walking on the moon. Generative AI is a new kind of computer — one that we program in human language.
+37:5737 minutes, 57 secondsThis ability has profound implications. Everyone can direct a computer to solve problems.
+38:0638 minutes, 6 secondsThis was a domain only for computer programmers. Now everyone is a programmer.
+38:1438 minutes, 14 secondsGenerative AI is a new computing platform like PC, internet, mobile, and cloud.
+38:2238 minutes, 22 secondsAnd like in previous computing eras, first-movers are creating new applications and founding new companies to capitalize on Generative AI’s ability to automate and co-create.
+38:3338 minutes, 33 secondsDebuild lets users design and deploy web applications just by explaining what they want.
+38:4038 minutes, 40 secondsGrammarly is a writing assistant that considers context. Tabnine helps developers write code.
+38:4838 minutes, 48 secondsOmnekey generates customized ads and copy. Kore.ai is a virtual customer service agent.
+38:5738 minutes, 57 secondsJasper generates marketing material. Jasper has written nearly 5 billion words, reducing time to generate the first draft by 80%.
+39:0739 minutes, 7 secondsInsilico uses AI to accelerate drug design. Absci is using AI to predict therapeutic antibodies.
+39:1439 minutes, 14 secondsGenerative AI will reinvent nearly every industry. Many companies can use one of the excellent Generative AI APIs coming to market.
+39:2539 minutes, 25 secondsSome companies need to build custom models, with their proprietary data, that are experts in their domain.
+39:3439 minutes, 34 secondsThey need to set up usage guardrails and refine their models to align with their company’s safety, privacy, and security requirements.
+39:4439 minutes, 44 secondsThe industry needs a foundry, a TSMC, for custom large language models.
+39:5139 minutes, 51 secondsToday, we announce the NVIDIA AI Foundations a cloud service for customers needing to build, refine, and operate
+40:0240 minutes, 2 secondscustom LLMlarge language models and Generative AI trained with their proprietary data and for their domain-specific tasks.
+40:1040 minutes, 10 secondsNVIDIA AI Foundations comprises Language, Visual, and Biology model-making services.
+40:1840 minutes, 18 secondsNVIDIA Nemo is for building custom language text-to-text generative models.
+40:2340 minutes, 23 secondsCustomers can bring their model or start with the Nemo pre-trained language models, ranging from GPT-8, GPT-43 and GPT-530 billion parameters.
+40:3740 minutes, 37 secondsThroughout the entire process, NVIDIA AI experts will work with you, from creating your proprietary model to operations.
+40:4440 minutes, 44 secondsLet’s take a look. Generative models, like NVIDIA’s 43B foundational model, learn by training on billions of sentences and trillions of words.
+40:5440 minutes, 54 secondsAs the model converges, it begins to understand the relationships between words and their underlying concepts captured in the weights in the embedding space of the model.
+41:0541 minutes, 5 secondsTransformer models use a technique called self attention: a mechanism designed to learn dependencies and relationships within a sequence of words.
+41:1441 minutes, 14 secondsThe result is a model that provides the foundation for a ChatGPT-like experience.
+41:2041 minutes, 20 secondsThese generative models require expansive amounts of data deep AI expertise for data processing and distributed training
+41:2841 minutes, 28 seconds and large scale compute to train, deploy and maintain at the pace of innovation.
+41:3541 minutes, 35 secondsEnterprises can fast-track their generative AI adoption with NVIDIA NeMo service running on NVIDIA DGX Cloud.
+41:4341 minutes, 43 secondsThe quickest path is starting with one of NVIDIA’s state-of-the-art pre-trained foundation models.
+41:4841 minutes, 48 secondsWith the NeMo service, organizations can easily customize a model with p-tuning to teach it specialized skills like summarizing financial documents
+41:5741 minutes, 57 secondscreating brand-specific content and composing emails with personalized writing styles.
+42:0342 minutes, 3 secondsConnecting the model to a proprietary knowledge base ensures that responses are accurate, current and cited for their business.
+42:1142 minutes, 11 secondsNext, they can provide guardrails by adding logic and monitoring inputs, outputs, toxicity, and bias thresholds
+42:2342 minutes, 23 secondsso it operates within a specified domain and prevents undesired responses.
+42:2842 minutes, 28 secondsAfter putting the model to work, it can continuously improve with reinforcement learning based on user interactions.
+42:3642 minutes, 36 secondsAnd NeMo’s playground is available for rapid prototyping before moving to the cloud API for larger-scale evaluation and application integration.
+42:4642 minutes, 46 secondsSign up for the NVIDIA NeMo service today to codify your enterprise’s knowledge into a personalized AI model that you control.
+42:5542 minutes, 55 secondsPicasso is a visual language model-making service for customers who want to build custom models trained with licensed or proprietary content.
+43:0743 minutes, 7 secondsLet’s take a look. Generative AI is transforming how visual content is created.
+43:1743 minutes, 17 secondsBut to realize its full potential, enterprises need massiveamounts of copyright-cleared data, AI experts, and an AI supercomputer.
+43:2643 minutes, 26 secondsNVIDIA Picasso is a cloud service for building and deploying generative AI-powered image, video, and 3D applications.
+43:3443 minutes, 34 secondsWith it, enterprises, ISVs, and service providers can deploy their own models.
+43:4043 minutes, 40 secondsWe're working with premier partners to bring generative AI capabilities to every industry Organizations can also start with NVIDIA Edify models and train them on their data to create a product or service.
+43:5343 minutes, 53 secondsThese models generate images, videos, and 3D assets.
+43:5743 minutes, 57 secondsTo access generative AI models applications send an API call with text prompts and metadata to Picasso.
+44:0544 minutes, 5 secondsPicasso uses the appropriate model running on NVIDIA DGX Cloud to send back the generated asset to the application.
+44:1244 minutes, 12 secondsThis can be a photorealistic image, a high-resolution video, or a detailed 3D geometry.
+44:2444 minutes, 24 secondsGenerated assets can be imported into editing tools or into NVIDIA Omniverse to build photorealistic virtual worlds, metaverse applications, and digital twin simulations.
+44:3644 minutes, 36 secondsWith NVIDIA Picasso services running on NVIDIA DGX Cloud you can streamline training, optimization, and inference needed to build custom generative AI applications.
+44:4744 minutes, 47 secondsSee how NVIDIA Picasso can bring transformative generative AI capabilities into your applications.
+44:5444 minutes, 54 secondsWe are delighted that Getty Images will use the Picasso service to build Edify-image and Edify-video generative models
+45:0345 minutes, 3 secondstrained on their rich library of responsibly licensed professional images and video assets.
+45:1045 minutes, 10 secondsEnterprises will be able to create custom images and video with simple text or image prompts.
+45:1745 minutes, 17 secondsShutterstock is developing an Edify-3D generative model trained on their professional image, 3D, and video assets library.
+45:2745 minutes, 27 secondsShutterstock will help simplify the creation of 3D assets for creative production, digital twins and virtual collaboration, making these workflows faster and easier for enterprises to implement.
+45:4045 minutes, 40 secondsAnd I’m thrilled to announce a significant expansion of our long-time partnership with Adobe
+45:4745 minutes, 47 secondsto build a set of next-generation AI capabilities for the future of creativity integrating generative AI into the everyday workflows of marketers and creative professionals.
+46:0046 minutesThe new Generative AI models will be optimized for image creation, video, 3D, and animation.
+46:0746 minutes, 7 secondsTo protect artists’ rights, Adobe is developing with a focus on commercial viability and proper content attribution powered by Adobe’s Content Authenticity Initiative.
+46:2046 minutes, 20 secondsOur third language domain is biology.
+46:2346 minutes, 23 secondsDrug discovery is a nearly $2T industry with $250B dedicated to R&D.
+46:3146 minutes, 31 secondsNVIDIA’s Clara is a healthcare application framework for imaging instruments, genomics, and drug discovery.
+46:4046 minutes, 40 secondsThe industry is now jumping onto generative AI to discover disease targets design novel molecules or protein-based drugs, and predict the behavior of the medicines in the body.
+46:5346 minutes, 53 secondsInsilico Medicine, Exscientia, Absci, and Evozyme, are among hundreds of new AI drug discovery start-ups.
+47:0347 minutes, 3 secondsSeveral have discovered novel targets or drug candidates and have started human clinical trials.
+47:1047 minutes, 10 secondsBioNeMo helps researchers create fine-tune, and serve custom models with their proprietary data.
+47:1747 minutes, 17 secondsLet’s take a look.
+47:2047 minutes, 20 secondsThere are 3 key stages to drug discovery discovering the biology that causes disease
+47:2547 minutes, 25 secondsdesigning new molecules - whether those are small-molecules, proteins or antibodies and finally screening how those molecules interact with each other.
+47:3647 minutes, 36 secondsToday, Generative AI is transforming every step of the drug discovery process.
+47:4147 minutes, 41 secondsNVIDIA BioNeMo Service provides state-of-the-art generative AI models for drug discovery.
+47:4747 minutes, 47 secondsIt’s available as a cloud service, providing instant and easy access to accelerated drug discovery workflows.
+47:5547 minutes, 55 secondsBioNeMo includes models like AlphaFold, ESMFold and OpenFold for 3D protein structure prediction.
+48:0348 minutes, 3 secondsProtGPT for protein generation, ESM1 and ESM2 for protein property prediction
+48:1048 minutes, 10 secondsMegaMolBART and MoFlow and for molecule generation and DiffDock for molecular docking.
+48:1748 minutes, 17 secondsDrug discovery teams can use the models through BioNeMo’s web interface or cloud APIs.
+48:2348 minutes, 23 secondsHere is an example of using NVIDIA BioNeMo for drug discovery virtual screening.
+48:2848 minutes, 28 secondsGenerative models can now read a proteins amino acid sequence and in seconds, accurately predict the structure of a target protein.
+48:3748 minutes, 37 secondsThey can also generate molecules with desirable ADME properties that optimize how a drug behaves in the body.
+48:4448 minutes, 44 secondsGenerative models can even predict the 3D interactions of a protein and molecule accelerating the discovery of optimal drug candidates.
+48:5348 minutes, 53 secondsWith NVIDIA DGX Cloud BioNeMo also provides on-demand super computing infrastructure to further optimize and train models,
+49:0149 minutes, 1 secondsaving teams valuable time and money so they can focus on discovering life saving medicines. The new AI drug discovery pipelines are here.
+49:1049 minutes, 10 secondsSign up for access for NVIDIA BioNeMo Service.
+49:1549 minutes, 15 secondsWe will continue to work with the industry to include models into BioNemo that encompass the end-to-end workflow of drug discovery and virtual screening.
+49:2549 minutes, 25 secondsAmgen, AstraZeneca, Insilico Medicine, Evozyne, Innophore, and Alchemab Therapeutics are early access users of BioNeMo.
+49:3749 minutes, 37 secondsNVIDIA AI Foundations, a cloud service, a foundry, for building custom language models and Generative AI.
+Chapter 6: New Inference Platform
+49:4749 minutes, 47 secondsSince AlexNet a decade ago, deep learning has opened giant new markets — automated driving, robotics, smart speakers, and reinvented how we shop, consume news, and enjoy music.
+50:0250 minutes, 2 secondsThat’s just the tip of the iceberg.
+50:0550 minutes, 5 secondsAI is at an inflection point as Generative AI has started a new wave of opportunities, driving a step-function increase in inference workloads.
+50:1750 minutes, 17 secondsAI can now generate diverse data, spanning voice, text, images, video, and 3D graphics to proteins and chemicals.
+50:2950 minutes, 29 secondsDesigning a cloud data center to process Generative AI is a great challenge.
+50:3550 minutes, 35 secondsOn the one hand, a single type of accelerator is ideal, because it allows the datacenter to be elastic and handle the unpredictable peaks and valleys of traffic.
+50:4750 minutes, 47 secondsOn the other hand, no one accelerator can optimally process the diversity of algorithms, models, data types, and sizes.
+50:5650 minutes, 56 secondsNVIDIA's One Architecture platform offers both acceleration and elasticity.
+51:0451 minutes, 4 secondsToday, we are announcing our new inference platform - four configurations - one architecture - one software stack.
+51:1551 minutes, 15 secondsEach configuration is optimized for a class of workloads.
+51:1951 minutes, 19 secondsFor AI video workloads, we have L4 optimized for video decoding and transcoding, video content moderation,
+51:2851 minutes, 28 secondsand video call features like background replacement, relighting, making eye contact, transcription, and real-time language translation.
+51:3951 minutes, 39 secondsMost cloud videos today are processed on CPUs.
+51:4251 minutes, 42 secondsOne 8-GPU L4 server will replace over a hundred dual-socket CPU servers for processing AI Video.
+51:5251 minutes, 52 secondsSnap is a leading user of NVIDIA AI for computer vision and recommender systems.
+51:5751 minutes, 57 secondsSnap will use L4 for AV1 video processing, generative AI, and augmented reality.
+52:0552 minutes, 5 secondsSnapchat users upload hundreds of millions of videos every day.
+52:1052 minutes, 10 secondsGoogle announced today NVIDIA L4 on GCP.
+52:1652 minutes, 16 secondsNVIDIA and Google Cloud are working to deploy major workloads on L4. Let me highlight five.
+52:2252 minutes, 22 secondsFirst, we’re accelerating inference for generative AI models for cloud services like Wombo and Descript.
+52:3152 minutes, 31 secondsSecond, we’re integrating Triton Inference Server with Google Kubernetes Engine and VertexAI.
+52:3952 minutes, 39 secondsThird, we’re accelerating Google Dataproc with NVIDIA Spark-RAPIDS.
+52:4452 minutes, 44 secondsFourth, we’re accelerating AlphaFold, and UL2 and T5 large language models.
+52:5052 minutes, 50 secondsAnd fifth, we are accelerating Google Cloud’s Immersive Stream that renders 3D and AR experiences.
+52:5752 minutes, 57 secondsWith this collaboration, Google GCP is a premiere NVIDIA AI cloud.
+53:0453 minutes, 4 secondsWe look forward to telling you even more about our collaboration very soon.
+53:0853 minutes, 8 secondsFor Omniverse, graphics rendering and generative AI like text-to-image and text-to-video, we are announcing L40.
+53:1853 minutes, 18 secondsL40 is up to 10 times the performance of NVIDIA’s T4, the most popular cloud inference GPU.
+53:2653 minutes, 26 secondsRunway is a pioneer in Generative AI. Their research team was a key creator of Stable Diffusion and its predecessor, Latent Diffusion.
+53:3653 minutes, 36 secondsRunway is inventing generative AI models for creating and editing content.
+53:4153 minutes, 41 secondsWith over 30 AI Magic Tools, their service is revolutionizing the creative process, all from the cloud.
+53:4953 minutes, 49 secondsLet's take a look. Runway is making amazing AI-powered video editing and image creation tools accessible to everyone.
+53:5753 minutes, 57 secondsPowered by the latest generation of NVIDIA GPUs running locally or in the cloud, Runway makes it possible to remove an object from a video with just a few brush strokes.
+54:0754 minutes, 7 secondsOr apply different styles to video using just an input image. Or change the background or the foreground of a video.
+54:1554 minutes, 15 secondsWhat used to take hours using conventional tools can now be completed with professional broadcast quality results in just a few minutes.
+54:2454 minutes, 24 secondsRunway does this by utilizing CV-CUDA, an open-source project that enables developers to build highly efficient GPU-accelerated pre- and post-processing pipelines for computer vision workloads and scale them into the cloud.
+54:3854 minutes, 38 secondsWith NVIDIA technology, Runway is able to make impossible things to give the best experience to content creators.
+54:4554 minutes, 45 secondsWhat previously limited pros can now be done by you.
+54:4954 minutes, 49 secondsIn fact, Runway is used in Oscar-nominated Hollywood films and we are placing this technology in the hands of the world's creators.
+55:0855 minutes, 8 secondsLarge language models like ChatGPT are a significant new inference workload.
+55:1455 minutes, 14 secondsGPT models are memory and computationally intensive.
+55:1955 minutes, 19 secondsFurthermore, inference is a high-volume, scale-out workload and requires standard commodity servers.
+55:2655 minutes, 26 secondsFor large language model inference, like ChatGPT, we are announcing a new Hopper GPU — the PCIE H100
+55:3755 minutes, 37 secondswith dual-GPU NVLINK. The new H100 has 94GB of HBM3 memory.
+55:4655 minutes, 46 secondsH100 can process the 175-billion-parameter GPT-3 and supporting commodity PCIE servers make it easy to scale out.
+55:5655 minutes, 56 secondsThe only GPU in the cloud today that can practically process ChatGPT is HGX A100.
+56:0556 minutes, 5 secondsCompared to HGX A100 for GPT-3 processing, a standard server with four pairs of H100 with dual-GPU NVLINK is up to 10X faster.
+56:2056 minutes, 20 secondsH100 can reduce large language model processing costs by an order of magnitude.
+56:2656 minutes, 26 secondsGrace Hopper is our new superchip that connects Grace CPU and Hopper GPU over a high-speed 900 GB/sec coherent chip-to-chip interface.
+56:3956 minutes, 39 secondsGrace Hopper is ideal for processing giant data sets like AI databases for recommender systems and large language models.
+56:4856 minutes, 48 secondsToday, CPUs, with large memory, store and query giant embedding tables then transfer results to GPUs for inference.
+56:5956 minutes, 59 secondsWith Grace-Hopper, Grace queries the embedding tables and transfers the results directly to Hopper across the high-speed interface – 7 times faster than PCIE.
+57:1157 minutes, 11 secondsCustomers want to build AI databases several orders of magnitude larger. Grace-Hopper is the ideal engine.
+57:2057 minutes, 20 secondsThis is NVIDIA's inference platform – one architecture for diverse AI workloads, and maximum datacenter acceleration and elasticity.
+Chapter 7: NVIDIA Omniverse
+57:3357 minutes, 33 secondsThe world’s largest industries make physical things, but they want to build them digitally.
+57:4057 minutes, 40 secondsOmniverse is a platform for industrial digitalization that bridges digital and physical.
+57:4857 minutes, 48 secondsIt lets industries design, build, operate, and optimize physical products and factories digitally, before making a physical replica.
+57:5857 minutes, 58 secondsDigitalization boosts efficiency and speed and saves money.
+58:0358 minutes, 3 secondsOne use of Omniverse is the virtual bring-up of a factory, where all of its machinery is integrated digitally before the real factory is built.
+58:1258 minutes, 12 secondsThis reduces last-minute surprises, change orders, and plant opening delays.
+58:1858 minutes, 18 secondsVirtual factory integration can save billions for the world’s factories.
+58:2358 minutes, 23 secondsThe semiconductor industry is investing half a trillion dollars to build a record 84 new fabs.
+58:3258 minutes, 32 secondsBy 2030, auto manufacturers will build 300 factories to make 200 million electric vehicles.
+58:4058 minutes, 40 secondsAnd battery makers are building 100 more mega factories.
+58:4658 minutes, 46 secondsDigitalization is also transforming logistics, moving goods through billions of square feet of warehouses worldwide.
+58:5658 minutes, 56 secondsLet’s look at how Amazon uses Omniverse to automate, optimize, and plan its autonomous warehouses.
+59:0659 minutes, 6 secondsAmazon Robotics has manufactured and deployed the largest fleet of mobile industrial robots in the world.
+59:1459 minutes, 14 secondsThe newest member of this robotic fleet is Proteus, Amazon's first fully autonomous warehouse robot.
+59:2059 minutes, 20 secondsProteus is built to move through our facilities using advanced safety, perception, and navigation technology.
+59:2759 minutes, 27 secondsLet's see how NVIDIA Isaac Sim, built on Omniverse is creating physically accurate, photoreal simulations to help accelerate Proteus deployments.
+59:3759 minutes, 37 secondsProteus features multiple sensors that include cameras, lidars, and ultrasonic sensors to power it’s autonomy software systems.
+59:4659 minutes, 46 secondsThe Proteus team needed to improve the performance of a neural network that read fiducial markers and helped the robot determine its location on the map.
+59:5459 minutes, 54 secondsIt takes lots of data—and the right kind—to train the ML models that are driven by the robot sensor input.
+1:00:011 hour, 1 secondWith Omniverse Replicator in Isaac Sim, Amazon Robotics was able to generate large photoreal synthetic datasets that improved the marker detection success rate from 88.6% to 98%.
+1:00:141 hour, 14 secondsThe use of the synthetic data generated by Omniverse Replicator also sped up development times, from months to days, as we were able to iteratively test and train our models much faster than when only using real data.
+1:00:271 hour, 27 secondsTo enable new autonomous capabilities for the expanding fleet of Proteus robots, Amazon Robotics is working towards closing the gap from simulation to reality, building large scale multi-sensor, multi-robot simulations.
+1:00:411 hour, 41 secondsWith Omniverse, Amazon Robotics will optimize operations with full fidelity warehouse digital twins.
+1:00:491 hour, 49 secondsWhether we're generating synthetic data or developing new levels of autonomy, Isaac Sim on Omniverse helps the Amazon Robotics team save time and money as we deploy Proteus across our facilities.
+1:01:051 hour, 1 minute, 5 secondsOmniverse has unique technologies for digitalization.
+1:01:081 hour, 1 minute, 8 secondsAnd Omniverse is the premier development platform for USD, which serves as a common language that lets teams collaborate to create virtual worlds and digital twins.
+1:01:211 hour, 1 minute, 21 secondsOmniverse is physically based, mirroring the laws of physics. It can connect to robotic systems and operate with hardware-in-the-loop.
+1:01:311 hour, 1 minute, 31 secondsIt features Generative AI to accelerate the creation of virtual worlds. And Omniverse can manage data sets of enormous scale.
+1:01:411 hour, 1 minute, 41 secondsWe've made significant updates to Omniverse in every area. Let’s take a look.
+1:04:121 hour, 4 minutes, 12 secondsNearly 300,000 creators and designers have downloaded Omniverse.
+1:04:181 hour, 4 minutes, 18 secondsOmniverse is not a tool, but a USD network and shared database, a fabric connecting to design tools used across industries.
+1:04:291 hour, 4 minutes, 29 secondsIt connects, composes, and simulates the assets created by industry-leading tools.
+1:04:361 hour, 4 minutes, 36 secondsWe are delighted to see the growth of Omniverse connections. Each connection links the ecosystem of one platform to the ecosystems of all the others.
+1:04:471 hour, 4 minutes, 47 secondsOmniverse’s network of networks is growing exponentially. Bentley Systems LumenRT is now connected.
+1:04:551 hour, 4 minutes, 55 secondsSo are Siemens Teamcenter, NX, and Process Simulate, Rockwell Automation Emulate 3D, Cesium, Unity, and many more.
+1:05:061 hour, 5 minutes, 6 secondsLet’s look at the digitalization of the $3T auto industry and see how car companies are evaluating Omniverse in their workflows.
+1:05:161 hour, 5 minutes, 16 secondsVolvo Cars and GM use Omniverse USD Composer to connect and unify their asset pipelines.
+1:05:241 hour, 5 minutes, 24 secondsGM connects designers, sculptors, and artists using Alias, Siemens NX, Unreal, Maya, 3ds Max,
+1:05:331 hour, 5 minutes, 33 secondsand virtually assembles the components into a digital twin of the car.
+1:05:381 hour, 5 minutes, 38 seconds In engineering and simulation, they visualize the power flow aerodynamics in Omniverse.
+1:05:451 hour, 5 minutes, 45 secondsFor next-generation Mercedes-Benz and Jaguar Land Rover vehicles, engineers use Drive Sim in Omniverse to generate
+1:05:541 hour, 5 minutes, 54 secondssynthetic data to train AI models, validate the active-safety system against a virtual NCAP driving test, and simulate real driving scenarios.
+1:06:061 hour, 6 minutes, 6 secondsOmniverse’s generative AI reconstructs previously driven routes into 3D so past experiences can be reenacted or modified.
+1:06:171 hour, 6 minutes, 17 secondsWorking with Idealworks, BMW uses Isaac Sim in Omniverse to generate synthetic data and scenarios to train factory robots.
+1:06:261 hour, 6 minutes, 26 secondsLotus is using Omniverse to virtually assemble welding stations. Toyota is using Omniverse to build digital twins of their plants.
+1:06:361 hour, 6 minutes, 36 secondsMercedes-Benz uses Omniverse to build, optimize, and plan assembly lines for new models.
+1:06:431 hour, 6 minutes, 43 secondsRimac and Lucid Motors use Omniverse to build digital stores from actual design data that faithfully represent their cars.
+1:06:521 hour, 6 minutes, 52 secondsBMW is using Omniverse to plan operations across nearly three dozen factories worldwide.
+1:06:591 hour, 6 minutes, 59 secondsAnd they are building a new EV factory, completely in Omniverse, two years before the physical plant opens.
+1:07:081 hour, 7 minutes, 8 secondsLet's visit. The world’s industries are accelerating digitalization with over $3.4 trillion being invested in the next three years.
+1:07:181 hour, 7 minutes, 18 secondsWe at BMW strive to be leading edge in automotive digitalization. With NVIDIA Omniverse and AI we set up new factories faster and produce more efficiently than ever.
+1:07:291 hour, 7 minutes, 29 secondsThis results in significant savings for us.
+1:07:311 hour, 7 minutes, 31 secondsIt all starts with planning – a complex process in which we need to connect many tools, datasets and specialists around the world.
+1:07:391 hour, 7 minutes, 39 secondsTraditionally, we are limited, since data is managed separately in a variety of systems and tools. Today, we’ve changed all that.
+1:07:471 hour, 7 minutes, 47 secondsWe are developing custom Omniverse applications to connect our existing tools, know-how and teams all in a unified view.
+1:07:561 hour, 7 minutes, 56 secondsOmniverse is cloud-native and cloud-agnostic enabling teams to collaborate across our virtual factories from everywhere.
+1:08:041 hour, 8 minutes, 4 secondsI’m about to join a virtual planning session for Debrecen in Hungary – our new EV factory – opening in 2025. Letʼs jump in.
+1:08:131 hour, 8 minutes, 13 secondsPlanner 1: Ah, Milan is joining. Milan: Hello, everyone! Planner 1:Hi Milan – great to see you, we’re in the middle of an optimization loop for our body shop.
+1:08:221 hour, 8 minutes, 22 secondsWould you like to see? Milan: Thanks – I’m highly interested. And I’d like to invite a friend. Planner 1: Sure.
+1:08:291 hour, 8 minutes, 29 secondsJensen: Hey Milan! Good to see you. Milan: Jensen, welcome to our virtual planning session. Jensen: Its great to be here. What are we looking at?
+1:08:381 hour, 8 minutes, 38 secondsMilan: This is our global planning team who are working on a robot cell in Debrecen’s digital twin. Matthias, tell us what’s happening …
+1:08:461 hour, 8 minutes, 46 secondsMatthias: So, we just learned the production concept requires some changes. We’re now reconfiguring the layout to add a new robot into the cell.
+1:08:531 hour, 8 minutes, 53 secondsPlanner 2: Ok, but if we add a new robot, on the logistics side, we’ll need to move our storage container. Planner 3: Alright, let's get this new robot in.
+1:09:061 hour, 9 minutes, 6 secondsMatthias: That’s perfect. But let’s double-check - can we run the cell? Excellent. Jensen: Milan, this is just incredible!
+1:09:151 hour, 9 minutes, 15 secondsVirtual factory integration is essential for every industry. I’m so proud to see what our teams did together. Congratulations!
+1:09:241 hour, 9 minutes, 24 secondsMilan: We are working globally to optimize locally. After planning, operations is king, and we’ve already started!
+1:09:321 hour, 9 minutes, 32 secondsTo celebrate the launch of our virtual plant, I’d like to invite you to open the first digital factory with me. Jensen: I’d be honored. Let’s do it!
+1:09:501 hour, 9 minutes, 50 secondsCar companies employ nearly 14 million people. Digitalization will enhance the industry's efficiency, productivity, and speed.
+1:09:591 hour, 9 minutes, 59 secondsOmniverse is the digital-to-physical operating system to realize industrial digitalization.
+1:10:071 hour, 10 minutes, 7 secondsToday we are announcing three systems designed to run Omniverse.
+1:10:101 hour, 10 minutes, 10 secondsFirst, we’re launching a new generation of workstations powered by NVIDIA Ada RTX GPUs and Intel's newest CPUs.
+1:10:211 hour, 10 minutes, 21 secondsThe new workstations are ideal for doing ray tracing, physics simulation, neural graphics, and generative AI.
+1:10:291 hour, 10 minutes, 29 secondsThey will be available from Boxx, Dell, HP, and Lenovo starting in March.
+1:10:351 hour, 10 minutes, 35 secondsSecond, new NVIDIA OVX servers optimized for Omniverse.
+1:10:411 hour, 10 minutes, 41 secondsOVX consists of L40 Ada RTX server GPUs and our new BlueField-3.
+1:10:471 hour, 10 minutes, 47 secondsOVX servers will be available from Dell, HPE, Quanta, Gigabyte, Lenovo, and Supermicro.
+1:10:551 hour, 10 minutes, 55 secondsEach layer of the Omniverse stack, including the chips, systems, networking, and software are new inventions.
+1:11:051 hour, 11 minutes, 5 secondsBuilding and operating the Omniverse computer requires a sophisticated IT team. We’re going to make Omniverse fast and easy to scale and engage.
+1:11:151 hour, 11 minutes, 15 secondsLet’s take a look. The world’s largest industries are racing to digitalize their physical processes.
+1:11:221 hour, 11 minutes, 22 secondsToday, that’s a complex undertaking.
+1:11:251 hour, 11 minutes, 25 secondsNVIDIA Omniverse Cloud is a platform-as-a-service that provides instant, secure access to managed Omniverse Cloud APIs, workflows, and customizable applications running on NVIDIA OVX.
+1:11:381 hour, 11 minutes, 38 secondsEnterprise teams access the suite of managed services through the web browser Omniverse Launcher or via a custom-built integration.
+1:11:481 hour, 11 minutes, 48 secondsOnce in Omniverse Cloud, enterprise teams can instantly access, extend, and publish foundation applications
+1:11:551 hour, 11 minutes, 55 seconds and workflows - to assemble and compose virtual worlds - generate data to train perception AIs -
+1:12:031 hour, 12 minutes, 3 secondstest and validate autonomous vehicles - or simulate autonomous robots…
+1:12:101 hour, 12 minutes, 10 seconds…accessing and publishing shared data to Omniverse Nucleus.
+1:12:141 hour, 12 minutes, 14 secondsDesigners and engineers working in their favorite 3rd party design tools on RTX workstations, publish edits to Nucleus in parallel.
+1:12:231 hour, 12 minutes, 23 secondsThen when ready to iterate or view their integrated model in Omniverse, can simply open a web browser and log in.
+1:12:311 hour, 12 minutes, 31 secondsAs projects and teams scale, Omniverse Cloud helps optimize cost by provisioning compute resources and licenses as needed.
+1:12:391 hour, 12 minutes, 39 secondsAnd new services and upgrades are automatically provided with real time updates.
+1:12:451 hour, 12 minutes, 45 secondsWith Omniverse Cloud, enterprises can fast-track unified digitalization and collaboration
+1:12:511 hour, 12 minutes, 51 secondsacross major industrial workflows, increasing efficiency, reducing costs and waste, and accelerating the path to innovation.
+1:13:001 hour, 13 minutesSee you in Omniverse!
+1:13:111 hour, 13 minutes, 11 secondsToday, we announce the NVIDIA Omniverse Cloud, a fully managed cloud service.
+1:13:171 hour, 13 minutes, 17 secondsWe’re partnering with Microsoft to bring Omniverse Cloud to the world’s industries.
+1:13:221 hour, 13 minutes, 22 secondsWe will host it in Azure, benefiting from Microsoft’s rich storage, security, applications, and services portfolio.
+1:13:311 hour, 13 minutes, 31 secondsWe are connecting Omniverse Cloud to Microsoft 365 productivity suite, including Teams, OneDrive, SharePoint, and the Azure IoT Digital Twins services.
+1:13:441 hour, 13 minutes, 44 secondsMicrosoft and NVIDIA are bringing Omniverse to hundreds of millions of Microsoft 365 and Azure users.
+1:13:541 hour, 13 minutes, 54 secondsAccelerated computing and AI have arrived. Developers use NVIDIA to speed-up and scale-up to solve problems previously impossible.
+1:14:051 hour, 14 minutes, 5 secondsA daunting challenge is Net Zero. Every company must accelerate every workload to reclaim power.
+1:14:131 hour, 14 minutes, 13 secondsAccelerated computing is a full-stack, datacenter-scale computing challenge.
+1:14:181 hour, 14 minutes, 18 secondsGrace, Grace-Hopper, and BlueField-3 are new chips for super energy-efficient accelerated data centers.
+1:14:271 hour, 14 minutes, 27 secondsAcceleration libraries solve new challenges and open new markets.
+1:14:321 hour, 14 minutes, 32 secondsWe updated 100 acceleration libraries, including cuQuantum for quantum computing, cuOpt for combinatorial optimization, and cuLitho for computational lithography.
+1:14:441 hour, 14 minutes, 44 secondsWe are thrilled to partner with TSMC, ASML, and Synopsys to go to 2nm and beyond.
+1:14:511 hour, 14 minutes, 51 secondsNVIDIA DGX AI Supercomputer is the engine behind the generative large language model breakthrough.
+1:14:581 hour, 14 minutes, 58 secondsThe DGX H100 AI Supercomputer is in production and available soon from an expanding network of OEM and cloud partners worldwide.
+1:15:081 hour, 15 minutes, 8 secondsThe DGX supercomputer is going beyond research and becoming a modern AI factory.
+1:15:151 hour, 15 minutes, 15 secondsEvery company will manufacture intelligence.
+1:15:181 hour, 15 minutes, 18 secondsWe are extending our business model with NVIDIA DGX Cloud by partnering with Microsoft Azure, Google GCP, and Oracle OCI
+1:15:281 hour, 15 minutes, 28 secondsto instantly bring NVIDIA AI to every company, from a browser.
+1:15:341 hour, 15 minutes, 34 secondsDGX Cloud offers customers the best of NVIDIA and the best of the world’s leading CSPs.
+1:15:411 hour, 15 minutes, 41 secondsWe are at the iPhone moment for AI. Generative AI inference workloads have gone into overdrive.
+1:15:481 hour, 15 minutes, 48 secondsWe launched our new inference platform - four configurations - one architecture. L4 for AI video.
+1:15:561 hour, 15 minutes, 56 secondsL40 for Omniverse and graphics rendering. H100 PCIE for scaling out large language model inference.
+1:16:051 hour, 16 minutes, 5 secondsGrace-Hopper for recommender systems and vector databases. NVIDIA’s inference platform enables maximum data center acceleration and elasticity.
+1:16:161 hour, 16 minutes, 16 secondsNVIDIA and Google Cloud are working together to deploy a broad range of inference workloads.
+1:16:221 hour, 16 minutes, 22 secondsWith this collaboration, Google GCP is a premiere NVIDIA AI cloud.
+1:16:291 hour, 16 minutes, 29 secondsNVIDIA AI Foundations is a cloud service, a foundry, for building custom language models and Generative AI.
+1:16:371 hour, 16 minutes, 37 secondsNVIDIA AI Foundations comprises language, visual, and biology model-making services.
+1:16:431 hour, 16 minutes, 43 secondsGetty Images and Shutterstock are building custom visual language models.
+1:16:481 hour, 16 minutes, 48 secondsAnd we're partnering with Adobe to build a set of next-generation AI capabilities for the future of creativity.
+1:16:561 hour, 16 minutes, 56 secondsOmniverse is the digital-to-physical operating system to realize industrial digitalization.
+1:17:031 hour, 17 minutes, 3 secondsOmniverse can unify the end-to-end workflow and digitalize the $3T, 14 million-employee automotive industry.
+1:17:141 hour, 17 minutes, 14 secondsOmniverse is leaping to the cloud. Hosted in Azure, we partner with Microsoft to bring Omniverse Cloud to the world’s industries.
+1:17:241 hour, 17 minutes, 24 secondsI thank our systems, cloud, and software partners, researchers, scientists, and especially our amazing employees for building the NVIDIA accelerated computing ecosystem.
+1:17:361 hour, 17 minutes, 36 secondsTogether, we are helping the world do the impossible. Have a great GTC!
+
+Sync to video time

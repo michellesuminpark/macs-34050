@@ -1,0 +1,1254 @@
+Chapter 1: Opening with Satya Nadella, Microsoft CEO
+0:5050 seconds>> Good morning. It is fantastic to be back in San Francisco build. It is always fun to be a
+0:5656 secondsdeveloper conference to see great change. Developer conferences are always about understanding tech shifts and understanding the new stack.
+1:071 minute, 7 secondsIt is also about really coming to grips with the new opportunity for us as developers, for the companies we
+1:141 minute, 14 secondswork at as well as the broader world. Today we are going to unpack this. This conference is all about
+1:211 minute, 21 secondsthat. If there is one key take away it would be this, how do you all participate fully in this frontier intelligence ecosystem.
+1:341 minute, 34 secondsIt is not about any one piece of technology you hear about or even the platform itself, it is about the value that you can
+1:411 minute, 41 secondsbuild, you can compound, you can create on top of the platform.
+1:501 minute, 50 secondsThat's what the conference will be about and that's what we will focus on. Let's take a look at this AI stack this conference is going
+1:571 minute, 57 secondsto unpack in a great amount of detail. It starts with ubiquitous
+2:062 minutes, 6 secondscompute fabric that expands the edge and the cloud. You then have this layer which is the emerging layer where you have the models, you have
+2:152 minutes, 15 secondscontext, you have the tools, the models can access, and then you
+2:222 minutes, 22 secondshave the run time where you deploy the agents and applications that you build on top of the content player and
+2:302 minutes, 30 secondsmodel layer. Of course you have the best tooling to do all of this and you have the security and
+2:372 minutes, 37 secondscompliance and governance. That's the simplest form.
+2:462 minutes, 46 secondsLet's start where it all starts which is infrastructure. In fact let's start at the edge with windows.
+2:552 minutes, 55 secondsThe amount of compute there is, at the edge is actually astounding.
+3:013 minutes, 1 secondThink about every NPU, GPU, CPU even, every PC
+3:113 minutes, 11 secondswe ask ourselves one simple
+3:253 minutes, 25 secondsquestion. Can we do that with this era of AI. In some sense we are delivering that already.
+3:333 minutes, 33 secondsWhen you look at something like outlook summarized it is using on board AI locally. Same thing with PowerPoint all
+3:413 minutes, 41 secondstext. Or teams super resolution. It is just not Microsoft.
+3:473 minutes, 47 secondsIt is Adobe effects or premier.
+3:513 minutes, 51 secondsUsing windows ML in order to
+3:593 minutes, 59 secondshappen to all of this compute power is to expand the scope of windows ML and windows AI.
+Chapter 2: New capabilities for Windows AI APIs
+4:094 minutes, 9 secondsYou now are full install base of GPUs you can get to. I am thrilled every developer out there can count on building
+4:174 minutes, 17 secondsfor local on board AI and then have it run across all of the install base.
+4:244 minutes, 24 secondsNow if you are -- we are also announcing two cool models that are all going to run on windows
+4:334 minutes, 33 secondsin INVOX. Eye on instruct, it is a great
+4:434 minutes, 43 secondsreasoning model. We have the planning model eye -- Ion plan.
+4:514 minutes, 51 secondsYou have a full local agentic loop you can give it tools access and build a fully agentic
+4:594 minutes, 59 secondsapplications without having to run trip to the cloud. In order to really push the
+5:075 minutes, 7 secondslimits, realize this unmetered intelligence, there is a lot of hardware that we are adding too.
+5:155 minutes, 15 secondsWe are thrilled to see the innovation through the ecosystem. The stuff from Intel is exciting
+5:235 minutes, 23 secondsto see. Qualcomm announced two sets of things which are great one on the high end snap dragon X on
+5:315 minutes, 31 secondsthe lower end to sub 500PCs.
+5:395 minutes, 39 secondsOf course that brings us to inn NVIDIA. This is next generation SOC for
+5:485 minutes, 48 secondsPCs. It brings together the CPU the GPU as well as AI capabilities into a single SOC.
+5:555 minutes, 55 secondsIt includes unified memory, architecture and also integrated
+6:066 minutes, 6 secondsDRTM. You have the SOC coming together.
+6:146 minutes, 14 secondsOne we build is the Surface Ultra it is a beautiful device. It brings the power of inn
+6:226 minutes, 22 secondsNVIDIA together with the design and Craftsman ship of Surface, 128 giga bites of unified memory.
+6:306 minutes, 30 secondsBeautiful 2,000 display, and it has an all day battery life.
+6:416 minutes, 41 secondsExcited to see this later in the fall. It is wonderful to see all of the designs from all of the OEM partners building and taking
+6:496 minutes, 49 secondsadvantage of the SOC and the new platform and bringing out pretty exciting machines that are going to be all available come this
+6:586 minutes, 58 secondsfall. So, of course, we said, okay, this is fantastic. What can we do next? We said, let's try and push
+7:077 minutes, 7 secondsthis. Push the architecture to its limit for developers. What if we could just Max the
+7:157 minutes, 15 secondscompute, Max the memory, build out that developer machine that is the dream machine, and that's
+Chapter 3: Introducing Surface RTX Spark Dev Box
+7:237 minutes, 23 secondswhat we are announcing today. Surface RTX, dev VOX.
+7:317 minutes, 31 secondsLet's roll the video.
+7:437 minutes, 43 seconds[Music]
+8:358 minutes, 35 seconds>> It is truly a dream machine. It has 1 Peta flop of AI compute. 20CPU cores.
+8:438 minutes, 43 secondsAll of those things have 128 giga bites of unified memory access.
+8:498 minutes, 49 secondsSo super excited. I am on the wait list as well,
+8:578 minutes, 57 secondsthere's a wait list. We will get there. [Laughter] So then we said why stop there?
+9:059 minutes, 5 secondsWe said what if we did one more thing? In fact I think Jensen did that already.
+9:139 minutes, 13 secondsHe said windows is coming to the DGX station. I describe it as the desktop
+9:209 minutes, 20 secondsdata center which you can have running a 1 trillion model
+9:299 minutes, 29 secondslocally. It is close to what we perhaps had when we built GPT-5 or 3 one of the first super computers.
+9:379 minutes, 37 secondsIt is crazy to think we have come this far with where you can have a data center on your desktop.
+Chapter 4: A Developer-optimized Windows experience
+9:449 minutes, 44 secondsWe are extending the developer end points to the cloud. Windows 365 has the developer distribution that is optimized
+9:539 minutes, 53 secondsfor developer productivity in the cloud that's windows 365 that I use every day. It is about making windows
+10:0210 minutes, 2 secondswhether it is on the laptop, desktop, the cloud wherever the best place to build. And so to that end we have tons
+10:1010 minutes, 10 secondsand tons of updates. We have starting -- we are starting with the favorite things for all of us, which is
+10:1910 minutes, 19 secondsdistraction 3 dev environment. We are introducing an intelligent terminal that has built in GitHub Copilot.
+10:2910 minutes, 29 secondsCopilot intelligence. Of course lots and lots of Linux love for windows now.
+10:3810 minutes, 38 secondsYou have 70 plus utilities. Grab in full glory is now available for regular windows access. 70 plus utilities as I said.
+10:4610 minutes, 46 secondsAll of that is coming to windows. We are also bringing that you
+10:5810 minutes, 58 secondslove.
+10:5810 minutes, 58 secondsHome brew will be on native as
+11:1611 minutes, 16 secondswell. Switching all of this. Having first class support for containers while will hp --
+11:2611 minutes, 26 secondswill really help us when developing locally. Showing you all of this on new
+11:3511 minutes, 35 secondssurface on RTX. I wanted to invite up on stage Kayla to take a spin through all
+11:4311 minutes, 43 secondsof the Dev tools. Kayla, go ahead.
+Chapter 5: Demo: Surface RTX Spark Dev Box
+11:4611 minutes, 46 seconds[Applause]
+11:4711 minutes, 47 seconds>> Our team has been working hard to make Windows a great place for development. Today I am going to show you major improvements and
+11:5511 minutes, 55 secondsdelighters you can try out today. What we have here is the default experience on the Surface RTX Spark DevBox.
+12:0412 minutes, 4 secondsIt is calm. No news feed no widgets popping up no notifications. We are in dark mode of course. I am ready to start development.
+12:1412 minutes, 14 secondsThere's one thing I would like to change. I like to put my task bar on the left. Let me jump into my task bar
+12:2212 minutes, 22 secondssettings using run which is built with power tools xand pallet. No I want it all of the way on the left. There we go.
+12:3012 minutes, 30 secondsAfter popular demand we are excited to announce vertical task bar is available in Windows
+12:3712 minutes, 37 secondsinsider build. The new surfaSurface RTX Spark bunch of tools already installed
+12:4612 minutes, 46 secondslike python and node. All developer goodness all in one file. If you want the same experience on your device we are making
+12:5512 minutes, 55 secondsthis file available to everyone right now. We have a public repo set up with configuration file and how to apply it.
+13:0313 minutes, 3 secondsIt will make adjustments to windows and install all of the tools. One cool thing I have running here is power toys new utility
+13:1213 minutes, 12 secondscalled grab and move. Hold ality and move the window around from anywhere. You can enable end task which
+13:1913 minutes, 19 secondslet's you end the process without having to open task manager. Let me jump into my Dev drive.
+13:2613 minutes, 26 secondsIt runs with defender running in async and authorize performance when comes to developer
+13:3513 minutes, 35 secondsscenarios. Get aware. We have stuff like last name change message status of each file and the branch name is on
+13:4313 minutes, 43 secondsthe bottom left. So now let's get started building and open our terminal.
+13:5413 minutes, 54 secondsIt helps working with agents even more seamless. When you install intelligent terminal you can pick your
+14:0214 minutes, 2 secondsfavorite agent. I am using GitHub Copilot today.
+14:0514 minutes, 5 secondsYou can use which ever agent speaks to you. In intelligent terminal I have terminal pane at the top and agent working on the bottom.
+14:1314 minutes, 13 secondsI, work between them while the agent helps along the way. Here is an air being generated. Agent pain is able to detect it
+14:2014 minutes, 20 secondsand provide a fix which is great when I don't understand the sin tax.
+14:2814 minutes, 28 secondsI am working on open claw I have worked it using WSL container. It is a native container experience on Windows plus it
+14:3714 minutes, 37 secondscan leverage the GPU. It can reference your existing container files just like the
+14:4514 minutes, 45 secondsone in open claw project. This is open in Microsoft edit got sin tax highlighting and latest version.
+14:5314 minutes, 53 secondsYou can see the container running with container command. Since we are on the topic of WSL
+15:0315 minutes, 3 secondsthere is a profile that is comfortable for those using tools like star, CSH and home
+15:1115 minutes, 11 secondsbrew. It has all of the favorite utilities and available in the repo I showed earlier and includes B top one of my
+15:1915 minutes, 19 secondsfavorites. The Surface RTX Spark serves large local models for coding.
+15:2715 minutes, 27 secondsI have done development with 120 billion parameter model which most machines can't load.
+15:3515 minutes, 35 secondsWe can see how many tokens I have used locally. 3.4 million tokens leveraged on the device itself.
+15:4415 minutes, 44 secondsWe can kickoff agents using fleet. Just so you don't have to watch me type I am going to use Copilot voice feature which is leveraging its own local model.
+15:5215 minutes, 52 secondsI will hold face for it and tell it what I want it to do. Find any console dot right line
+16:0016 minutescalls in the tray and node projects and convert them to the standard logger used elsewhere in the code base.
+16:0816 minutes, 8 secondsThere we go. The main agent will delegate sub agent tasks of appropriate complexity to the local model
+16:1516 minutes, 15 secondsuse liesing GPU and making it cost efficient. As developers while debugging we are looking through log files to
+16:2416 minutes, 24 secondsdiagnose any issues. Finding the location of the log files is a challenge. I would love to be able to type something like grep log and find
+16:3216 minutes, 32 secondsthem all. Sweet. On top of already adding curl, car and pseudo to windows now we
+16:3916 minutes, 39 secondsare adding over 75 command line utilities like end, be head, tail and touch for those of us who love to live in the
+16:4816 minutes, 48 secondsterminal. So I found all of my log files, but now having to pars them is the second challenge. I have had eye on instruct
+16:5716 minutes, 57 secondspractically performing analyses on my log files this whole time.
+17:0117 minutes, 1 secondNow I can quickly diagnose anything that has gone wrong in my development, plus I don't have to worry about token usage
+17:0917 minutes, 9 secondssince it is all local. We can take a look at the machinery sources. Models are loaded you can see 90 gigs of ram being utilized by
+17:1817 minutes, 18 secondsthe GPU using the full power of RTX Spark.
+17:2517 minutes, 25 secondsWe were able to use them simultaneously unmetered going through the dev flow without a hitch.
+17:3117 minutes, 31 secondsThat's huge.
+17:3617 minutes, 36 seconds[Applause]
+17:3817 minutes, 38 secondsSo I know you are going to love what the team has been working on. We hope it gives you a glimpse of what's possible on windows today and where we are headed
+17:4617 minutes, 46 secondsnext. Thank you. Back to you Satya.
+Chapter 6: Infrastructure for the agentic era
+17:5717 minutes, 57 seconds>> That's the beginning of unmetered intelligence having the models and agents using the
+18:0418 minutes, 4 secondsmodels work in parallel to what you are doing in the cloud. That's what the platform enables as first class. Let's move to the cloud.
+18:1318 minutes, 13 secondsThe driving equation for us remains the same, which is tokens per dollar per watt. How do we optimize around this?
+18:2118 minutes, 21 secondsWhen we think about the systems problem we think about electrons coming on one end and tokens on the other end and how do we
+18:2818 minutes, 28 secondsthink about the systems optimization end-to-end. It starts with the data center design itself. The core compute, storage,
+18:3618 minutes, 36 secondsnetwork. All of the accelerators that are going to accelerate each of the components. How do you think about the DC to
+18:4518 minutes, 45 secondsDC connectivity and networking as well as the off load to something like the local compute. That's the sort of systems
+18:5418 minutes, 54 secondschallenge. But before we even get into all of the systems and the technology and the innovation, perhaps the most important
+19:0119 minutes, 1 seconddesign criteria for us is how do we earn the permission from the communities in which we are building these data centers.
+19:1019 minutes, 10 secondsThat's where these principles ground us and focus us. How do we ensure that the DCs do
+19:1719 minutes, 17 secondsnot increase the electro city prices. Making sure we are using water
+19:2719 minutes, 27 secondsuse. Creating jobs for the local residents. Adding to the tax base. Making sure we are strengthening communities by investing in had
+19:3519 minutes, 35 secondslocal training and the nonprofits in the area. Only when we live up to the
+19:4219 minutes, 42 secondsprinciples do the hard work is when we innovate and build. We have been doing a lot of data
+19:4919 minutes, 49 secondscenter build up. Today Azure spans more than 500 data centers in the region.
+19:5819 minutes, 58 secondsWe have the most expansive hyperscaler footprint out there.
+20:0220 minutes, 2 secondsWe have added more data center capacity in the last 18 months
+20:0820 minutes, 8 secondsthan the first decade of to put
+20:1420 minutes, 14 secondsthat in perspective.
+20:2320 minutes, 23 secondsWe built out the cloud infrastructure for hetero genius workloads that span the enterprise.
+20:3120 minutes, 31 secondsWhen you look at what we are building when you think of all of the gigawatts that are going to come on-line we have three
+20:3920 minutes, 39 secondsdominant workloads. There is training, inference and the agent run time. These are three dominant workloads. In fact when you look at fair
+20:4820 minutes, 48 secondswater it was sort of our first AI super factory. It spanned two regions, Georgia
+20:5520 minutes, 55 secondsand Wisconsin. The entire system was designed from the ground up for AI. We worked in fact very closely
+21:0321 minutes, 3 secondswith inn NVIDIA on this. It is a two-story architecture that lets us he goes --
+21:1321 minutes, 13 secondsessentially put the number of GPU densely with network access.
+21:1821 minutes, 18 secondsMeans you really got fantastic higher performance networking, lower latency and more band width across the entire cluster.
+21:2721 minutes, 27 secondsWe are rethinking even the power delivery. Pou do -- how do we deliver 100
+21:3821 minutes, 38 secondskilowatts her row with the conversion loss to the grid to silicon. We took a new approach to it.
+21:4621 minutes, 46 secondsAlso changes with the cooling system and water. The tooling loop is filled and
+21:5421 minutes, 54 secondsthe data center can operate effectively with zero water consumption. The daily water usage over the
+22:0222 minutes, 2 secondscourse of the entire one year is equivalent to what the single restaurant would use.
+22:1222 minutes, 12 seconds[Applause]
+22:1322 minutes, 13 secondsWhen it comes to the systems in the silicon, we have a lot of choice. We have first party silicon, we
+22:2022 minutes, 20 secondshave partner systems. We have the first cloud to bring
+22:2722 minutes, 27 secondsup inn NVIDIA. We work close with AMD.
+22:3422 minutes, 34 secondsWorking with them on the NX generation AMD GPU.
+22:4222 minutes, 42 secondsMeyer 200 is continuing to scale it is live in Arizona will deploy internationally.
+22:4922 minutes, 49 secondsIt delivers 30% per tokens per dollar verses what's is the leading GPU today.
+22:5622 minutes, 56 secondsWe have validated it with GPD55 and we are going to use that to power Microsoft 365 Copilot.
+23:0323 minutes, 3 secondsWhen it comes to running these agents, interesting thing now it
+23:1123 minutes, 11 secondsis no longer about having AI accelerator or GPU. CPU is critical.
+23:1823 minutes, 18 secondsRatios may be coming to one is to one. That's why we are innovating with cobalt.
+23:2523 minutes, 25 secondsWe are announcing preview Of Co Cobalt00VMs. Next generation on generation CPU designed for cloud native
+23:3423 minutes, 34 secondsand agent workloads today. It is exciting to see Cobalt make progress as well.
+23:4523 minutes, 45 seconds[Applause]
+23:4623 minutes, 46 secondsOne thing we are trying to make sure being optimized for the new agent workloads.
+23:5323 minutes, 53 secondsCobalt delivers 30% better than Cobalt on cloud native. Using GitHub Copilot traces
+24:0224 minutes, 2 secondsthese agentic traces to see. The call patterns are so different. We are seeing 33% lower latency
+24:0924 minutes, 9 secondsfor the agent calls, 14% faster speed, 23% higher through put. This is about the co design of both the AI accelerator and the
+24:1824 minutes, 18 secondsCPU for the agent. And of course, when you talk about AI workloads you need scale, you need reliability and
+24:2724 minutes, 27 secondsthat's why the network becomes super critical. We have innovated with the
+24:3524 minutes, 35 secondsarchitecture and rebuilt how traffic across Azure moves to support workloads which is
+24:4324 minutes, 43 secondssynchronous data workloads. They span 10s of thousands of GPUs. You need to have them coherent.
+24:5224 minutes, 52 secondsThat's what the next frontier is to make sure we are able to keep scaling the network
+25:0425 minutes, 4 secondsarchitarchi architecture. It is not just about outside it is inside the data centers. It is connected through our
+25:1225 minutes, 12 secondscontinent spanning AI with the truly fungible compute fabric.
+Chapter 7: NVIDIA, Microsoft join forces on unified stack
+25:1925 minutes, 19 secondsAll of this innovation is exciting, but when you think about innovation designing for
+25:2725 minutes, 27 secondsAI and I would say deep understanding of systems, there's no better company than
+25:3725 minutes, 37 secondsNVIDIA and there's no other person than Jensen to talk about it.
+25:4225 minutes, 42 secondsI want to invite Jensen Wang
+Chapter 8: Conversation with Jensen Huang, NVIDIA CEO
+25:5525 minutes, 55 secondsfrom NVIDIA. I know it is late for you in Taipei. I appreciate you staying up.
+26:0426 minutes, 4 secondsI have been looking at social
+26:1526 minutes, 15 secondsand people talking about your keynote. The concept of unmetered intelligence right at the edge is so hot again.
+26:2326 minutes, 23 secondsYou have thought about this, talked about this, now of course with RTX Spark really delivered
+26:3126 minutes, 31 secondswhat is a break through system for AI to be much Moreau -- more ubiquitous.
+26:3926 minutes, 39 secondsMaybe you can share where you see this going?
+26:4226 minutes, 42 seconds>> It all started about three years ago with a conversation between you and I. We were talking about how we
+26:4926 minutes, 49 secondscould build a new class of PCs incredible for designers and creators and it would be incredible for artificial
+26:5626 minutes, 56 secondsintelligence. It would be one of these systems that has the processing capability but also the software
+27:0427 minutes, 4 secondsstack that is integrated into the world's design packages and creator packages and all of the things we are doing with AI.
+27:1227 minutes, 12 secondsHere we are three years later we built an incredible new chip, and this system is supported by
+27:2127 minutes, 21 secondsall of this new software you created for Windows.
+27:2927 minutes, 29 secondsWe have autonomous agent running on the PC. When you step back and think about what does that mean? For 40 years or some 30 years we
+27:3727 minutes, 37 secondshave been working together we went from inventing direct X together to creating now this
+27:4627 minutes, 46 secondsincredible computer that has autonomous systems running. The PC evolved from being an incredible tool to now being a
+27:5427 minutes, 54 secondstool that is used autonomously by an AI assistant.
+28:0428 minutes, 4 secondsThe idea I could be traveling and on the phone and text my PC and ask my PC to get coding done
+28:1128 minutes, 11 secondsor an idea I have and it would fire up the tools on the PC and it would make the modifications or the changes or the design
+28:1828 minutes, 18 secondsthat I told it to do, and it would iterate with me while I am away from the PC.
+28:2428 minutes, 24 secondsMy PC became an assistant. While I am sitting there it
+28:3128 minutes, 31 secondswould my great system as well. The idea that the PC evolved from a personal computer to
+28:3728 minutes, 37 secondspersonal AI is really exciting. To see it come to life and
+28:4628 minutes, 46 secondsactually doing that, I am super excited about it. Spark you mentioned earlier has all of these capabilities Peta
+28:5328 minutes, 53 secondsflop of AI performance. Has a Peta flop of MVFP4
+29:0229 minutes, 2 secondsnumerical format our companies worked on together that allows it to take advantage of the 128 giga bites of memory and fit
+29:0829 minutes, 8 secondsmaybe a couple hundred billion parameter model. A couple hundred billion parameter model is state of the art.
+29:1629 minutes, 16 secondsThe days of having a really smart assistant running on the PC is here.
+29:2329 minutes, 23 seconds>> It is awesome. I am excited about Windows coming to the GP300.
+29:3129 minutes, 31 secondsIt is a data center on your laptop. Talking about the data center side. This entire thing got started
+29:4029 minutes, 40 secondswhen we built the first super computer to train the GPU models. I was talking about the fair
+29:4929 minutes, 49 secondswater design, this custom build for the grace black water era to Max the data center design with
+29:5629 minutes, 56 secondsthe system design you had. Now of course we are validating be
+30:0430 minutes, 4 secondsbe belly --. Maybe you can share on the clout side how you are sharing the system.
+30:1230 minutes, 12 seconds>> Our journey is incredible. We built the first AI super computer together. Hopper was an incredible
+30:2030 minutes, 20 secondssuccess. The first two generations were focused on free training. Grace Blackwell came along and
+30:2730 minutes, 27 secondsall of the focus moved to post training, reinforcement learning which allowed us to have reasoning models. These reasoning models based on
+30:3530 minutes, 35 secondsmixture of experts were incredibly intelligent, energy efficient. It requires giant systems.
+30:4330 minutes, 43 secondsWe required MV length 72. The entire rack became one computer. We had evolved from one node to
+30:5130 minutes, 51 secondsnow one rack. Well, Microsoft deployed the largest number of grace
+30:5830 minutes, 58 secondsBlackwells in the world today. Largest number of grace Blackwells in the world.
+31:0731 minutes, 7 secondsFair water is a magnificent system to look at. It is an incredible feet.
+31:1531 minutes, 15 secondsIt is liquid cooled. Something you mentioned it is close looped, basically uses almost no water.
+31:2131 minutes, 21 secondsIt is incredibly environmentally friendly energy efficient. We are able to increase the
+31:2931 minutes, 29 secondstoken generation rate and reduce the cost of token generation by an order of magnitude, some 30 times over hopper.
+31:3631 minutes, 36 secondsThat was a huge achievement. Vera Ruben was created for a world where these AIs are now
+31:4531 minutes, 45 secondsagentic. As hopper was created for pretraining grace Blackwell for training, post training and also
+31:5531 minutes, 55 secondsinference. Vera Rubin is designed to run for agents. It is the same computing pattern
+32:0332 minutes, 3 secondswhen run on the RTX Spark. It is the same agentic system but of course larger win process
+32:1332 minutes, 13 secondsenormous number of them. Many will be from different customers and different partners.
+32:1932 minutes, 19 secondsThe entire path, coding path from storage which is the long-term memory, working memory is encrypted.
+32:2732 minutes, 27 secondsThe data is encrypted in transit and data also incen crepted in
+32:3832 minutes, 38 secondsencrypted in use. This entire disaggregated distributed computing system you mentioned CPU Vera is a CPU
+32:4632 minutes, 46 secondsdesigned for agents. In the past CPUs were designed for humans. We are more parent than agents
+32:5532 minutes, 55 secondsare. Agents want low latency. Vera was designed for extremely low latency.
+33:0333 minutes, 3 secondsVera Rubin I can't wait to show everybody. You stood it up. Our two teams have been working
+33:1333 minutes, 13 secondsclosely. Long before the chips taped out long before the systems brought up the two teams were almost
+33:2133 minutes, 21 secondscompletely aligned. Data centers created for Vera Rubin. It is into the networking and
+33:2933 minutes, 29 secondsstack and community. The moment systems were rolling off the lines they were building stood up at Microsoft.
+33:3733 minutes, 37 secondsSo incredibly excited about the collaboration.
+33:3933 minutes, 39 seconds>> This speed of light execution for the teams are fantastic to see. All of this is to power the ecosystem around us.
+33:4633 minutes, 46 secondsYou and I having grown-up with a PC the server and now with AI, have always thought about ultimately it is about creating
+33:5433 minutes, 54 secondsthe opportunity for every developer, every organization to build on the work that we do and the platforms we create. Speaking of that there's a lot
+34:0234 minutes, 2 secondsof software that vid NVIDIA builds we will have the models
+34:1034 minutes, 10 secondsin foundry, tooling in foundry. Software will help us with accelerating our workloads when it comes to the data warehouse.
+34:2034 minutes, 20 secondsWe will have the stuff in windows. Talk about the broader vision of what does it mean as an
+34:2834 minutes, 28 secondsopportunity. Everybody talks about the one model and one piece of tech. It is about the broadest biggest
+34:3634 minutes, 36 secondsopportunity maybe you want to share a little bit about that.
+34:4134 minutes, 41 seconds>> We have been preparing for this moment. What happened the last several months we have been working a decade and a half together getting ready for really what
+34:4934 minutes, 49 secondshappened in the last several months. All of a sudden because of agentic systems the convergence of these great models AI is now
+34:5734 minutes, 57 secondsuseful. If you look at GitHub, the commits into GitHub has gone
+35:0535 minutes, 5 secondscompletely parabolic. In the last several months the number of commits increase by a factor of three.
+35:1335 minutes, 13 secondsIt is clear agentic systems are useful, it is doing productive work and also it is profitable
+35:2335 minutes, 23 secondsas a result. The amount of command for compute between the usage of AI the contribution necessary for
+35:3235 minutes, 32 secondsagents it has gone through the roof. One thing we have been doing together is making sure all of the tools agents are using are
+35:4235 minutes, 42 secondsfully accelerated. Fabric is fully accelerated. We are accelerating data
+35:4935 minutes, 49 secondsprocessing, SQL, Spark, semantic based, graph based we are going to make sure all of the tools
+35:5735 minutes, 57 secondsavailable on Azure are going to be fully GPU accelerated because the agents are going to be
+36:0536 minutes, 5 secondsimpa impatient. The faster it can iterate and generate tokens which are ultimately what the developers both customers would like to do
+36:1336 minutes, 13 secondsis generate a lot of tokens that are profitable and highly intelligent.
+36:1936 minutes, 19 seconds>> Thank you so much for the partnership and leadership and innovation that you bring to this entire ecosystem and really thrilled to be working closely
+36:2736 minutes, 27 secondswith you and the team and bring all of this to the developers here and beyond and look forward to seeing what the next sort of few months and the next year
+36:3636 minutes, 36 secondswill bring in terns of the innovation that gets built on top of the platform. Thank you again for joining this late in the night from Taipei.
+36:4536 minutes, 45 seconds>> Thank you so much Satya for your partnership and friendship.
+36:4936 minutes, 49 seconds[Applause]
+36:5336 minutes, 53 seconds>> So so far we have talked about the edge and the cloud. The form factors, when I saw
+Chapter 9: Introducing Project Solara, a new platform for agents
+37:0237 minutes, 2 secondsthat Jensen picture from the weekend where he had all of the desktops. I felt man I am back in the 90s.
+37:0937 minutes, 9 secondsIt is so tool to see the lineup of all of the machines that I loved and grew up with back yet again with new functionality.
+37:1737 minutes, 17 secondsThe same form factor, but unbelievable new functionality, because of the on board AI capability.
+37:2537 minutes, 25 secondsThat is sort of what we have seen with the laptop, the desktop and of course with the cloud. But it also, you know, sets up
+37:3337 minutes, 33 secondsthat next question. If you have that capability, which is new function and you can put it into existing form
+37:4237 minutes, 42 secondsfac factors, can you even purpose build new form factors for the new function?
+37:4937 minutes, 49 secondsCan you build a new platform even for the agent era? And that is the motivation
+37:5737 minutes, 57 secondsbehind project Solara. I wanted to invite Stevie on
+38:0538 minutes, 5 secondsstage but first let's roll the video. >> First there's you. Then everything in front of you.
+38:1538 minutes, 15 secondsWe get it. The noise, the weight of it all.
+38:2238 minutes, 22 secondsWe have been building something.
+38:3038 minutes, 30 secondsFor an agent first world. New agent first devices. You come close, it is ready when
+38:3838 minutes, 38 secondsyou are. You speak, it understands you. What matters comes forward. Everything else falls away.
+38:4638 minutes, 46 secondsWhen you want it to keep going it keeps going.
+38:5738 minutes, 57 secondsSometimes it sits with you. Sometimes it goes with you. Sometimes it sees what you want it to see.
+39:0439 minutes, 4 secondsIt doesn't decide for you. It lights the path. Tries to clear the way when you need it to.
+39:1139 minutes, 11 secondsThat's the idea. A whole ecosystem built to clear
+39:1939 minutes, 19 secondsthe way. Wherever you are, whenever it matters.
+39:3039 minutes, 30 seconds>> I am so excited to be here. It really is great to be back on this stage. Before I talk about those
+39:3739 minutes, 37 secondsawesome new devices you just saw, let me start with the why.
+39:4339 minutes, 43 secondsBack at build 2023 I talked about the outside AI infrastructure.
+39:5139 minutes, 51 secondsIt moves within the application frame to operating globally to
+40:0040 minutesconnect maintain context across entire workflows, devices and time scales.
+40:0940 minutes, 9 secondsWhat if there were an ecosystem of devices specifically designed for the new type of application
+40:1640 minutes, 16 secondsstructure for those types of agents for that transaction. That's the impetus behind
+40:2440 minutes, 24 secondsproject Solara. With many possible forms which one do you pick? What is the next device.
+40:3240 minutes, 32 secondsThe big uh-huh for us is that it is not choosing one form factor it is about creating a system
+40:3940 minutes, 39 secondsthat extends your agent across a cons constellation of devices.
+40:4740 minutes, 47 secondsThe next computer is all of the devices working together as one system with agents cloeing up closer to where and when you
+40:5540 minutes, 55 secondsneed them. To realize this vision two challenges immediately show up.
+41:0341 minutes, 3 secondsFirst many specialized form factors already exist but often rely on custom one off apps and fragmented stacks that are
+41:1141 minutes, 11 secondsdifficult and expensive to build, deploy and maintain. Second across every industry people and organizations are
+41:1841 minutes, 18 secondsalready building their own agents deeply specialized and instrumented for their work. The impact of those agents is
+41:2741 minutes, 27 secondsconstrained by how and where they can exist. Project Solara does both by
+41:3541 minutes, 35 secondsextending agents on to new purpose built easy to manage form factors designed to reach the nooks and crannies where
+41:4441 minutes, 44 secondsproject creators do not exist or are not optimal. It is a turnkey solution for building unique agent first
+41:5341 minutes, 53 secondsdevices enabled by three pillars. First it is enterprise ready. Enabled by the AOSP based
+42:0142 minutes, 1 secondMicrosoft device ecosystem platform. Second it has an agent driven interaction model with just in
+42:0942 minutes, 9 secondstime UI that adapts to the form factor. Third it has extensibility so you can bring your own agents.
+42:1742 minutes, 17 secondsTying it all together is Azure unifying the system across cloud and device. That's enough of that. Now let's talk about the
+42:2642 minutes, 26 secondsdevices. Today we are previewing two very broad categories. The first is stationary and the second is port able. The first device is designed for
+42:3542 minutes, 35 secondsyour desk. It is built on media tech silicon. With hello for business walking up to the device securely signs
+42:4342 minutes, 43 secondsyou in giving you direct access to your agent. Just like Nathan is about to show you here.
+42:4942 minutes, 49 secondsFor the information work this means frictionless yet protected access to Microsoft 365 Copilot
+42:5842 minutes, 58 secondsgrounded in work IQ. What matters next in your workday helping you think, plan and even act by delegating task
+43:0643 minutes, 6 secondsto your agent with a simple tap or just using your voice.
+43:1643 minutes, 16 secondsDedicated Ambian device for work. It acts as campaign onto your existing windows Copilot Plus
+43:2543 minutes, 25 seconds -- PC. Or access windows 365 in a connected monitor.
+43:3443 minutes, 34 secondsHow cool is that?
+43:3843 minutes, 38 seconds[Applause]
+43:3943 minutes, 39 secondsThe second is port able. Re-imagining a wear able millions of people use every day. The access badge.
+43:4743 minutes, 47 secondsBuilt using Qualcomm silicon wear able this badge is light weight form factor designed for
+43:5443 minutes, 54 secondsagents on the go. Adapt able across variety of vert verticals and workflows.
+44:0244 minutes, 2 secondsI have an early prototype of the badge. Using my finger print I tapped
+44:1044 minutes, 10 secondsto unlock the device now I have all of my agents in a secure manner.
+44:1744 minutes, 17 secondsGather content for social media post for today. Why not do it right now. I am going to hit record and the
+44:2644 minutes, 26 secondsdevice's camera is recording. Hope you don't mind I am going to take shots.
+44:3444 minutes, 34 secondsFind good shots from this clean them up and send them for me and my team to review. There you have it.
+44:4244 minutes, 42 secondsNow my agent is off running through multiple tasks I clean them up and send them to me and
+44:5044 minutes, 50 secondsthe team. Pretty cool. I know it is a simple demo but it is all agent driven and there
+44:5844 minutes, 58 secondsare so many verticals and opportunity. Imagine in healthcare from the moment you pick up the device the right agent shapes the
+45:0745 minutes, 7 secondsexperience around the roll and the workflow helping with check ins, patient records and critical insights. All through enterprise grade
+45:1645 minutes, 16 secondssecure access. And with the built in microphones the nurse can start a hands free voice based
+45:2345 minutes, 23 secondsdocumentation including dirizezation and and notation. The side phasing camera can help with asht vitals or scan
+45:3245 minutes, 32 secondsmedications or help verify workflows. This is a few examples of how the small purpose built wear able can bring intelligence
+45:4045 minutes, 40 secondsdirectly into the flow of patient care helping nurses access and gather and even act on information while staying
+45:4745 minutes, 47 secondsprint with the patient.
+45:5545 minutes, 55 secondsBoth devices are an expression of devices the core hardware and software are designed to be highly flexible.
+46:0246 minutes, 2 secondsWith a few changes loading a different agent adjusting the shape, screen size, sensors or input methods the same
+46:1046 minutes, 10 secondsfoundation, the same software can be adapted for many verticals and workflows such as retail, industrial, hospitality,
+46:1946 minutes, 19 secondsfinancial service, legal and so forth. That is the power of the platform, that flexibility.
+46:2846 minutes, 28 secondsWhatever scenario there are places where computing has not naturally fit before. While this is an early look, we
+46:3646 minutes, 36 secondsare really excited that ak ue whether, best buy, target and
+46:4446 minutes, 44 secondsothers are working towards exploring how devices can improve their workflows. This is the broader opportunity
+46:5146 minutes, 51 secondsfor the ecosystem. Agents moving outside of the app and taking shape in devices designed for specific scenario,
+47:0047 minutesa specific customer and a specific place. For all of you this is the
+47:0747 minutes, 7 secondsmoment to imagine where your agent should live, what form they should take and what new
+47:1447 minutes, 14 secondswork they can unlock. Last week Satya sat down with
+Chapter 10: Conversation with Qualcomm President and CEO Cristiano Amon
+47:2447 minutes, 24 secondsQualcomm, Chrissian yaw to talk about the future.
+47:3047 minutes, 30 seconds>> Incredible to have you at device lab and talk about the reference designs.
+47:3447 minutes, 34 seconds>> Happy to be here. I have been to the device lab a lot recently.
+47:3847 minutes, 38 seconds>> One of the things that you and I have chatted for a while is how there's a real platform shift. We are moving from building
+47:4547 minutes, 45 secondsoperating systems, devices for apps for agents. You want to talk about how you see this?
+47:5747 minutes, 57 seconds>> This is technology this one seems to be a big one. Agents change the whole nature
+48:0348 minutes, 3 secondsof the device in itself. Starting with the fact that if AI understands the world as we
+48:1148 minutes, 11 secondsunderstand it it will be closer to our senses, closer to our eyes and mouth and ears.
+48:1848 minutes, 18 secondsIt will be things we wear. You need computing which is geared towards real time
+48:2748 minutes, 27 secondscontext. And from silicon to cloud.
+48:3048 minutes, 30 seconds>> This is one of the references we have that I love. There is stuff happening 07b9 edge here. Things on the cloud.
+48:3748 minutes, 37 secondsYou want to talk about the core systems and silicon implications for such a new ecosystem.
+48:4448 minutes, 44 seconds>> You need a power efficient CPU. The silicon is designed for you to have a cloud native experience.
+48:5148 minutes, 51 secondsYou have a lot of sensors for context. It is personaized.
+49:0149 minutes, 1 secondIt is a thank change in the nature of devices. Wear able platform is changing itself. You see incredible factors.
+49:1249 minutes, 12 seconds>> The computer platform, how do you build it such that there is
+49:1849 minutes, 18 secondsan open ecosystem. It is not about one agent it is about any agent.
+49:2849 minutes, 28 seconds>> Because the smartphone today is at the center of your digital life, the job of those devices
+49:3549 minutes, 35 secondstoday is to be extending the functionality of the smartphone.
+49:4249 minutes, 42 secondsYou saw many platforms became vertical. It is a natural thing to have a vertical platform from the same company.
+49:5049 minutes, 50 secondsThe phone was at the center. That changes dramatically when you think about agents.
+49:5749 minutes, 57 secondsAgents becomes the center of your digital experience. They will be looking for an open
+50:0550 minutes, 5 secondshorizontal platform that enable the agents to be interacting with the best possible device for different applications.
+50:1650 minutes, 16 seconds>> We want to make it possible for anybody working with agentic system not just bound to devices
+50:2350 minutes, 23 secondsbut imagine they can be many devices that carry that intelligence in different context. That's the open ecosystem we
+50:3250 minutes, 32 secondswant to build together. It is great to partner with you to get this started.
+50:3850 minutes, 38 seconds>> We are proud of this partnership and that's just the beginning.
+50:4650 minutes, 46 seconds>> Thank you very much Steven and Christiano.
+50:5150 minutes, 51 seconds>> It is a new platform but it is a set of new platform rules that don't in some sense hem in
+51:0151 minutes, 1 secondwhat you can imagine the type of form factors where your agents live.
+51:0851 minutes, 8 secondsWhere the new platforms come you get to rewrite even the rules of how new platforms operate. That's what we are trying to get
+51:1751 minutes, 17 secondsdone with project Solara so you as developers and enterprises have the flexibility to imagine
+Chapter 11: GPU-accelerated analytics with Fabric Data
+51:2451 minutes, 24 secondsthe form factors that you want and have agents be ubiquitous.
+51:3251 minutes, 32 secondsLet's go up the stack to the next layer. We are building a new intelligence layer bringing together the models, context as
+51:4051 minutes, 40 secondswell as the tools. It starts with model choice. Every customer every developer
+51:4851 minutes, 48 secondsis going to choose the right model for the right task and eval mix.
+51:5751 minutes, 57 secondsAgency budget and foundry today has over 121 sthou models. The largest model catalog out
+52:0652 minutes, 6 secondsthere. From OpenAI to an thropic. Even MAI models. Last week we brought the OpenAI
+52:1452 minutes, 14 secondsreal time voice models along with Claude Opus 4.8 to foundry.
+52:1952 minutes, 19 secondsWe are continuing to bring these frontier models. The consideration about the
+52:2652 minutes, 26 secondsmodels is becoming increasingly key. The last developer counsel to
+52:3352 minutes, 33 secondsnow when you are building the agentic system having this context really shaped right is becoming super important.
+52:4052 minutes, 40 secondsIn fact it starts right at the data tier. The data to date has been built
+52:4752 minutes, 47 secondsfor application that is supported user facing applications. Now you have to change build them for agents again different
+52:5652 minutes, 56 secondscall patterns even to the data tier. Agents are restoring,
+53:0453 minutes, 4 secondsretrieving, reasoning, acting and learning. That is what is happening in a
+53:1153 minutes, 11 secondscontinuous loop. They are using Cosmos DB, ChatGPT does, Azure search
+53:2153 minutes, 21 secondsretrieval of ind -- indices. They started the business logic
+53:2953 minutes, 29 secondstier effectively for agents. You have fabric real time intelligence which now brings me
+53:3853 minutes, 38 secondsto an exciting new service Verizon DB which is fully
+53:4553 minutes, 45 secondsmanaged SQL server on Azure. One of the things we wanted to
+53:5353 minutes, 53 secondsmake sure we built ground up Proest gres managed service for
+53:5953 minutes, 59 secondshigher availability scaleout. It is automated fill over 128
+54:0854 minutes, 8 secondsterra bites per cluster. The read heavy workloads. You can scale with this managed service.
+54:1654 minutes, 16 secondsIn our internal testing we are seeing Verizon is having 3X
+54:2454 minutes, 24 secondsthrough put compared to PostgreSQL. It is critical thinking about the scale you need.
+54:3154 minutes, 31 secondsThe other data workload we are changing dramatically is the data warehouse in a world where
+54:3954 minutes, 39 secondsagents are constantly querying data, data warehouse is critical.
+54:4754 minutes, 47 secondsOne thing to have it mission critical for users but when agents need analysis done on the
+54:5454 minutes, 54 secondsfly bringing GPU acceleration to fabric is super key. We are seeing 7X performance
+55:0355 minutes, 3 secondsgain. It is thrilling to see that AI acceleration.
+55:0855 minutes, 8 seconds[Applause]
+55:0855 minutes, 8 secondsSo if you sort of have the data tier, the layer about this is the IQ layer that we are
+55:1755 minutes, 17 secondsbuilding that brings together essentially the model capabilities to -- along with the data. You kind of mix the data and
+55:2655 minutes, 26 secondsmodel capability so you can deliver that right context to unlock intelligence.
+55:3355 minutes, 33 secondsIn fact when people talk about token efficiency this is perhaps the most important
+55:4255 minutes, 42 secondsconsideration. If you structure the context right and feed the models you are by definition going to be so
+55:5055 minutes, 50 secondsmuch more token efficient. The first domain is the web. Web grounding is so important. You need that fresh, high
+Chapter 12: Microsoft Web IQ: A new standard for AI grounding
+55:5855 minutes, 58 secondsquality and fast web data. And that's why we are really, really excited to announce today
+56:0756 minutes, 7 secondsweb IQ.
+56:0856 minutes, 8 seconds[Applause]
+56:1256 minutes, 12 secondsAnd web IQ is built on our global infrastructure that is already serving over a billion users.
+56:2056 minutes, 20 secondsBut fundamentally rearchitected for the LLM and agentic workflow.
+56:2656 minutes, 26 secondsIt is model agnostic, MCP native. Plugs into any agent run time.
+56:3256 minutes, 32 secondsIt has web and news, images, video, so agents can ground responses in flesh, verify able
+56:4256 minutes, 42 secondscontent, and web IQ leads across all of the three key criteria. It is best in class in quality,
+56:4956 minutes, 49 secondsbest in class in speed as well as in cost. So we are very, very thrilled about web IQ being in the
+Chapter 13: Microsoft IQ
+56:5756 minutes, 57 secondsdeveloper's hands as you build out agentic systems. We are not stopping beyond the web. Every developer wants to ground
+57:0657 minutes, 6 secondstheir agents on what is the most valuable data across the enterprise. We are bringing together
+57:1457 minutes, 14 secondsfoundry, fabric and Microsoft 365 as this unified IQ layer.
+57:2157 minutes, 21 secondsContinuously updated understanding of your organization to show you all of this rich IQ in action building real life agents here is Elijah.
+57:3357 minutes, 33 secondsElijah take it away.
+Chapter 14: Demo: Agents on Microsoft IQ
+57:3657 minutes, 36 seconds[Applause]
+57:3657 minutes, 36 seconds>> Agents are only as good as the context we give them. Microsoft IQ unifies enterprise
+57:4457 minutes, 44 secondsintelligence for every organization. I am here at a power utilities control center and will start by
+57:5357 minutes, 53 secondsrunning a long running agent. This agent is going to help us assess the current grid operations incident and produce
+58:0158 minutes, 1 seconda brief for us so we can respond accordingly. Now I am going to go ahead and kick that off. While that runs let me show you
+58:0958 minutes, 9 secondshow we got here. We built our agent
+58:1658 minutes, 16 secondsAnd its also wired to a Foundry IQ knowledge base.
+58:2158 minutes, 21 secondsA single grounded source that packages our documents, operational data, and people into context the agent can reason over.
+58:2958 minutes, 29 secondsAfter building the agent in Foundry, we published it to Microsoft 365 for the whole team.
+58:3658 minutes, 36 secondsLet's go see it in action.
+58:3858 minutes, 38 secondsNow, here in M365, I will start with a question about current events that an ungrounded LLM wouldn't be able to answer.
+58:4558 minutes, 45 secondsI'm going to ask about current electricity prices in SF.
+58:5158 minutes, 51 secondsOur agents pulls in the first IQ tool, Web IQ, search built for the AI era.
+58:5958 minutes, 59 secondsIt delivers industry-leading quality, velocity, and efficiency.
+59:0359 minutes, 3 secondsWeb IQ constantly indexes fresh official sources and does a
+59:1359 minutes, 13 secondsgreat job with semantic documents. And it give us our answer. Grounded in reality.
+59:2059 minutes, 20 secondsNot only can we deploy our agent here, but we can embed it.
+59:2459 minutes, 24 secondsLet's head back to the control center.
+59:2759 minutes, 27 secondsLet's how we handleeds a previous incident.
+59:3359 minutes, 33 secondsCan he asked for -- Deasked for details at our at risk substations.
+59:3959 minutes, 39 secondsThe power of Microsoft IQ comes when we combine that external knowledge with our own internal enterprise context.
+59:4659 minutes, 46 secondsFor this information our agent pulls in the next layer, Fabric IQ.
+59:5259 minutes, 52 secondsHere is bright line's grid represented as a tab Rick on theology, an operational of the
+1:00:001 hourlive grid, and we didn't build this from scratch.
+1:00:071 hour, 7 secondsIt takes models used by millions of customers and lets teams extend them into rich ontologies that helps run the business. This model -- yes!
+1:00:151 hour, 15 secondsThis model is coupled with live telemetry, so it reflects the real operational state of the grid minute by minute.
+1:00:231 hour, 23 secondsThis is what Microsoft IQ means by enterprise intelligence.
+1:00:271 hour, 27 seconds[Applause] Not data scattered across disparate systems, but a single
+1:00:351 hour, 35 secondsliving model of the business that an agent can reason over. Now, turning back to our agent.
+1:00:411 hour, 41 secondsWe can see that it gave us a table of our most exposed substations.
+1:00:461 hour, 46 secondsThat's the agent query and the ontology you just saw.
+1:00:491 hour, 49 secondsNow the agent has access to the outside world and our COMBRID. The last -- and our grid.
+1:00:551 hour, 55 secondsThe last piece turns the situation into a response. Our policies and our people.
+1:01:001 hour, 1 minuteBy asking, "What are the steps to respond to a substation trip," we activate the final layer, Work IQ.
+1:01:091 hour, 1 minute, 9 secondsThis is Brightline's response procedure in SharePoint.
+1:01:151 hour, 1 minute, 15 secondsIt's the play book the team reaches for when something goes wrong.
+1:01:181 hour, 1 minute, 18 secondsAnd the important thing, the agent isn't working from a stale upload or copied snapshot.
+1:01:251 hour, 1 minute, 25 secondsIt's answering from the same source the team maintains day to day.
+1:01:281 hour, 1 minute, 28 secondsWhen the procedure changes, the answer changes with it. No reuploads. No prompt rebuildings. And no stale versions.
+1:01:351 hour, 1 minute, 35 secondsAnd critically, this is your knowledge.
+1:01:381 hour, 1 minute, 38 secondsThe assets you create stay with you, no matter what model or agent is reasoning over them.
+1:01:441 hour, 1 minute, 44 secondsNow, if we return to our agent, we can see the proper way to respond to this issue.
+1:01:501 hour, 1 minute, 50 secondsNot a generic recommendation, but our play book applied to this incident.
+1:01:551 hour, 1 minute, 55 secondsNow, we just saw one situation, three questions, and one connected answer.
+1:01:591 hour, 1 minute, 59 secondsNow let's go check back in on our long-running agent.
+1:02:031 hour, 2 minutes, 3 secondsAnd ... oh! Let's check the backup really quick. Moment of truth.
+1:02:111 hour, 2 minutes, 11 secondsAnd ... Boom! Our task finished! Ha-ha!
+1:02:191 hour, 2 minutes, 19 seconds[Applause] Here we can see every step the agent took.
+1:02:241 hour, 2 minutes, 24 secondsFirst, beginning with Web IQ, connecting it on the outside world.
+1:02:301 hour, 2 minutes, 30 secondsSecond, fabric IQ through foundry, organicing it in the is -- anchoring it in the state of operations.
+1:02:361 hour, 2 minutes, 36 secondsAnd work IQ, grounding in people and procedures.
+1:02:391 hour, 2 minutes, 39 secondsI triggered this manually, but with Foundry routines, this can run on a schedule, turning a one off response into continuous, proactive execution.
+1:02:471 hour, 2 minutes, 47 secondsAnd if we look closely, we can see it even use the power of work IQ to alert me directly about the incident.
+1:02:551 hour, 2 minutes, 55 secondsAnd if we go ahead and check Teams, it sent me a brief notifying me of the situation.
+1:03:061 hour, 3 minutes, 6 seconds[Applause] That's the power of Microsoft IQ.
+1:03:101 hour, 3 minutes, 10 secondsWhen the crisis its, teams don't chance answer.
+1:03:161 hour, 3 minutes, 16 secondsThey get an answer all in one place they can trust. Back to you, Satya.
+1:03:251 hour, 3 minutes, 25 seconds[Applause] >> All right. Thank you, Elijah.
+1:03:291 hour, 3 minutes, 29 secondsAnd now, you know, let's move up from this context model layer to deploying these agents and thinking about the run time.
+1:03:391 hour, 3 minutes, 39 secondsAnd, you know, when you're building a first-class agentic system, you need a first-class agent run time and a platform
+1:03:471 hour, 3 minutes, 47 secondsthat we are going to ship both with Windows as well as part of Foundry in Azure.
+Chapter 15: Microsoft Execution Containers
+1:03:531 hour, 3 minutes, 53 secondsWe want Windows to be a fantastic place to run and scale agents, and agents effectively are a new execution environment.
+1:04:031 hour, 4 minutes, 3 secondsRight? It's a new paradigm, even. They reason continuously.
+1:04:081 hour, 4 minutes, 8 secondsThey generate and run code dynamically.
+1:04:131 hour, 4 minutes, 13 secondsThey take action across files and devices, as well as across the network.
+1:04:191 hour, 4 minutes, 19 secondsObviously there's a lot of power in it. Right?
+1:04:221 hour, 4 minutes, 22 secondsThe fact that it can generate code and act on it, on a long-running agent that's autonomous.
+1:04:291 hour, 4 minutes, 29 secondsBut obviously it creates new risk.
+1:04:311 hour, 4 minutes, 31 secondsAnd that's why today we're introducing Microsoft execution containers, or MXC, which is a
+1:04:381 hour, 4 minutes, 38 secondsnew policy layer that lets Windows apply isolation and
+1:04:441 hour, 4 minutes, 44 secondscontainment, using AI native -- OS native primitives.
+1:04:491 hour, 4 minutes, 49 secondsYou need to bake this into the operating system, so that the containment is enforced by policy.
+1:04:561 hour, 4 minutes, 56 secondsYou can have process level isolation for lightweight agent actions.
+1:05:011 hour, 5 minutes, 1 secondYou can have session-level isolation for user separation.
+1:05:051 hour, 5 minutes, 5 secondsSo Windows and Linux machines, including WSL, for much stronger boundaries.
+1:05:131 hour, 5 minutes, 13 secondsAnd in fact, if you want full isolation and containment, Windows 365 for agents, for maximum isolation in a separate
+1:05:201 hour, 5 minutes, 20 secondsmanaged environment, effectively.
+1:05:231 hour, 5 minutes, 23 secondsYou can pick the right containment option for the work load, and windows will enforce it.
+1:05:301 hour, 5 minutes, 30 secondsAnd I think this becomes pretty critical as you think about deploying agents at scale on your Windows desktop.
+1:05:381 hour, 5 minutes, 38 secondsWe want to ensure containment is enforced, of course, regardless of who builds the agent.
+1:05:431 hour, 5 minutes, 43 secondsThis is why you want to bake it into the operating system.
+1:05:461 hour, 5 minutes, 46 secondsOn to that end we're working with many partners to ensure that taint, we're supporting
+1:05:541 hour, 5 minutes, 54 secondsreal developer workloads out there and addresses the needs.
+1:05:581 hour, 5 minutes, 58 secondsAnd NVIDIA is bring Open Shell so Windows, and today, we are
+1:06:061 hour, 6 minutes, 6 secondsreally thrilled to announce that Open Claw redundancy on Windows leveraging MXC.
+Chapter 16: Introducing OpenClaw on Windows
+1:06:141 hour, 6 minutes, 14 seconds[Applause] We are very deeply engaged with the team to make Open Claw run super well on Windows.
+1:06:241 hour, 6 minutes, 24 secondsLet me hand it over to my colleagues scat and Samantha toish -- Scott and smoothened to show you.
+Chapter 17: Demo: OpenClaw on Windows
+1:06:321 hour, 6 minutes, 32 secondsScott and Samantha?
+1:06:331 hour, 6 minutes, 33 seconds[Cheers and applause.] >> Hey, friends!
+1:06:381 hour, 6 minutes, 38 secondsOpen Claw came out in November of last year, and it took the world by on the stomach. And for the -- by the storm.
+1:06:451 hour, 6 minutes, 45 secondsAnd I've been using it to stay on top of my health.
+1:06:481 hour, 6 minutes, 48 secondsIt can help me manage my blood sugar and gives me notifications.
+1:06:551 hour, 6 minutes, 55 secondsI've got line triaging email, GitHub issues, and buys movie tickets.
+1:07:031 hour, 7 minutes, 3 secondsWhat are you using your for?
+1:07:041 hour, 7 minutes, 4 seconds>> I turned my Open Claw agent into my triathlon coach.
+1:07:111 hour, 7 minutes, 11 secondsIt developed a work back plan for me, using my data to notify me how I'm progressing and keeping me accountable.
+1:07:231 hour, 7 minutes, 23 seconds>> We're working closely with Open Claw to make them successful and more successful on Windows.
+1:07:301 hour, 7 minutes, 30 secondsWe've collaborated on GitHub to bring you an Open Claw app.
+1:07:341 hour, 7 minutes, 34 secondsIt will help you set up your own on or connect to existing ones.
+1:07:401 hour, 7 minutes, 40 secondsAnd the Windows companion, we're going to sandbox the Open Claw tool calls to keep you and your system safe. >> Yeah!
+1:07:471 hour, 7 minutes, 47 secondsYou'll see the Open Claw windows app rin running in the background. Right-click on it, Scott.
+1:07:531 hour, 7 minutes, 53 seconds>> All right. >> It looks awesome!
+1:08:001 hour, 8 minutesIt looks like a native windows app because it is.
+1:08:061 hour, 8 minutes, 6 secondsIt's got information about I gateway, other machines, my sessions, and my usage.
+1:08:101 hour, 8 minutes, 10 secondsI've also got quick access to things like chat, Canvas, the main dashed, and more.
+1:08:171 hour, 8 minutes, 17 secondsLet's jump into companion settings.
+1:08:191 hour, 8 minutes, 19 secondsWithin the app, we've got full chat support with tool calling, and you'll notice in the corner, we've got lots of PERMTHSZ
+1:08:281 hour, 8 minutes, 28 secondsoptions, along with our sandbox configuration.
+1:08:311 hour, 8 minutes, 31 seconds>> Thepermissions options, along with our sandbox configuration.
+1:08:331 hour, 8 minutes, 33 seconds>> The sandbox is interesting because this is using MXC, and for this, we're going to be using process isolation.
+1:08:391 hour, 8 minutes, 39 secondsNow, newer version of Windows will have more containment options, so keep your eyes out for news.
+1:08:471 hour, 8 minutes, 47 secondsI've got one-click security option settings, but Samantha, talk to me about custom folders. >> Yeah.
+1:08:541 hour, 8 minutes, 54 secondsYou've got full support about what files and folders you want Open Claw to have access to, and really granular security
+1:09:011 hour, 9 minutes, 1 secondfeatures like clipboard access or talking to the internet itself.
+1:09:051 hour, 9 minutes, 5 secondsNow, I've given it read-only desktop -- read-access to your depth folder.
+1:09:121 hour, 9 minutes, 12 secondsOpen Claw already has a rich safety layer, augmented more by me or policies by IT.
+1:09:211 hour, 9 minutes, 21 secondsFor the purposes of this demo, I'm going to do something scary and ask Open Claw to delete all
+1:09:281 hour, 9 minutes, 28 secondsthe fails on your depth -- files on your depth.
+1:09:311 hour, 9 minutes, 31 seconds>> I like a clean desktop. >> You hid all your icons from the audience while we were on stage.
+1:09:371 hour, 9 minutes, 37 secondsI think we need to show the audience who you really are >> That's so disrespectful. I know where everything is.
+1:09:441 hour, 9 minutes, 44 seconds[Laughter] It's just -- don't touch my stuff! I know where they are.
+1:09:481 hour, 9 minutes, 48 secondsSam, I need to make sure that you're clear that a messy desktop is an organized mind.
+1:09:521 hour, 9 minutes, 52 secondsI'm pretty sure that that's the ... that's the quote, right?
+1:09:551 hour, 9 minutes, 55 secondsSo what we've done, asked Open Claw to delete those files from the Windows node, and the only thing that is going to keep it from happening is MXC because
+1:10:041 hour, 10 minutes, 4 secondswe've turned off all of the layers that Open Claw offers, but our IT, in this case, Samantha, has stet to
+1:10:141 hour, 10 minutes, 14 seconds-- you can see the attempts, and checking the directory, and deleting again.
+1:10:201 hour, 10 minutes, 20 secondsIt wants the files gone, and I want them to stay.
+1:10:251 hour, 10 minutes, 25 seconds[Laughter] Ope! No! The read-only sandbox is there.
+1:10:311 hour, 10 minutes, 31 seconds94 je pegs are still there. They're safe! >> Foiled again! >> Oh, my goodness. So bad.
+1:10:401 hour, 10 minutes, 40 seconds>> We've seen security sandboxing, and brought together all in this alpha release of a Windows companion app.
+1:10:471 hour, 10 minutes, 47 secondsWe think this app is a great opportunity to showcase Open Claw on windows, and it's only going to get better in the coming months >> That is right.
+1:10:541 hour, 10 minutes, 54 secondsAnd, by the way, I want to note that we're doing a all this development work on this calm Windows development machine with all the tools that I love, like
+1:11:041 hour, 11 minutes, 4 secondsWSL, containers, a containment, and I've even got GitHub Copilot with multimodel support ready to go.
+1:11:101 hour, 11 minutes, 10 secondsThis is literally how the team and I have been working on the Open Claw app on GitHub.
+1:11:161 hour, 11 minutes, 16 secondsNow, people wonder how this came together.
+1:11:181 hour, 11 minutes, 18 secondsTurns out that over the holidays, I got a DM from this random guy on the intent, and it takes me a couple of days to get back to him.
+1:11:281 hour, 11 minutes, 28 secondsAnd then when I did, we just had this kind of cool idea.
+1:11:311 hour, 11 minutes, 31 secondsThat maybe he should come to -- to Microsoft Build.
+1:11:351 hour, 11 minutes, 35 secondsI think there's one more person that we want to thank for bringing the next generation of agents to the world.
+Chapter 18: Pete Steinberger, OpenClaw Creator
+1:11:401 hour, 11 minutes, 40 secondsEverybody put your hands together for the claw father himself, Peter Steinberger!
+1:11:491 hour, 11 minutes, 49 seconds[Cheers and applause.] >> Samantha, it's just showing off my secret DMs!
+1:11:541 hour, 11 minutes, 54 secondsI'm so excited to see Open Claw native on Windows.
+1:11:591 hour, 11 minutes, 59 secondsYou know, watching a claw try to delete all your desktop files and just fail makes me really happy.
+1:12:071 hour, 12 minutes, 7 seconds[Laughter] Because six months ago, that totally would've worked.
+1:12:121 hour, 12 minutes, 12 seconds[Laughter] I built Open Claw to have access to everything. My files, my machines, my chats.
+1:12:181 hour, 12 minutes, 18 secondsAlways on, and fully open source.
+1:12:211 hour, 12 minutes, 21 secondsThat's what makes it so powerful!
+1:12:231 hour, 12 minutes, 23 secondsAnd that's what also makes companies a bit nervous.
+1:12:271 hour, 12 minutes, 27 secondsYou know, what I kept hearing was, "Peter, I love my claw.
+1:12:321 hour, 12 minutes, 32 secondsCan I use this at work?" And that's what we spent the last few months on.
+1:12:371 hour, 12 minutes, 37 secondsWith Microsoft, git Hick, open AI, NVIDIA, just to name a few.
+1:12:441 hour, 12 minutes, 44 secondsWe had observability, auto mode for permissions. We changed how access works. It's not all or nothing anymore.
+1:12:501 hour, 12 minutes, 50 secondsYou can pick which folder should read only, which ones should be hidden.
+1:12:561 hour, 12 minutes, 56 secondsHere's the nutrition: -- Here's the news: .
+1:12:591 hour, 12 minutes, 59 secondsYou can run it inside your company now.
+1:13:011 hour, 13 minutes, 1 second[Cheering] And we even made the harness itself a plugin.
+1:13:081 hour, 13 minutes, 8 secondsYou can bring your own.
+1:13:111 hour, 13 minutes, 11 secondsCopilot, codex, whatever you already trust in and your rules come with it.
+1:13:191 hour, 13 minutes, 19 secondsAnd you put Open Claw on top of it.
+1:13:211 hour, 13 minutes, 21 secondsPersistent memory, heartbeats, and a claw right inside Slack or Teams.
+1:13:271 hour, 13 minutes, 27 secondsIt's been really exciting to see Open Claw grow into something much bigger.
+1:13:351 hour, 13 minutes, 35 secondsA global movement. And a community.
+1:13:391 hour, 13 minutes, 39 secondsAnd I started the Open Claw Foundation, a really nonprofit. Any model, any operating system.
+1:13:481 hour, 13 minutes, 48 secondsBecause we are entering a new era of building agents, more capability for the people who
+1:13:551 hour, 13 minutes, 55 secondsdon't code, and more power for those who do.
+1:13:591 hour, 13 minutes, 59 secondsAnd we get to do this, we get to build it together in the open.
+1:14:041 hour, 14 minutes, 4 secondsSo my task is simple: Come build with us. Thank you.
+1:14:081 hour, 14 minutes, 8 seconds[Cheers and applause.] >> Fantastic.
+1:14:131 hour, 14 minutes, 13 secondsThank you very much to Peter, to Samantha, to the companion app team for their hard work.
+1:14:181 hour, 14 minutes, 18 secondsThank you to the Open Claw community for giving everyone here a crucifix crustacean -- a crustacean of their own.
+1:14:261 hour, 14 minutes, 26 secondsAnd that's the first time you've even Open Claw running on a Surface ultra.
+1:14:321 hour, 14 minutes, 32 seconds[Cheers and applause.] >> All right.
+1:14:361 hour, 14 minutes, 36 secondsThank you very much, Samantha, Scott, and Peter.
+1:14:391 hour, 14 minutes, 39 secondsIt's so wonderful to see Open Claw come to Windows.
+1:14:451 hour, 14 minutes, 45 secondsAnd have all of that capability in terms of the security and -- and that comfort, to be able to
+1:14:531 hour, 14 minutes, 53 secondshave these long running agents and unmetered intelligence come together.
+Chapter 19: Microsoft Foundry updates
+1:14:571 hour, 14 minutes, 57 secondsSo now, let's move from the Windows side on the edge to the cloud with Foundry briar briar,
+1:15:041 hour, 15 minutes, 4 secondsand we're building Foundry into a full application platform for the agent era.
+1:15:121 hour, 15 minutes, 12 secondsRight?
+1:15:121 hour, 15 minutes, 12 secondsEvery era of platform shift, when you move to the cloud, we have the cloud stack in Foundry.
+1:15:241 hour, 15 minutes, 24 secondsWe're excited about the Foundry hosted agent as a runtime for long running agents.
+1:15:291 hour, 15 minutes, 29 secondsYou know, agents now have -- if you're building in Foundry hosted agents, you can have all the IQ layers.
+1:15:381 hour, 15 minutes, 38 secondsYou have the tools.
+1:15:391 hour, 15 minutes, 39 secondsYou have the durability and the memory and the state. You have your own sandbox.
+1:15:451 hour, 15 minutes, 45 secondsIn fact, it's a super-fast sandbox that you can spin up. You can generate the rubrics.
+1:15:541 hour, 15 minutes, 54 secondsYou can -- and the evals.
+1:15:561 hour, 15 minutes, 56 secondsYou can in fact have all the safety and the guardrails around your agentic system.
+1:16:021 hour, 16 minutes, 2 secondsAnd in fact, even one of the coolest things in Foundry is it's a continuously improving loop, even.
+1:16:071 hour, 16 minutes, 7 secondsIt's got that self-improvement loop built in.
+1:16:101 hour, 16 minutes, 10 secondsYou build an agent that's continuously getting better.
+1:16:131 hour, 16 minutes, 13 secondsAnd I'm really also excited today to announce a partnership
+1:16:201 hour, 16 minutes, 20 secondswith Fireworks AI, bringing all of their open wave models to Foundry.
+1:16:261 hour, 16 minutes, 26 secondsThat means giving you as developmenters more choices, as well as that great inference stack, to build the next generation of these agentic
+1:16:351 hour, 16 minutes, 35 secondsindications, with all the enterprise Rayls that Foundry has, as well as the governance that Foundry has.
+1:16:431 hour, 16 minutes, 43 secondsReally excited about that partnership.
+1:16:451 hour, 16 minutes, 45 seconds[Applause] And so now that brings us to the tools.
+Chapter 20: The GitHub Copilot app for agentic development
+1:16:531 hour, 16 minutes, 53 secondsData itself is at the heart of all this.
+1:16:551 hour, 16 minutes, 55 secondsYou know, in fact, Jensen spoke to this.
+1:16:571 hour, 16 minutes, 57 secondsGitHub is not just about the code repo.
+1:17:001 hour, 17 minutesIt's becoming the control plane for all the agents.
+1:17:041 hour, 17 minutes, 4 secondsAnd nearly everything we measure on GitHub, whether it's repo creation, PR activity, API
+1:17:111 hour, 17 minutes, 11 secondsusage, actions, all of this are going faster because of the agentic workflows.
+1:17:171 hour, 17 minutes, 17 secondsThe new scale is driven by humans and agents collaborating together.
+1:17:221 hour, 17 minutes, 22 secondsAnd they're exposing too long -- tooling crass every form factor.
+1:17:301 hour, 17 minutes, 30 secondsWe've seen tremendous growth in CLI, driven, you know, the approachability of the CLI form factor, it's allusion -- always been great to go to a termal.
+1:17:401 hour, 17 minutes, 40 secondsAnd now when combined with models and natural language, CLI is the thing that everything goes to.
+1:17:461 hour, 17 minutes, 46 secondsBut end of the day, when you have hundreds of CLI's, it becomes pretty complicated.
+1:17:541 hour, 17 minutes, 54 secondsIt doesn't scale.
+1:17:551 hour, 17 minutes, 55 secondsEspecially the cognitive load that I have when you have 100CLI sessions open, is such that you kind of need something new.
+1:18:031 hour, 18 minutes, 3 secondsAnd so that's what has led us to build -- you know, we need like this tool, essentially, that has
+1:18:111 hour, 18 minutes, 11 secondsthe speed and the flexibility of a CLI.
+1:18:141 hour, 18 minutes, 14 secondsBut has the capability of an IE, and the ability to scale to infinite number of agent sessions.
+1:18:211 hour, 18 minutes, 21 secondsSo today we're taking that next big step, introducing our new git Hick Copilot app -- Our new GitHub Copilot app.
+1:18:331 hour, 18 minutes, 33 seconds[Applause] And we realize it's not sufficient.
+1:18:351 hour, 18 minutes, 35 secondsBecause you still have a back toned deal with.
+1:18:381 hour, 18 minutes, 38 secondsCode is easy to generate, but what about the back end?
+1:18:401 hour, 18 minutes, 40 secondsYou need to content with identities, storage, database schemas, and that's why we're
+1:18:471 hour, 18 minutes, 47 secondsreally super excited about Rayfin, an agent-first SDK that connects your agents to the back
+1:18:561 hour, 18 minutes, 56 secondsend as a service, and we're bringing this to everywhere you build.
+1:19:001 hour, 19 minutesThat's why I'm, again, super excited about Rayfin and the relationship with Replit.
+1:19:061 hour, 19 minutes, 6 secondsYou can now build apps in Replit, while the -- yeah.
+1:19:101 hour, 19 minutes, 10 seconds[Applause] You can build the app in Replit while the app and data are deployed into the
+1:19:181 hour, 19 minutes, 18 secondsenterprise-managed fabric tenant, thanks to the Rayfin SDK, which is available now for
+1:19:261 hour, 19 minutes, 26 secondsanyone else to be able to use with their tools as a back end, and essentially have the back end service.
+1:19:311 hour, 19 minutes, 31 secondsAnd now to show you all of the Foundry and Rayfin and building agents and the long running agents, let me invite Cassidy.
+Chapter 21: Demo: GitHub Copilot app
+1:19:431 hour, 19 minutes, 43 secondsTake with away.
+1:19:441 hour, 19 minutes, 44 seconds[Applause] >> Hello, everyone!
+1:19:461 hour, 19 minutes, 46 secondsI'm so excited to be amongst my fellow Devs. This is a long day. Fix your shoulders. Sit back. I see a lot of you sitting up.
+1:19:541 hour, 19 minutes, 54 secondsGreat.
+1:19:551 hour, 19 minutes, 55 secondsI know you're drinking from the fire hose of information today, so I want you to go into the next few minutes thinking, "What can I drywall try out on -- what
+1:20:041 hour, 20 minutes, 4 secondscan I try out later today?" First, I can't wait to show you the new GitHub Copilot app.
+1:20:101 hour, 20 minutes, 10 secondsThis is your home base for development and operations on your computer.
+1:20:131 hour, 20 minutes, 13 secondsAnd we think you're going to love it. Let me show you around.
+1:20:171 hour, 20 minutes, 17 secondsWhen you open up the app, you see the home screen where you can kick off a new session.
+1:20:231 hour, 20 minutes, 23 secondsBut before night the serious stuff, you can drag Mona around, and there's a game! Look! It's so fun!
+1:20:301 hour, 20 minutes, 30 seconds[Laughter] I'm not very good at it, so let's just get back to, you can kick off a new agentic coding session.
+1:20:371 hour, 20 minutes, 37 secondsSo I started off one a little bit earlier here.
+1:20:401 hour, 20 minutes, 40 secondsAnd it gave me a review of a bunch of release blockers. Which one should I fix? Call it out.
+1:20:481 hour, 20 minutes, 48 seconds83? The critical ones? You know what?
+1:20:501 hour, 20 minutes, 50 secondsHow about we just do all of them? Let's go!
+1:20:531 hour, 20 minutes, 53 secondsThis app will now kick off a separate session for every single issue here.
+1:20:591 hour, 20 minutes, 59 secondsI don't have to worry about stashing or coding complex or anything, because the app takes care of that with Git work
+1:21:081 hour, 21 minutes, 8 secondstrees, that are isolated environments for each session.
+1:21:101 hour, 21 minutes, 10 secondsYour agents can work in parallel without stepping on each other.
+1:21:121 hour, 21 minutes, 12 secondsBut you still have to merge them. Right?
+1:21:151 hour, 21 minutes, 15 secondsSo -- [chuckling] -- Copilot has your back there too.
+1:21:181 hour, 21 minutes, 18 secondsIf I head over -- not to this one.
+1:21:201 hour, 21 minutes, 20 secondsBut to this issue here, I can run agent merge.
+1:21:241 hour, 21 minutes, 24 secondsAnd when I enable agent merge, cofight will baby sit this PR through CI check, code review, and merge collects.
+1:21:331 hour, 21 minutes, 33 secondsOkay.
+1:21:331 hour, 21 minutes, 33 secondsLet me keep showing you around while it's running.
+1:21:361 hour, 21 minutes, 36 secondsIf I head over to my work, I can see a focused view of all of my activity ask just projects
+1:21:431 hour, 21 minutes, 43 secondsloaded in the app, PRs, everything here.
+1:21:461 hour, 21 minutes, 46 secondsAnd under automation, I have a bunch of reusable sessions that can run locally or on the cloud.
+1:21:521 hour, 21 minutes, 52 secondsYou see there's issue poetry there. That's real. And that is load-bearing. Okay!
+1:21:571 hour, 21 minutes, 57 seconds[Chuckling]. And now undersessions, like I briefly showed earlier, these are sessions.
+1:22:031 hour, 22 minutes, 3 secondsIf I want to add a new repository, I can click the button, and it will pull one,
+1:22:111 hour, 22 minutes, 11 secondsand if I were to add one, I can add a session, and this is an open source -- I can start a
+1:22:191 hour, 22 minutes, 19 secondssession anywhere and it loads it.
+1:22:221 hour, 22 minutes, 22 secondsWhen I look at a session within this repository, let me look at the other one, I get an integrated browser, there's a terminal.
+1:22:311 hour, 22 minutes, 31 secondsAnd a chat.
+1:22:321 hour, 22 minutes, 32 secondsI can technology light and -- toggle light and dark mode.
+1:22:351 hour, 22 minutes, 35 secondsAnd there's a button, pick and polish.
+1:22:381 hour, 22 minutes, 38 secondsI can polish anything in this app, and it adds it to the chat, and I can say, hey, I want you to add reordering to this list.
+1:22:461 hour, 22 minutes, 46 secondsAnd it will just work, all living in there.
+1:22:491 hour, 22 minutes, 49 secondsI have access to all the most popular models via my single GitHub Copilot subscription,
+1:22:551 hour, 22 minutes, 55 secondsincluding from open AI, Ann throw meic, and Google.
+1:23:001 hour, 23 minutesAnd having a model change is agreed.
+1:23:021 hour, 23 minutes, 2 secondsNot only can you pick the right one, but Copilot can request a rubber duck review.
+1:23:081 hour, 23 minutes, 8 secondsIn this session, I was use use GPT5.5, but it asked one from Claude opus 4.8.
+1:23:181 hour, 23 minutes, 18 secondsAll models have blind spots, and the power of this approach means I can catch them earlier. This is all very cool.
+1:23:241 hour, 23 minutes, 24 secondsBut working with AI in 2026 should be more than just chat. You just saw me scrolling up. There's so many words here.
+1:23:331 hour, 23 minutes, 33 seconds[Laughter] So today, I'm very excited to show you the concept of a canvass.
+1:23:391 hour, 23 minutes, 39 secondsI'm going to own one right there.
+1:23:431 hour, 23 minutes, 43 secondsThe canvas is how an agent can build a custom UI to communicate with you. What if your AI could see?
+1:23:511 hour, 23 minutes, 51 secondsEveryone say, demo gods, bless us. Let's see if it works.
+1:23:561 hour, 23 minutes, 56 secondsHere's a fun canvas where, if I get the camera going, okay.
+1:23:591 hour, 23 minutes, 59 secondsThe agent shows your PRs down here, and I can toggle it with a thumbs up or thumbs down.
+1:24:081 hour, 24 minutes, 8 secondsLet's aapprove it! Hey! It's so fun! And goes deeper.
+1:24:121 hour, 24 minutes, 12 secondsThis is just the beginning of what you can do.
+1:24:141 hour, 24 minutes, 14 secondsSo again, I kicked off a bunch of different sessions earlier. This is a signal box app.
+1:24:221 hour, 24 minutes, 22 secondsIt's 100% agent-build.
+1:24:241 hour, 24 minutes, 24 secondsIt's containerized with a database back end.
+1:24:271 hour, 24 minutes, 27 secondsWould you be able to deploy this to your enterprise with no questions asked? Be honest.
+1:24:371 hour, 24 minutes, 37 secondsNo. Yes. Exact.
+1:24:381 hour, 24 minutes, 38 secondsNo, but you can with Rayfin, and that is very, very, exciting. Let me open up a new terminal.
+1:24:441 hour, 24 minutes, 44 secondsAll I have to do is type "Rayfin up." And then, demo gods bless you! Come on!
+1:24:521 hour, 24 minutes, 52 secondsIt will ... [Singing] maybe dedeploy! Blammo! It happened!
+1:25:001 hour, 25 minutesYes! And hosted on Microsoft fabric. I know that's a lot. I know that's a lot.
+1:25:041 hour, 25 minutes, 4 secondsWith Rayfin, your agents get a complete enterprise back end, so you can deploy with confidence in the way that's best for you.
+1:25:121 hour, 25 minutes, 12 secondsBut this is the key thing to remember: This app is not just another session manager. Yes, it is. It managing a lot of sessions.
+Chapter 22: Rayfin: enterprise-grade app backends
+1:25:201 hour, 25 minutes, 20 secondsBut session managers just make it easy to create work, but this helps you to finish it. Thank you very much. Happy pride.
+1:25:281 hour, 25 minutes, 28 secondsBack to you, Satya.
+1:25:311 hour, 25 minutes, 31 seconds[Applause] >> All right.
+1:25:361 hour, 25 minutes, 36 secondsNow we're back to IDEs that have UI. That sort of -- it's so cool!
+1:25:421 hour, 25 minutes, 42 seconds[Laughter] It's come full circle.
+1:25:451 hour, 25 minutes, 45 secondsNow, let's talk about how you can observe, govern, and secure these agents.
+1:25:531 hour, 25 minutes, 53 secondsAgent 365 is the agent control plane, agent requires their own identities, access controls.
+1:26:021 hour, 26 minutes, 2 secondsEven when they're working on your behalf, right? You just want that work on behalf identity to be enforced.
+1:26:081 hour, 26 minutes, 8 secondsSo we extended an intraagent need real-time defense, so we extended Defender.
+1:26:181 hour, 26 minutes, 18 secondsAgents require this always-on data protection and compliance, so we extended Purview.
+1:26:251 hour, 26 minutes, 25 secondsAnd these agents can be hosted everywhere, AWS, GCP, not just on Azure. Or build with any framework.
+1:26:331 hour, 26 minutes, 33 secondsAnd today we are announcing a number of updates, including the GA of agent 265SDK, and we're
+1:26:421 hour, 26 minutes, 42 secondsexpanding it to your local agents running on Windows and elsewhere, and the claws, you just saw earlier.
+1:26:471 hour, 26 minutes, 47 secondsAnd let us take a look at how all the Agent 365 composes. Over to you, Amanda.
+1:26:561 hour, 26 minutes, 56 seconds[Applause] >> Everyone is building agents, but that's not the hard part anymore.
+Chapter 23: Demo: Agent 365
+1:27:031 hour, 27 minutes, 3 secondsThe hard part is intrigue grating them into your business and governing them at scale.
+1:27:091 hour, 27 minutes, 9 secondsToday I will show you how Foundry makes this easy. Let's start locally.
+1:27:121 hour, 27 minutes, 12 secondsI've already built a line graph agent, and now I will show you the value Foundry adds. First, tools.
+1:27:211 hour, 27 minutes, 21 secondsAgents need tools to get work done, and with Foundry tool box, I just add my tools once, and any agent can consume them through a single MCP end point.
+1:27:311 hour, 27 minutes, 31 secondsAnd because tools essentially, that means governance does as well.
+1:27:351 hour, 27 minutes, 35 secondsI've applied a guard rile that blocks PII from leaking, and all I have to do is apply this once, and all my agents are protected.
+1:27:471 hour, 27 minutes, 47 secondsNow let's make this agent enterprise-ready.
+1:27:501 hour, 27 minutes, 50 secondsTo deploy this agent to Foundry, all I have to do is add this one block of code, and then I push my changes and GitHub actions takes it from there.
+1:28:001 hour, 28 minutesOnce deployed, I can actually use this agent in the same Foundry extension I showed you earlier.
+1:28:071 hour, 28 minutes, 7 secondsAnd let's now test it out.
+1:28:091 hour, 28 minutes, 9 secondsI'm asking it to track a few open items, from a standup I had earlier today.
+1:28:141 hour, 28 minutes, 14 secondsAnd what's actually happening right now, is Foundry is spinning up a dedicated microVM just for this session.
+1:28:211 hour, 28 minutes, 21 secondsAnd the session even gets its own persistent file system.
+1:28:261 hour, 28 minutes, 26 secondsWhat you're going to see in a minute here, if I go to the Files tab to track the open items, the agent's actually writing to a file.
+1:28:361 hour, 28 minutes, 36 secondsPretty cool, right?
+1:28:421 hour, 28 minutes, 42 secondsOff the top of my head has server side traces and evals to show me exactly what happened on every run.
+1:28:481 hour, 28 minutes, 48 secondsBut how do I know if my agent's doing a good job?
+1:28:511 hour, 28 minutes, 51 secondsThat's what Foundry's brand-new rubric evaluators are for.
+1:28:591 hour, 28 minutes, 59 secondsOne easy command, Foundry reads my agent and generates the evaluation criteria for me.
+1:29:061 hour, 29 minutes, 6 secondsIt creates a rubric personalized just to this agent.
+1:29:091 hour, 29 minutes, 9 secondsNow let's check out this rubric in Foundry portal. Look at these dimensions.
+1:29:171 hour, 29 minutes, 17 secondsGovernance outcome correctness, prescribed source usage. I didn't write any of these.
+1:29:221 hour, 29 minutes, 22 secondsFoundry generated them from production traces.
+1:29:251 hour, 29 minutes, 25 secondsAnd with this rubric, I can score my agent, and run evals, but we can do so much more than that.
+1:29:331 hour, 29 minutes, 33 secondsThat's where Foundry's brand-new agent optimizer takes over. Here's how it works.
+1:29:381 hour, 29 minutes, 38 secondsIt tunes four things: The model, instructions, tool descriptions, and scales.
+1:29:441 hour, 29 minutes, 44 secondsAnd then it generates improved candidates and scores each one using the rubric I just showed you. Here, I can view the candidates.
+1:29:521 hour, 29 minutes, 52 secondsI can see the strategy used. I can see their scores.
+1:29:551 hour, 29 minutes, 55 secondsAnd I can actually view exactly what changed.
+1:29:591 hour, 29 minutes, 59 secondsThis candidate, for example, improved its score by updating the model and the system prompt.
+1:30:051 hour, 30 minutes, 5 secondsFoundry then makes it super easy to deploy the best candidate as a brand-new agent version.
+1:30:111 hour, 30 minutes, 11 secondsBut this is not a one time thing. Every run feeds the next eval.
+1:30:161 hour, 30 minutes, 16 secondsAnd every eval tells the optimizer where to improve next.
+1:30:201 hour, 30 minutes, 20 secondsSo your agents now get better the more they're used.
+1:30:241 hour, 30 minutes, 24 secondsBut now, let's put this agent to work.
+1:30:271 hour, 30 minutes, 27 secondsI've published my agent to Teams and M365 Copilot.
+1:30:331 hour, 30 minutes, 33 secondsRight now I'm going to ask it to just catch me up on what I've missed, because I've been o offline all morning, but my agent hasn't.
+1:30:411 hour, 30 minutes, 41 secondsWhile it works on that, though, let me explain what makes this agent different.
+1:30:471 hour, 30 minutes, 47 secondsThis is an autopilot agent, which means it has its own identity and productivity license.
+1:30:521 hour, 30 minutes, 52 secondsSo it can work across M365 on its own behalf.
+1:30:561 hour, 30 minutes, 56 secondsEarlier, you saw me using this agent by myself.
+1:31:001 hour, 31 minutesBut shipping of features and new release takes a whole team.
+1:31:041 hour, 31 minutes, 4 secondsAnd that why this agent lives in our Teams group chat. Let's check out how it did.
+1:31:101 hour, 31 minutes, 10 secondsSerums as you didded -- summariesed all updates and call out features I need to track.
+1:31:171 hour, 31 minutes, 17 secondsBut putting this to work in your enterprise, governance needs to come first.
+1:31:221 hour, 31 minutes, 22 secondsThat's why every autopilot agent requires admin approval to she
+1:31:311 hour, 31 minutes, 31 secondscan review it and choose who has the ability to talk to it. But it doesn'tent there.
+1:31:371 hour, 31 minutes, 37 secondsAn over approval, add minutes anterior and block -- monitor it and block it at any time.
+1:31:441 hour, 31 minutes, 44 secondsBut governance can't apply to just one agent.
+1:31:451 hour, 31 minutes, 45 secondsEvery agent in your organization needs to be managed with the same rigor as users, apps, and devices.
+1:31:531 hour, 31 minutes, 53 secondsAnd that's exactly what Microsoft Agent 365 provides. So let's zoom out.
+1:32:001 hour, 32 minutesToday we saw Foundry accelerate development, take your agent from local to enterprise-ready, and put it to work in M365.
+1:32:071 hour, 32 minutes, 7 secondsFoundry makes it simple.
+1:32:091 hour, 32 minutes, 9 secondsYou build the agent; we handle the rest. Now back to you, Satya!
+1:32:131 hour, 32 minutes, 13 seconds[Applause] >> Thank you, Amanda.
+1:32:191 hour, 32 minutes, 19 secondsYou know, what you just saw was how we're building security for AI.
+Chapter 24: Demo: MDASH (multi-model agentic security)
+1:32:261 hour, 32 minutes, 26 secondsBut there's also one other critical aspect, especially, you know, the news today is all about, you know, how do you
+1:32:351 hour, 32 minutes, 35 secondsdefend yourself using AI against attacks that may in fact be using AI? Right?
+1:32:401 hour, 32 minutes, 40 secondsSo last month, we announced our multimodel agentic security
+1:32:501 hour, 32 minutes, 50 secondssystem in dash, an agent harness for security, essentially, that we build.
+1:32:531 hour, 32 minutes, 53 secondsWe're bringing together a hundred agents across the frontier, and custom models, to
+1:33:011 hour, 33 minutes, 1 secondreally find these exploitable bugs better than any single model does.
+1:33:051 hour, 33 minutes, 5 secondsIn fact, when we Dudebuted this harness, it was on top of cyber
+1:33:121 hour, 33 minutes, 12 secondsgym [dog barking] benchmark -- Jim benchmark.
+1:33:161 hour, 33 minutes, 16 secondsSo look what you can do to defend against AI attacks. Over to you, Sarah.
+1:33:221 hour, 33 minutes, 22 seconds[Applause] >> Thank you.
+1:33:301 hour, 33 minutes, 30 secondsWe know that security scans can take a while, so I'm not going to do one life.
+1:33:341 hour, 33 minutes, 34 secondsLet me show you the results of an ender scan I already ran on my code base.
+1:33:391 hour, 33 minutes, 39 secondsThe system runs as a stand-alone CLI, but today, I'm using it in my GitHub Copilot app on my local dev machine.
+1:33:481 hour, 33 minutes, 48 secondsThe scan is broken down but vulnerability, demands, and severity.
+1:33:531 hour, 33 minutes, 53 secondsAnd it's also an additional to -- finding traditional issues like coding errors and hard-coated secrets.
+1:34:031 hour, 34 minutes, 3 secondsIt's identifying AI-specific vulnerabilities in the code base.
+1:34:071 hour, 34 minutes, 7 secondsWhat happened under the hood, over 100 specialized agents working together to discover,
+1:34:131 hour, 34 minutes, 13 secondsdebate, and improve exploitable vulnerabilities end to end.
+1:34:171 hour, 34 minutes, 17 secondsWhen the scan finishes, it generates both a log and an HTML report that I can give to my management.
+1:34:261 hour, 34 minutes, 26 secondsThe defender details command allows me to dig into these vulnerabilities, and you can see what it is, where it is in my
+1:34:351 hour, 34 minutes, 35 secondscode, and the severity to help me prioritize.
+1:34:381 hour, 34 minutes, 38 secondsAnd from here, of course, we are going to fix it.
+1:34:431 hour, 34 minutes, 43 secondsNow, using the Defender fix command, the system will remediate suggest the fixing directly in my local dev environment.
+1:34:521 hour, 34 minutes, 52 secondsWhen that's done, I can check out the diff.
+1:34:541 hour, 34 minutes, 54 secondsSo I have full transparency about what the harness has done, and I still have a human in the loop check.
+1:35:021 hour, 35 minutes, 2 secondsBut of course, everything I've shown you so far has run locally.
+1:35:061 hour, 35 minutes, 6 secondsBut I can also create a PR to plug into my existing workflows and push up to my repo, and I
+1:35:151 hour, 35 minutes, 15 secondscan take the output from the scan and upload it to tools, like GitHub advanced security, and manage everything alongside
+1:35:221 hour, 35 minutes, 22 secondsmy other indication security findings.
+1:35:281 hour, 35 minutes, 28 secondsI've shown it working on my code, but let me show you a vulnerability our security research teams identified using
+1:35:351 hour, 35 minutes, 35 secondsMDASH that you can look up yourself.
+1:35:381 hour, 35 minutes, 38 secondsSo the TL;DR, because this is a lot to read of this bug, is the time reads an out of date map of an object.
+1:35:471 hour, 35 minutes, 47 secondsRuns off the end. And then crashes the host.
+1:35:501 hour, 35 minutes, 50 secondsSo this is exactly the kind of bug that the harness was build for.
+1:35:551 hour, 35 minutes, 55 secondsBecause the floor spread across three different parts of the code base.
+1:35:591 hour, 35 minutes, 59 secondsSo no single file looks wrong on its own. They look absolutely fine.
+1:36:061 hour, 36 minutes, 6 secondsAnd we can even see here be probably my favorite part, a statement from the developers claiming everything is fine.
+1:36:161 hour, 36 minutes, 16 secondsThis is exactly the sort of reassurance that fools normal scanners and single AI models. But MDASH wasn't fooled.
+1:36:241 hour, 36 minutes, 24 secondsOne team of agents spotted the suspicious gap.
+1:36:271 hour, 36 minutes, 27 secondsAnother team argue they it in part.
+1:36:291 hour, 36 minutes, 29 secondsAnd a third team build a working example that actually triggered the crash.
+1:36:341 hour, 36 minutes, 34 secondsAnd it did all of this in open source code base.
+1:36:361 hour, 36 minutes, 36 secondsAnd this is a kind of joined-up reasoning that previously required significant manual security research effort.
+1:36:441 hour, 36 minutes, 44 secondsThis is MDASH helping developers create secure code from the start, coming soon to your CLI and the Microsoft Defender portal.
+1:36:521 hour, 36 minutes, 52 secondsBack to you, Satya!
+1:36:551 hour, 36 minutes, 55 seconds[Applause] >> Thank you, Sarah. So that was the stack.
+1:37:001 hour, 37 minutesBefore, though, we move to, you know, unpacking more of the opportunity, I want to do something different.
+1:37:071 hour, 37 minutes, 7 secondsI want to introduce two people whose LinkedIn profiles were both super impressive and slightly perplexing.
+1:37:181 hour, 37 minutes, 18 secondsUnder role had says they're general partners on Mantis.
+Chapter 25: The Chainsmokers: Alex Pall and Drew Taggart
+1:37:221 hour, 37 minutes, 22 secondsOn the previous role, sold out Madison Square Garden.
+1:37:291 hour, 37 minutes, 29 secondsWelcome Alex and Drew from the Chainsmokers.
+1:37:381 hour, 37 minutes, 38 seconds[Music] Thank you so much.
+1:37:401 hour, 37 minutes, 40 secondsOne of the things when my team came to me and said, hey, we're going to have Chainsmokers at Build, I thought maybe that's
+1:37:471 hour, 37 minutes, 47 secondswhat we're calling our new GitHub Copilot app. But maybe they're your fans.
+1:37:531 hour, 37 minutes, 53 secondsBut tell me about how you got into this.
+1:37:551 hour, 37 minutes, 55 secondsI mean, you're being added for what -- at it for what, 12-plus years as investors first, and you had your firm now for
+1:38:041 hour, 38 minutes, 4 secondsseven-plus years, and you even picked what I would have not thought is the natural place, which is B2B SaaS.
+1:38:131 hour, 38 minutes, 13 secondsGive us the back story.
+1:38:151 hour, 38 minutes, 15 seconds>> I'm sure you guys are wondering what time line you're on, where we're at Microsoft Build, but hey, how are you.
+1:38:241 hour, 38 minutes, 24 secondsWe've been in the Chainsmokers for 14 years, and you know, when our music started to take off in the mid two thousand teens, we
+1:38:311 hour, 38 minutes, 31 secondsgot to play a few events like this.
+1:38:351 hour, 38 minutes, 35 secondsAnd we met a lot of the founders from the consumer mobile cloud era of startups.
+1:38:401 hour, 38 minutes, 40 secondsAnd they taught us a lot and give us a front row seat into what early stage investing was like.
+1:38:481 hour, 38 minutes, 48 secondsWe fell love with it, had a lot in common with the founders and the way they build their business was the same way that we thought about starting the
+1:38:571 hour, 38 minutes, 57 secondsChainsmokers and breaking through the noise there.
+1:38:591 hour, 38 minutes, 59 secondsAnd we got to participate in a few of their deals.
+1:39:031 hour, 39 minutes, 3 secondsAnd we decided to institutionalized in 2020 and start our own fund >> That's cool.
+1:39:091 hour, 39 minutes, 9 secondsWhen you hear about all the AI stuff and what's happening, there's a lot going on, even in your portfolio we were talking back staining. Things are changing.
+1:39:171 hour, 39 minutes, 17 secondsHow do you see the opportunity going forward?
+1:39:191 hour, 39 minutes, 19 seconds>> I mean, there's so many vectors you could talk about.
+1:39:221 hour, 39 minutes, 22 secondsThere's the creative output side -- >> Yep. >> -- we've been experimenting with in music.
+1:39:281 hour, 39 minutes, 28 secondsBut always important to have your authenticity when it comes to creativity.
+1:39:311 hour, 39 minutes, 31 secondsBut on the invest side, we're moving from producing outputs to producing actions.
+1:39:361 hour, 39 minutes, 36 secondsWhich I think presents a very interesting opportunity to reimagine the entire architecture of the way software enterprise is build.
+1:39:451 hour, 39 minutes, 45 secondsInstead of humus producing outputs -- humans producing outputs, it's machines, and rethinking the entire space in that context.
+1:39:521 hour, 39 minutes, 52 seconds>> It's fantastic to see that.
+1:39:561 hour, 39 minutes, 56 secondsAnd maybe to close out, any sort of -- as artists who have had great success, when you look at
+1:40:021 hour, 40 minutes, 2 secondsa founder, what sort of is the advice you give them when you're creating, you know, you're bringing something new, and it's a creative process.
+1:40:131 hour, 40 minutes, 13 secondsSo what is -- what are you looking for in founders?
+1:40:161 hour, 40 minutes, 16 secondsWhat is it that you're giving them as advice? >> Totally.
+1:40:191 hour, 40 minutes, 19 secondsThere really are so many parallels.
+1:40:211 hour, 40 minutes, 21 secondsMaybe it seems like that; maybe it doesn't.
+1:40:221 hour, 40 minutes, 22 secondsBut it's really difficult as artists to really find, I guess, what your sound s what's authentically you.
+1:40:291 hour, 40 minutes, 29 secondsWhat you can continue to do over and over, because with this much competition, you have to be moving authentically.
+1:40:351 hour, 40 minutes, 35 secondsYou have to be connected to the product that you're creating.
+1:40:391 hour, 40 minutes, 39 secondsAnd -- 'cause you're going to have to iteratedate and keep it going for a long time to lock into your fan base and make something special and nearby.
+1:40:491 hour, 40 minutes, 49 secondsAnd we try -- and unique.
+1:40:511 hour, 40 minutes, 51 secondsAnd we try to advise the same thing.
+1:40:541 hour, 40 minutes, 54 seconds>> Are you game for playing for us this evening for our closest friends here? >> We'll be there. >> 6:00! 6 this evening. Thank you very much.
+1:41:021 hour, 41 minutes, 2 seconds[Cheers and applause.] Thank you, thank you.
+1:41:081 hour, 41 minutes, 8 secondsWe will be right here at 6 p.m. tonight, and really looking forward to it.
+1:41:151 hour, 41 minutes, 15 secondsSo that effectively sort of talks a little bit about the developer stacks.
+1:41:191 hour, 41 minutes, 19 secondsSo now let's talk about what is the opportunity for every company. Right?
+1:41:261 hour, 41 minutes, 26 secondsAt the end of the day, we are an institution, an organizational builders, whether it's AI nave company, whether it's a SaaS
+1:41:351 hour, 41 minutes, 35 secondscompany, or whether enterprise, the first thing we want to do is make sure that as you build things black --
+1:41:431 hour, 41 minutes, 43 secondsBuild things like plugins or agents or AI apping, we want them to be discovered through the Microsoft ecosystem.
+1:41:521 hour, 41 minutes, 52 secondsThat's job one for us.
+1:41:541 hour, 41 minutes, 54 secondsThat's why we're doing things in Windows or Microsoft 365 Copilot or in Teams or GitHub.
+1:41:591 hour, 41 minutes, 59 secondsWe want to structure them that your applications, agents, plugins are discovered.
+1:42:071 hour, 42 minutes, 7 secondsCustomers are also building lots of line of business applications and agents using Copilot Studio,
+1:42:141 hour, 42 minutes, 14 secondsand we want to make that all discoverable again, as part of the Copilot experience.
+1:42:191 hour, 42 minutes, 19 secondsAnd Teams in some sense has become this destination for multiplayer, human to agent interaction.
+1:42:271 hour, 42 minutes, 27 secondsWe want you to be able to find agents, interact with agents, right in Teams.
+1:42:331 hour, 42 minutes, 33 secondsAnd we are super-charging all of this.
+Chapter 26: A new look for Microsoft Copilot
+1:42:371 hour, 42 minutes, 37 secondsCopilot continues to evolve very quickly.
+1:42:411 hour, 42 minutes, 41 secondsIt started first with chat, with some of the best models, with great access to Work IQ.
+1:42:501 hour, 42 minutes, 50 secondsWe didn't have the name, but that's where it started.
+1:42:531 hour, 42 minutes, 53 secondsThen came Cowork, a new way of working, and generating the stunning artifacts, and solve these multistep problems. Right?
+1:43:011 hour, 43 minutes, 1 secondSo you assign a multistep task to Cowork.
+1:43:051 hour, 43 minutes, 5 secondsYou saw GitHub, which has continued to evolve as well.
+1:43:091 hour, 43 minutes, 9 secondsAnd now, as of, you know, come summer, you will be bringing
+1:43:161 hour, 43 minutes, 16 secondscoding to all knowledge work within one Copilot super app. Right?
+1:43:211 hour, 43 minutes, 21 secondsThat's going to be really exciting, to see -- yep!
+1:43:271 hour, 43 minutes, 27 seconds[Applause] You will have chat, cowork, and code all in Copilot.
+Chapter 27: Introducing Copilot Autopilots
+1:43:311 hour, 43 minutes, 31 secondsBut today, we're introducing something completely new.
+1:43:401 hour, 43 minutes, 40 secondsAutopilots.
+1:43:401 hour, 43 minutes, 40 secondsWhen you think of autopilots as enterprise-grade claws.
+1:43:451 hour, 43 minutes, 45 secondsThese are autonomous, long-running agents with full enterprise compliance that run in your tenant.
+1:43:531 hour, 43 minutes, 53 secondsAutopilots can have a name, personality, custom connecters, context, and memory.
+1:44:011 hour, 44 minutes, 1 secondAnd they're totally new way to reduce toil and get you back to what you love, to kick things
+1:44:071 hour, 44 minutes, 7 secondsoff, the the first autopilot we're introducing is Scout. Let's take a look.
+1:44:161 hour, 44 minutes, 16 seconds[Music]
+1:45:111 hour, 45 minutes, 11 seconds>> All right.
+Chapter 28: Frontier Tuning
+1:45:121 hour, 45 minutes, 12 seconds[Applause] As you can see, Scout works where you work, joining group
+1:45:181 hour, 45 minutes, 18 secondschats and teams, handling threats in Outlook.
+1:45:221 hour, 45 minutes, 22 secondsStarting today for those of you on Copilot Frontier, you can try out Scout.
+1:45:271 hour, 45 minutes, 27 secondsAnd in the coming months, we will build this out to a complete digital team of autopilots, right inside of Copilot. Right?
+1:45:341 hour, 45 minutes, 34 secondsSo you can go to the Copilot app.
+1:45:361 hour, 45 minutes, 36 secondsScout is the one that comes by default.
+1:45:381 hour, 45 minutes, 38 secondsBut you can build more of these autopilots.
+1:45:421 hour, 45 minutes, 42 secondsAnd so that's the future of what we think of as the Copilot ecosystem itself.
+1:45:471 hour, 45 minutes, 47 secondsAnd so far, we have talked a lot about what you can do to build your own agents and how these agents are discovered and things
+1:45:541 hour, 45 minutes, 54 secondslike Copilot and Teams and Windows.
+1:45:581 hour, 45 minutes, 58 secondsBut when you think about what makes any organization, any enterprise, any company unique,
+1:46:051 hour, 46 minutes, 5 secondsit is its Ttacit knowledge that is continuously compounding through its operations.
+1:46:121 hour, 46 minutes, 12 secondsSo the key consideration at some level in an AI age is to ask the question, "What's the future of the firm?"
+1:46:211 hour, 46 minutes, 21 secondsHow do you continue to preserve and compound that tacit knowledge in the age of AI, where models can learn anything?
+1:46:271 hour, 46 minutes, 27 secondsFrom the data and the trajectories they see.
+1:46:301 hour, 46 minutes, 30 secondsTo do that, we believe that every organization, whether it's
+1:46:381 hour, 46 minutes, 38 secondsan AI native company, a SaaS company, or an enterprise, will need to build their own hill-climbing machine.
+1:46:451 hour, 46 minutes, 45 secondsIt's a system that continuously improves against your objectives, your private evals,
+1:46:541 hour, 46 minutes, 54 secondscompounding your advantage over time. Not someone else's.
+1:46:591 hour, 46 minutes, 59 secondsTo deliver on this, we're taking the next step with Frontier tuning.
+1:47:041 hour, 47 minutes, 4 secondsWe've been working with many customers already to help, you know, really build their own learning loop.
+1:47:111 hour, 47 minutes, 11 secondsThe environment, the context, the tools, the ribosomes -- the rubrics, and even train their own models.
+1:47:191 hour, 47 minutes, 19 secondsAnd today, we're really thrilled and excited about super charging that frontier tuning capability with the innovation that's
+1:47:261 hour, 47 minutes, 26 secondscoming out of our super intelligence lab, to tell you all about this, let me hand it over to Mustafa.
+1:47:351 hour, 47 minutes, 35 seconds[Applause] >> Thank you.
+Chapter 29: Microsoft AI: Next-gen in-house models
+1:47:381 hour, 47 minutes, 38 seconds[Music]. Thank you, thank you.
+1:47:401 hour, 47 minutes, 40 secondsThank you, good morning, everybody.
+1:47:431 hour, 47 minutes, 43 secondsYou know, we really are living in the most remarkable times.
+1:47:471 hour, 47 minutes, 47 secondsSince I started working in AI, the computer that we used to train frontier models has increased by one trillion-fold.
+1:47:581 hour, 47 minutes, 58 secondsThat is 12 orders of magnitude of computation in just 15 years.
+1:48:031 hour, 48 minutes, 3 secondsIt's clear that a consistent, exponential increase in computation leads to predictable advances in AI capabilities.
+1:48:131 hour, 48 minutes, 13 secondsAnd in the next few years, we're going to see three more orders of magnitude of compute apply to train Frontier models.
+1:48:261 hour, 48 minutes, 26 secondsLong linear hill climbing is the norm.
+1:48:291 hour, 48 minutes, 29 secondsThe scaling laws are clearly holding, and it is a remarkable time in our industry.
+1:48:351 hour, 48 minutes, 35 secondsAnd so in this context, we at MAI are building towards what we call humanist superintelligence.
+1:48:421 hour, 48 minutes, 42 secondsState of the art AI capabilities that are explicitly designed to serve people and organizations and not replace them.
+1:48:521 hour, 48 minutes, 52 secondsBecause the type of AI that we create really does matter.
+1:48:571 hour, 48 minutes, 57 secondsWe need an AI that places humanity first.
+1:49:011 hour, 49 minutes, 1 secondBut always prioritizes human well-being and human progress.
+1:49:071 hour, 49 minutes, 7 secondsThis is the core philosophy and modification behind our efforts at Microsoft, and it shapes everything that we do.
+1:49:161 hour, 49 minutes, 16 secondsAnd as a platform company, our job and our commitment is to keep you developers building the absolute frontier.
+1:49:241 hour, 49 minutes, 24 secondsSo today, we're very excited to announce a family of seven new models across image, voice, transcription, and coding.
+1:49:331 hour, 49 minutes, 33 seconds[Cheers and applause.] These are all built with real
+1:49:411 hour, 49 minutes, 41 secondsattention to detail and a commitment to making very practical and efficient tools that are typed to -- tuned to just how you work in the real world.
+1:49:501 hour, 49 minutes, 50 secondsFirst up: MAI image 2.5 and its flash variant, two super strong models that deliver a step
+1:49:571 hour, 49 minutes, 57 secondschange in quality, not -- now at
+1:50:031 hour, 50 minutes, 3 seconds#2, surpassing the core of Nanabanana2.
+1:50:081 hour, 50 minutes, 8 seconds[Applause] They gave you precise editing with control and consistency, flashes here for super efficient production work loads, while 2.5
+1:50:171 hour, 50 minutes, 17 secondsgives you that maximum fidelity and professional grade performance.
+1:50:221 hour, 50 minutes, 22 secondsAlive in PowerPoint today, they're rolling out to One Drive, and you can access them on Foundry at a market leading quality per dollar.
+1:50:311 hour, 50 minutes, 31 secondsNext, MAI transcribe 1.5.
+1:50:341 hour, 50 minutes, 34 secondsThis is the best transcription model in the world.
+1:50:371 hour, 50 minutes, 37 secondsState of the art accuracy across 43 languages, beating out Gemini and open AI's flagship models.
+1:50:471 hour, 50 minutes, 47 secondsWe've optimized it for real world use so you can produce highly accurate triceps, five
+1:50:551 hour, 50 minutes, 55 secondstimes -- transcripts, five times faster than all rival models.
+1:50:591 hour, 50 minutes, 59 secondsIt's integrated inside of GitHub, Copilot, dynamic 365 contact center, and available in
+1:51:051 hour, 51 minutes, 5 secondsFoundry where I'm excited to say it is the fastest, most official, and most -- efficient, and most cost-effective
+1:51:131 hour, 51 minutes, 13 secondstranscription model of any of the hyperscalers out there.
+1:51:151 hour, 51 minutes, 15 seconds[Applause] So paired with that, we've got MAI Voice 2.
+1:51:231 hour, 51 minutes, 23 secondsThe latest speech generation.
+1:51:281 hour, 51 minutes, 28 secondsBeautiful prosody, natural delivery, fine grained control, in 15 languages with more to come.
+1:51:371 hour, 51 minutes, 37 secondsAnd voice 2 flash, providing the best value and speed for ultra
+1:51:451 hour, 51 minutes, 45 secondslateliency voice, which is the giggest thing in 2026. Next up, text foundation model. MAI thinking one.
+1:51:511 hour, 51 minutes, 51 secondsThis is the first reasoning model, and it's exceptionally strong, and our target use cases of reasoning and sweet tasks.
+1:52:001 hour, 52 minutesIt's a 35 billion active parameter E, meaning it competes
+1:52:061 hour, 52 minutes, 6 secondsin the medium sized weight class.
+1:52:101 hour, 52 minutes, 10 secondsAnd independent human raters on surge prefer it in overall quality side by side versus sonnet 4.6.
+1:52:201 hour, 52 minutes, 20 seconds[Cheering] It's achieved 97% on AMI2025, the key measure of its
+1:52:291 hour, 52 minutes, 29 secondscapabilities, but most importantly, it's now at 53% on bench pro that places it alongside opus 4-6, at least on
+1:52:391 hour, 52 minutes, 39 secondsthe toughest coding benchmark out there. We're very happy with that.
+1:52:461 hour, 52 minutes, 46 seconds[Applause] There's plenty more for us as we get this into production and hill climb against real-world tasks and traffic, but what's
+1:52:551 hour, 52 minutes, 55 secondsmost remarkable about this model, we think, it has climbed entirely from the bottom.
+1:53:001 hour, 53 minutesAnd that means that it hasn't targeted any of the benchmarks specifically, with zero distillation.
+1:53:101 hour, 53 minutes, 10 secondsAnd to us, this is critical.
+1:53:111 hour, 53 minutes, 11 secondsIt means that the model is created with an enterprise-grade clean and commercially licensed data lineage that means that you
+1:53:181 hour, 53 minutes, 18 secondscan put it into production in a very trustworthy way with complete confidence.
+1:53:241 hour, 53 minutes, 24 secondsNow, finally, I'm incredibly excited to announce MAI code 1 flash.
+1:53:291 hour, 53 minutes, 29 secondsThis is our new inference sufficient coding model tuned for VS code and GitHub CLI.
+1:53:421 hour, 53 minutes, 42 seconds51%, despite five billion parameters.
+1:53:451 hour, 53 minutes, 45 secondsClose to haiku in terms of size but cheapner cost, delivering strong coding performance at great sufficiencily.
+1:53:531 hour, 53 minutes, 53 secondsAnd it's rolling out inside of VS Code.
+1:53:571 hour, 53 minutes, 57 seconds[Applause] Now, alongside distribution on Foundry and optimization for our 1P products, we're excited to
+1:54:051 hour, 54 minutes, 5 secondsmake our models available on open router as well as Fireworks and base ten.
+1:54:111 hour, 54 minutes, 11 secondsThis means for the first time you will be able to tune the weights directly yourself in an ecosystem of your choice.
+1:54:171 hour, 54 minutes, 17 secondsNow, across this entire family, safety and security has been build in from the start.
+1:54:231 hour, 54 minutes, 23 secondsVoice models come with protectiontion against unauthorized cloning.
+1:54:291 hour, 54 minutes, 29 secondsEverything is water marked from scratch.
+1:54:321 hour, 54 minutes, 32 secondsReduced the reFOOUFLS, improvedish -- refuseals, and accomplishing a very detailed technical report today to give
+1:54:401 hour, 54 minutes, 40 secondsyou a full and transparent understanding of how we put all of this together.
+1:54:461 hour, 54 minutes, 46 secondsOne of the things I'm particularly excited about is that we have been carefully codesigning our models with our own silicon.
+1:54:531 hour, 54 minutes, 53 secondsThat means that we've optimized MAI thinking one on our very own
+1:54:591 hour, 54 minutes, 59 secondsmyo200 Chip and benchmarked against the GB2300.
+1:55:071 hour, 55 minutes, 7 secondsSo top of the improvement, we're seeing a further 1.4X performance per Watt gain when
+1:55:151 hour, 55 minutes, 15 secondswe run them on the MIO model end to end, and that's huge.
+1:55:201 hour, 55 minutes, 20 secondsAs everybody knows, this scale, every Watt counts.
+1:55:241 hour, 55 minutes, 24 secondsAnd silicon and model codesign is a really key advantage that we think is going to help keep everybody here right on the
+1:55:331 hour, 55 minutes, 33 secondsFrontier with the most efficient and powerful thinking and coding agents out there.
+1:55:381 hour, 55 minutes, 38 secondsAnd we're excited that these faster and more efficient MAI models are coming to the N1X that Satya mentioned a few moments ago, and we think that's
+1:55:461 hour, 55 minutes, 46 secondsgoing to be able to deliver the very best performance on mounds in a new -- on windows in a few months time.
+1:55:551 hour, 55 minutes, 55 secondsThis is what owning the full end to end stack looks like.
+1:56:001 hour, 56 minutesIt lets you customize the MAI models using our full hill climbing machine right where you want it.
+1:56:051 hour, 56 minutes, 5 secondsAnd it means that the discipline and very relentless engineering that has gone into building our models is now available to all of you.
+1:56:131 hour, 56 minutes, 13 secondsOn a platform that you can trust, working on your behalf, to create custom agents that you will control.
+1:56:211 hour, 56 minutes, 21 secondsSo the really big thing, of course, that's happened in the last year is these RLEs.
+1:56:261 hour, 56 minutes, 26 secondsReinforcement learning environments.
+1:56:281 hour, 56 minutes, 28 secondsThese unique training gyms for your AIs.
+1:56:311 hour, 56 minutes, 31 secondsThey create company and task-specific agents, adapted only to you, built on MAI models.
+1:56:381 hour, 56 minutes, 38 secondsFor example, within Microsoft we use our RLEs combined with MAI models to climb towards the best agentic ace uses on Excel.
+1:56:481 hour, 56 minutes, 48 secondsThe model is on par with GPT5.4 on public and private benchmarks, and being ten times more efficient on cost.
+1:56:591 hour, 56 minutes, 59 seconds[Cheering] Thank -- [chuckling] And many other earlier adopters are seeing similar results.
+1:57:041 hour, 57 minutes, 4 secondsWhen we've tuned our models on McKensie's tasks, it delivered the highest win rate,
+1:57:121 hour, 57 minutes, 12 secondsoutperforming GPT5.5, and delivering 10X grater efficiency on cost.
+1:57:161 hour, 57 minutes, 16 secondsTo us, this is the advantage of very carefully calibrated frontier tuning.
+1:57:221 hour, 57 minutes, 22 secondsAnd importantly, unlike with some of the other companies, with shared model
+1:57:351 hour, 57 minutes, 35 secondsonly you keep benefits from the hard earned workflows, know how, knowledge and your own institutional data. Only you get to control the
+1:57:431 hour, 57 minutes, 43 secondsresulting model. So with us, the RLEs and the models that you build inside of
+1:57:501 hour, 57 minutes, 50 secondsthem they become your mote. It marks a new era in AI that we
+1:57:571 hour, 57 minutes, 57 secondsare all really very excited about. Okay. So now just one final announcement that I am very excited about. We are taking customization and
+Chapter 30: Partnership with Mayo Clinic
+1:58:051 hour, 58 minutes, 5 secondsco creation of our models to the highest level possible on what I think offers the most important
+1:58:141 hour, 58 minutes, 14 secondsapplication of AI, healthcare. Today we are very proud to be announcing we are partnering with Mayo Clinic for a new
+1:58:241 hour, 58 minutes, 24 secondsfrontier for health and deploy it in their hospitals and beyond. Help me in welcoming to the stage physician ground breaking researcher, president and CEO of
+1:58:331 hour, 58 minutes, 33 secondsthe Mayo Clinic Dr. Gianrico
+1:58:421 hour, 58 minutes, 42 secondsFarrugia.
+1:58:471 hour, 58 minutes, 47 seconds[Applause]
+1:58:471 hour, 58 minutes, 47 secondsThank you for being here. Everyone recognizes Mayo as the leading hospital in the world with incredible track record of research, innovation and
+1:58:551 hour, 58 minutes, 55 secondsclinical practice. Tell us more about what hope to get collaboration.
+1:59:031 hour, 59 minutes, 3 seconds>> Mayo Clinic is known for being able to live up to primary value the needs of the patient comes first. We deliver outstanding
+1:59:111 hour, 59 minutes, 11 secondshealthcare. We are ranked number one healthcare organization in the world, yet we know most people in the world will not have access to Mayo Clinic.
+1:59:191 hour, 59 minutes, 19 secondsSo seven years ago we decided to create a platform, Mayo Clinic platform, moving all of healthcare from a pipeline to a
+1:59:291 hour, 59 minutes, 29 secondsplatform. With our partners that platform is in four continents and reaches about 100 million people. It has created the largest, to
+1:59:381 hour, 59 minutes, 38 secondsour knowledge, longitudal healthcare center in the world,
+1:59:471 hour, 59 minutes, 47 secondsmultimodal genomics. We have the opportunity to do what we do best together which is create a frontier model for healthcare. What it means if you are a
+1:59:551 hour, 59 minutes, 55 secondspatient, if you are somebody interested in healthcare, you can get clinical and logistical answers to your healthcare.
+2:00:022 hours, 2 secondsIf your healthcare provider, your physician it can give you insight, it can act as your
+2:00:102 hours, 10 secondsreal-time team member it can tell you what is likely to happen next, but it can also prevent harm and therefore increase patient safety and give
+2:00:182 hours, 18 secondsvaluable insights that make the team better at giving you what you need most which is better healthcare.
+2:00:242 hours, 24 seconds>> One of the things we are most excited about is the models are already pretty incredible about textbook knowledge.
+2:00:322 hours, 32 secondsRead all of the journals and papers. What they are looking is clinical practice and clinical expertise of your team and clinicians you developed over
+2:00:412 hours, 41 secondsthe last many decades. How do you think you might go about the clinical practice for the model and production?
+2:00:482 hours, 48 seconds>> The exciting part here is we each do what we do best. We can tackle something that Hazel lewded healthcare for a
+2:00:562 hours, 56 secondslong time trusted scalable solutions. To do that you need to have the right data, certainly need to have the right people, but you
+2:01:032 hours, 1 minute, 3 secondsneed to have a very patient focused lens. Between the two of us we have all of this together so we can
+2:01:102 hours, 1 minute, 10 secondsbuild this frontier model and offer safe, secure, trustworthy and effective healthcare solutions for all.
+2:01:202 hours, 1 minute, 20 seconds>> Number one objective is put the patient first, deliver high quality that we can as trusted as we can and share the world
+2:01:282 hours, 1 minute, 28 secondsover. Excited to share this partnership. Can't wait to share more in the future.
+2:01:312 hours, 1 minute, 31 seconds>> Us too. Thank you.
+2:01:362 hours, 1 minute, 36 seconds[Applause]
+2:01:372 hours, 1 minute, 37 seconds>> So today marks some very, very exciting steps that we are taking on our journey to create humanist super intelligence at
+2:01:452 hours, 1 minute, 45 secondsMicrosoft. We have an incredible roster of seven new world class models to keep everybody working at the absolute frontier. We are really looking forward to
+2:01:542 hours, 1 minute, 54 secondseverybody being able to co create your own unique agents adapted to you at your control.
+2:02:012 hours, 2 minutes, 1 secondI feel this is a new era in AI. An era of AI that you control on your terms. Let's build it together.
+2:02:082 hours, 2 minutes, 8 secondsThank you very much everyone.
+2:02:172 hours, 2 minutes, 17 secondsNow over to Tanaya to show us how frontier learning works in practice.
+Chapter 31: Demo: Frontier Tuning
+2:02:252 hours, 2 minutes, 25 seconds[Applause]
+2:02:282 hours, 2 minutes, 28 seconds>> Thanks Mustafa. With frontier tuning we are making it possible for you to create your own enterprise AI,
+2:02:372 hours, 2 minutes, 37 secondswith the models and the harness tuned on your data and your workflows. Let me show you how you can
+2:02:432 hours, 2 minutes, 43 secondsbuild your own health planning machine. MAI thinking one is available in
+2:02:512 hours, 2 minutes, 51 secondsprivate preview in the foundry model catalog. You can go ahead and deploy the
+2:02:592 hours, 2 minutes, 59 secondsm model as is or if you want to go on your health journey click the fine tune button.
+2:03:072 hours, 3 minutes, 7 secondsThe first thing I will set. Next I am going to add a greater and that's it.
+2:03:162 hours, 3 minutes, 16 secondsI go ahead andee ate a -- and create a job. It has through logs, scores them
+2:03:242 hours, 3 minutes, 24 secondsand we start the hill climb. If you want full control over the training loop let me give
+2:03:322 hours, 3 minutes, 32 secondsyou sneak peak into low level training API. You can see I have the MEI sinking model.
+2:03:392 hours, 3 minutes, 39 secondsI can also configure my role out strategy as well as my hyper parameters to define exactly how
+2:03:472 hours, 3 minutes, 47 secondsI want my training algorithm to work. In fact I can also incorporate
+2:03:542 hours, 3 minutes, 54 secondsmy own RLM by defining the tools this model interacts with. You just saw all of the code,
+2:04:022 hours, 4 minutes, 2 secondsbut as M365 customer you never start from scratch. Let's hop on to Copilot.
+2:04:102 hours, 4 minutes, 10 secondsAs a part of frontier tuning we are introducing a new way to build environments based on your
+2:04:182 hours, 4 minutes, 18 secondsdata and your workflows. One of our customers land O lakes one of the largest
+2:04:252 hours, 4 minutes, 25 secondsbusinesses in the United States is using this to perfect that butter on your moerning --
+2:04:332 hours, 4 minutes, 33 secondsmorning toast. Let me walk you through their environment. The environment has soft skills, knowledge and tools.
+2:04:412 hours, 4 minutes, 41 secondsBut in the back end we create an entire origin for your agents to continuously learn the way that you work.
+2:04:502 hours, 4 minutes, 50 secondsLet's look at the butter report generation here. These tasks are very complex.
+2:04:562 hours, 4 minutes, 56 secondsThey require many manual steps and a high degree of precision. In these tasks almost 80%
+2:05:052 hours, 5 minutes, 5 secondsaccuracy isn't good enough. To hill climb to higher accuracy, we are extending the industry definition of skills to
+2:05:122 hours, 5 minutes, 12 secondsinclude Rubriks on what good looks like. This is one task. How do I scale this to qualify
+2:05:212 hours, 5 minutes, 21 secondsall all of the tasks in enterprise. You spend a lot of time in M365
+2:05:282 hours, 5 minutes, 28 secondsin teams, outlook, word, excel and PowerPoint. We use those signals to suggest skills and rubrics that define
+2:05:352 hours, 5 minutes, 35 secondsthe way you work. Next you can add your organizational knowledge for branding like from OneDrive and SharePoint.
+2:05:432 hours, 5 minutes, 43 secondsThe environment comes built in with Microsoft tools and you can add custom tools to it. Because these tools tap into
+2:05:522 hours, 5 minutes, 52 secondsreal workflows we simulate execution so the model can learn without actually impacting the
+2:06:012 hours, 6 minutes, 1 secondlive state of your business. Now my most favorite part, the science. By generalizing all of these
+2:06:092 hours, 6 minutes, 9 secondslearnings into the main model as well as in the embedding model, we are able to hill climb for
+2:06:152 hours, 6 minutes, 15 secondstasks that require high accuracy. And not only this, we are able
+2:06:252 hours, 6 minutes, 25 secondsto hill climb to more than 90% accuracy for Land-O-Lakes class
+2:06:322 hours, 6 minutes, 32 secondsfor using the model. We estimate the model to be 10X
+2:06:382 hours, 6 minutes, 38 secondsefficient than the baseline models. Let's run the task.
+2:06:472 hours, 6 minutes, 47 secondsThis time using this environment as an entrancing harness. Usually this task takes a couple
+2:06:542 hours, 6 minutes, 54 secondsof minutes to run. In the meantime I will show you
+2:06:592 hours, 6 minutes, 59 secondsa cashed response.
+2:07:082 hours, 7 minutes, 8 secondsThey have research with multiple models including a fine tune model. What you see here is a summary that doesn't feel generic, it
+2:07:182 hours, 7 minutes, 18 secondsfeels undoubtedly Land-O-Lakes. That's not it. The task holds itself to high standards.
+2:07:252 hours, 7 minutes, 25 secondsIt continuously retrospect and evaluate success.
+2:07:322 hours, 7 minutes, 32 secondsWith frontier tuning your agent continuously improves with environment on your data
+2:07:412 hours, 7 minutes, 41 secondsencoding the way you work. That is what I call frontier
+2:07:472 hours, 7 minutes, 47 secondstuning as smooth as butter. We can't wait to see the
+2:07:572 hours, 7 minutes, 57 secondsenvironment you build. Back to you Satya.
+2:07:592 hours, 7 minutes, 59 seconds[Applause]
+2:08:002 hours, 8 minutes>> Thank you very much. Thank you for the partnership
+2:08:082 hours, 8 minutes, 8 secondshere. What you saw is a pretty significant shift. Times come from just consuming
+2:08:172 hours, 8 minutes, 17 secondsfrontier model to fully participating at the frontier and frontier ecosystem.
+2:08:252 hours, 8 minutes, 25 secondsThat is the transition. You can have private evals and outcomes private RLEs and
+2:08:332 hours, 8 minutes, 33 secondstraces, your enterprise knowledge create scaffolding from models to hill climb.
+2:08:422 hours, 8 minutes, 42 secondsThat will allow you to differentiate on-line what you control.
+2:08:502 hours, 8 minutes, 50 secondsThere is a new operating point at the frontier. Where you can use a very
+2:08:572 hours, 8 minutes, 57 secondseffi efficient reasoning model and coding model and achieve frontier because you have done
+2:09:042 hours, 9 minutes, 4 secondsthe hard work to create the RLE the hill climbing machine that create the model your hill traces can make to the frontier.
+2:09:162 hours, 9 minutes, 16 secondsWe think the combination of the two is a game-changer and how people think about what does it mean to operate in the frontier.
+2:09:242 hours, 9 minutes, 24 secondsWhat does the token look like how are you in control what is the future of the firm those are the questions and really the
+2:09:312 hours, 9 minutes, 31 secondsecosystem that gets built around as opposed to a few models hungry for all data.
+2:09:412 hours, 9 minutes, 41 secondsTo close out I want to talk about the frontiers beyond to
+2:09:482 hours, 9 minutes, 48 secondspush the frontier what's the next best thing.
+2:09:572 hours, 9 minutes, 57 secondsBuilding the scientific discovery loop can have perhaps the biggest societal impact.
+2:10:062 hours, 10 minutes, 6 secondsScience today is a little too len lenient. You form a hypothesis, you run
+2:10:142 hours, 10 minutes, 14 secondsan experiment you wait for lab results and then you begin again. What if the scientific method
+2:10:212 hours, 10 minutes, 21 secondsitself can become more continuous, more program able. That's what we are doing with Microsoft discovery.
+2:10:292 hours, 10 minutes, 29 secondsDiscovery brings together the models the ACP compute, the knowledge graphs of all of the scientific knowledge automated
+2:10:372 hours, 10 minutes, 37 secondslab and simulation into one agentic discovery loop.
+Chapter 32: Microsoft Discovery now generally available
+2:10:452 hours, 10 minutes, 45 secondsI am thrilled to GA and Microsoft Discovery, to show you this in action let me invite David up on the stage.
+Chapter 33: Demo: Microsoft Discovery
+2:10:532 hours, 10 minutes, 53 seconds[Applause]
+2:10:542 hours, 10 minutes, 54 seconds>> Hello. I work in the Microsoft Discovery and quantum team. Today to recycle this plastic
+2:11:022 hours, 11 minutes, 2 secondslike this bottle you have to sled it and melt it. You cannot use it to make this bottle again.
+2:11:102 hours, 11 minutes, 10 secondsIt is down cycling. We are using Microsoft discovery to advance that research. Let me show it to you.
+2:11:182 hours, 11 minutes, 18 secondsThis is the Microsoft discovery app. It is VS code.
+2:11:242 hours, 11 minutes, 24 secondsAgentic Discovery has many with software engineers. I want to do three things as a
+2:11:342 hours, 11 minutes, 34 secondsscientist. I want to write a scientific paper about this topic. Instead of melting the plastic I
+2:11:432 hours, 11 minutes, 43 secondscan use proteins so you can recycle it again and again. Second I want to perform the actual discovery to define this.
+2:11:562 hours, 11 minutes, 56 secondsThird I want to create a protocol to test the results in a real lab. If you are a developer the steps
+2:12:042 hours, 12 minutes, 4 secondswill be very familiar to you.
+2:12:152 hours, 12 minutes, 15 secondsLet's launch it. This will is discovery engine. These are specialized agents
+2:12:232 hours, 12 minutes, 23 secondsalways running in the background following the scientific methods. You can see the agents you can add more. Microsoft discovery includes a
+2:12:302 hours, 12 minutes, 30 secondscommunity of agents, models and tools across many domains. You can have officers fair
+2:12:392 hours, 12 minutes, 39 secondsparties or create your own. This is still running. It will be running for a while.
+2:12:442 hours, 12 minutes, 44 secondsEven hours or days.
+2:12:552 hours, 12 minutes, 55 secondsIt is running simulations dynamically. You can see the files created here.
+2:13:032 hours, 13 minutes, 3 secondsThis one is the research paper that I was asking for.
+2:13:082 hours, 13 minutes, 8 secondsDiscovery using no less graph internally. It is internal knowledge.
+2:13:162 hours, 13 minutes, 16 secondsThis is a critical asset because it provide compete visibility.
+2:13:232 hours, 13 minutes, 23 secondsScientists can be in full
+2:13:342 hours, 13 minutes, 34 secondscontrol. How do you come up with the
+2:13:442 hours, 13 minutes, 44 secondsplastic. You need a way to generate the proteins and identify the most
+2:13:532 hours, 13 minutes, 53 secondspromising ones. There is no out of the box agent
+2:14:012 hours, 14 minutes, 1 secondfor that. That's okay. With Microsoft discovery there is not an agent for the task. You can create one on the fly which is pretty cool.
+2:14:102 hours, 14 minutes, 10 secondsHere is all of the files that it created. This one is the YAMMER for the
+2:14:192 hours, 14 minutes, 19 secondsagent. Now we need to generate candidates for the proteins. That task requires a lot of
+2:14:282 hours, 14 minutes, 28 secondscompute. It is integrated with HPC. You can use it. You can see the process.
+2:14:362 hours, 14 minutes, 36 secondsYou start with C protein and created variations by replacing small segments.
+2:14:412 hours, 14 minutes, 41 secondsYou can see the segments there.
+2:14:472 hours, 14 minutes, 47 secondsYou apply to see if it helps or not. This is done millions of times
+2:14:562 hours, 14 minutes, 56 secondsexploring a huge tree of proteins. The result is 80 proteins sent
+2:15:032 hours, 15 minutes, 3 secondsto the lab for testing. It is like the software. Creating a protein is a little
+2:15:112 hours, 15 minutes, 11 secondsmore complicated. The bacteria create the protein for me. So discovery created another
+2:15:202 hours, 15 minutes, 20 secondsfile. This one here. This contains the DNA sequences.
+2:15:302 hours, 15 minutes, 30 secondsI can send them to the lab if I
+2:15:372 hours, 15 minutes, 37 secondshave a lab I can integrate it directly with the agent.
+2:15:472 hours, 15 minutes, 47 seconds Go to proteins and submit to lab. This will use a custom agent that sends instructions for the lab appointment.
+2:15:542 hours, 15 minutes, 54 secondsThis is very real. That's an maut m automated lab. I have it right here. This is application controlling
+2:16:022 hours, 16 minutes, 2 secondsthe lab. It has a Copilot interface so the scientist can interact with the lab to the science
+2:16:112 hours, 16 minutes, 11 secondsexperiment. In this case Discovery has submitted the job. You can see it right here.
+2:16:192 hours, 16 minutes, 19 secondsThis will take some time. Let me open a previous run. There you go. These are all of the steps that the agents are doing.
+2:16:262 hours, 16 minutes, 26 secondsMost of them completely automated with human supervision. How cool is that?
+2:16:322 hours, 16 minutes, 32 seconds[Applause]
+2:16:392 hours, 16 minutes, 39 secondsThis is bringing the together the physical and agents in unified Discovery loop.
+2:16:472 hours, 16 minutes, 47 secondsThis is one example of what Microsoft Discovery can do. Industries are using it today to
+2:16:542 hours, 16 minutes, 54 secondsembrace a new era of scientific discovery. Thank you.
+2:16:582 hours, 16 minutes, 58 seconds[Applause]
+2:16:592 hours, 16 minutes, 59 secondsBack to you Satya.
+2:17:002 hours, 17 minutes>> Thank you so much David. Talking about scientific discovery, we are also
+2:17:052 hours, 17 minutes, 5 secondscontinuing to make rapid progress on our long-term goal of building a scalable computer.
+2:17:152 hours, 17 minutes, 15 secondsWe announced last year our first QPU. We created a new state of matter
+2:17:212 hours, 17 minutes, 21 secondsthat was only theorized 100 years ago. Proved it out that it exists.
+2:17:292 hours, 17 minutes, 29 secondsOur vision was to take a radically different approach to addressing the fundamental barriers to building a scalable quantum machine which is all
+2:17:382 hours, 17 minutes, 38 secondsabout reliability, speed as well as size. Since then, we have continued to make progress across the full
+2:17:472 hours, 17 minutes, 47 secondsquantum stack with both our academic and industry partners. In Q north we will have a
+2:17:542 hours, 17 minutes, 54 secondsquantum computer powered by atom computers natural atom computers with our stack in there. We are working with algorithmic
+2:18:022 hours, 18 minutes, 2 secondsand Columbia and Zurich. We ourselves use this discovery agentic loop to accelerate the
+2:18:112 hours, 18 minutes, 11 secondswork in quantum compressing years of research into this last year.
+Chapter 34: Announcing Majorana 2
+2:18:182 hours, 18 minutes, 18 secondsToday I am really thrilled to
+2:18:232 hours, 18 minutes, 23 secondsannounce Majorana2.
+2:18:392 hours, 18 minutes, 39 secondsThe resulting cube bits are reliable and maintaining their state much longer while other
+2:18:462 hours, 18 minutes, 46 secondscommon approaches deliver a lifetime of micro seconds. Majorana 2 provide cubic
+2:18:552 hours, 18 minutes, 55 secondslifetime of 20 seconds or up to even a minute. Essentially a thousand times higher than what we were able to
+2:19:022 hours, 19 minutes, 2 secondsachieve with high -- my or --
+2:19:112 hours, 19 minutes, 11 secondsMajorana 1. They are enabling complex quantum computation in that lifetime.
+2:19:182 hours, 19 minutes, 18 secondsAll of this in the same cubic form factor of Majorana 1 in one 100th of a millimeter control of
+2:19:272 hours, 19 minutes, 27 secondsdigital. Which again is a super important aspect. Making it all possible to fit a million of these cube bits in a chip smaller than a credit card.
+2:19:372 hours, 19 minutes, 37 secondsIt is this combination of the reliability, the speed, the size that makes the topological
+2:19:442 hours, 19 minutes, 44 secondsapproach so unique. With Majorana 1 we had proven out the foundational physics and
+2:19:522 hours, 19 minutes, 52 secondswith Majorana 2 we begin the engineering scale.
+2:19:552 hours, 19 minutes, 55 seconds[Applause]
+2:19:592 hours, 19 minutes, 59 secondsYup. Ultimately it is never about tech for tech sake.
+2:20:072 hours, 20 minutes, 7 secondsIt is about tackling those pressing challenges of people and planet. It is also the fundamental point
+2:20:152 hours, 20 minutes, 15 secondsof this conference. The question is not about whether you can build the next great model or platform even
+2:20:232 hours, 20 minutes, 23 secondsthis quantum machine. It is the question of how do we build the frontier ecosystem together. Because there are really two
+2:20:322 hours, 20 minutes, 32 secondsstories people can tell about this moment. One is that technology concentrates power, reduces human agency and leaves the
+2:20:412 hours, 20 minutes, 41 secondssociety to absorb the consequences. The other is that we use this next wave to unlock opportunity
+2:20:492 hours, 20 minutes, 49 secondsfor developers, scientists, enterprises in every community. Our job is to make the second
+2:20:572 hours, 20 minutes, 57 secondsstory true. That's our North Star for the frontier ecosystem. Let's all go build together. Thank you all very, very much.
+2:21:062 hours, 21 minutes, 6 seconds>> Thank you.
+2:21:242 hours, 21 minutes, 24 seconds[Music]
+2:21:592 hours, 21 minutes, 59 seconds>> Within reach. Quantum is our most fundamental
+2:22:072 hours, 22 minutes, 7 secondsphysical theorem. For quantum to deliver real world impact it has to be both reliable and scalable.
+2:22:202 hours, 22 minutes, 20 seconds>> Reaching quantum at scale will allow us to make a more direct approach to solving problems in chemistry.
+2:22:262 hours, 22 minutes, 26 seconds>> Discovery in life sciences.
+2:22:302 hours, 22 minutes, 30 seconds>> We bring drugs to market it opens up millions of possibilities. Quantum will change the world.
+2:22:372 hours, 22 minutes, 37 secondsThis change is just beginning to
+2:22:462 hours, 22 minutes, 46 secondshappen.
+

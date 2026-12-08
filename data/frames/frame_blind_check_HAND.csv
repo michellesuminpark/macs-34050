@@ -1,0 +1,26 @@
+frame_id,filename,frame_content,worker_shown,footage_or_demo,audience_visible,note
+f02,f02_nvda_gtc23_01535.png,product,robot_digital,No,No,
+f08,f08_nvda_gtc23_04023.png,product,robot_digital,No,No,Picasso product showing. Is it a digital agent?
+f12,f12_nvda_gtc23_10010.png,product,None,Yes,No,Seems like a video— cctv of storage/hardware
+f15,f15_nvda_gtc24_01858.png,huang_screen,None,No,Yes,Not a screen technically
+f16,f16_nvda_gtc24_02619.png,huang_screen,None,No,Yes,"Huang, product, audience is shown at the same time; technically CPU cannot show its demo?"
+f17,f17_nvda_gtc24_03226.png,product,None,No,No,
+f19,f19_nvda_gtc24_04657.png,huang_screen,None,No,Yes,"Huang, product, audience is shown at the same time"
+f20,f20_nvda_gtc24_04852.png,huang_alone,None,No,No,
+f21,f21_nvda_gtc24_05257.png,huang_alone,None,No,No,
+f22,f22_nvda_gtc24_10119.png,huang_alone,None,No,No,
+f25,f25_nvda_gtc25_00207.png,product,robot_digital,Yes,No,
+f26,f26_nvda_gtc25_01215.png,huang_alone,None,No,No,
+f29,f29_nvda_gtc25_04053.png,huang_alone,None,No,No,
+f31,f31_nvda_gtc25_11108.png,huang_alone,None,No,No,
+f35,f35_nvda_gtc25_14229.png,huang_screen,None,No,No,
+f36,f36_nvda_gtc25_14945.png,huang_screen,None,Yes,No,
+f44,f44_nvda_gtcdc25_11334.png,product,None,No,No,
+f47,f47_nvda_gtcdc25_13222.png,huang_screen,robot_digital,Yes,No,
+f50,f50_nvda_gtc26_01220.png,huang_alone,None,No,No,
+f51,f51_nvda_gtc26_02001.png,huang_screen,None,No,No,Technically a slide + Huang?
+f54,f54_nvda_gtc26_04805.png,huang_alone,None,No,No,
+f56,f56_nvda_gtc26_12239.png,huang_alone,None,No,No,
+f57,f57_nvda_gtc26_15155.png,huang_alone,None,No,No,
+f59,f59_nvda_gtc26_15713.png,huang_screen,None,No,No,"Again, slide + huang"
+f60,f60_nvda_gtc26_15751.png,slide,No,Yes,No,Demo of how they are using it in their project?

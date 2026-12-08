@@ -1,0 +1,419 @@
+Chapter 1: Vision for personal AI
+0:000 seconds[instrumental music]
+0:4242 seconds-[phone chimes] Hey. -Hey, Mark. How's it going?
+0:4444 secondsHow's it going? Just putting some finishing touches on over here. You ready to do this? Yeah, man. We got a packed house out there. You better get on stage.
+0:5151 secondsAll right. I'll be out there in a minute. Let's go have some fun. -Okay. [chuckles] See you soon, brother. -Yeah.
+0:5555 seconds[phone chimes]
+1:031 minute, 3 seconds[phone chimes] Playing Connect vibes playlist on Spotify.
+1:061 minute, 6 seconds[upbeat music]
+1:151 minute, 15 secondsHey. [upbeat music] [audience cheering]
+1:191 minute, 19 secondsAll right. Hey, welcome to Connect. [audience cheering] What a wild time to be building.
+1:281 minute, 28 secondsDelivering personal superintelligence is now within reach.
+1:331 minute, 33 secondsSoon, everyone is going to have an extremely capable personal agent that understands your goals and can work twenty-four/seven on your behalf to help
+1:431 minute, 43 secondsyou achieve them, whether that's helping you improve your relationships, helping you be more present with your friends and family, saving you time, saving you money, helping you create things, helping advance your career.
+1:561 minute, 56 secondsThe technology now exists to make this all possible.
+2:022 minutes, 2 secondsNow, it's no secret that, you know, people in the industry have a wide range of views about how the future is gonna go.
+2:092 minutes, 9 secondsBut at Meta, we are optimists because we believe in people.
+2:162 minutes, 16 secondsWe believe that the best way to create a positive future for everyone is to put power in people's hands.
+2:222 minutes, 22 secondsWe believe that empowering people is the source of prosperity in the world, that the highest purpose of superintelligence is creation and invention, not automation,
+2:322 minutes, 32 secondsand that the path to a safe future is to distributing-- to distribute this technology widely and create the right
+2:392 minutes, 39 secondschecks and balances rather than concentrating it in the hands of just a few.
+2:472 minutes, 47 secondsSo, what does it look like when all of this works, when every person can do more of what we dream and spend more time with the people and on the things that really matter?
+2:582 minutes, 58 secondsIt's the simple idea that when you empower people, our lives get better.
+3:053 minutes, 5 secondsYet, this idea has become surprisingly controversial.
+3:113 minutes, 11 secondsI am more and more convinced that the reason why Meta exists, why we succeed, and why more people use our services than
+3:203 minutes, 20 secondsany others in the world is because we actually believe in people.
+3:273 minutes, 27 secondsBuilding is an act of love.
+3:313 minutes, 31 secondsIt's how we impart what we believe, and we pour our, our hearts and our souls into what we make.
+3:393 minutes, 39 secondsWe struggle over the big details and the small ones. It's not always easy. Sometimes whole years are hard.
+3:493 minutes, 49 secondsBut we build because this is who we are. And the centerpiece of our vision for what we're building
+Chapter 2: Introducing Muse
+3:583 minutes, 58 secondsis Muse. [audience cheering] This is the personal agent that we shipped a few weeks ago that it's
+4:074 minutes, 7 secondsalready helping millions of people with all kinds of different things. And in the coming years, I expect that Muse is going to grow into the personal
+4:154 minutes, 15 secondssuperintelligence that billions of people around the world are going to use to accomplish their goals and improve their lives.
+4:234 minutes, 23 secondsNow, I am really proud of the work that Nat and the whole team who worked on this did.
+4:284 minutes, 28 seconds[audience cheering]
+4:364 minutes, 36 secondsNat is an absolute legend, for those of you who, uh, who haven't gotten the chance to, to work with him. And the team that's worked on this is one of the most
+4:444 minutes, 44 secondstalented that I have ever seen. So, congratulations, and it's off to a great start. [audience cheering] The, uh, the basic
+4:554 minutes, 55 secondsarchitecture gives every Muse its own private and secure computer.
+5:015 minutes, 1 secondThe Muse secure VM is extremely advanced and is ahead of anyone else in the industry. The Muse Spark model is trained specifically to excel as a personal agent.
+5:115 minutes, 11 secondsThere are so many fun and novel parts of this experience, from the ability to set
+5:165 minutes, 16 secondsyour goals, to having Muse share its own ideas for how it can help you, uh, to having it research and generate its own custom feed for you,
+5:265 minutes, 26 secondsto that jolly and completely customizable character and personality. Um, that little
+5:335 minutes, 33 secondsguy's name is Jolly, by the way. [chuckles] All right. The, uh-- Muse also has a novel business model.
+5:425 minutes, 42 secondsWe believe that Muse will make you money, and we are standing behind this by making Muse free for a huge number of tokens with
+5:515 minutes, 51 secondsthe expectation that over time, we will profit by taking a small fee from transactions.
+5:585 minutes, 58 secondsNow, in the first few weeks, it has been really exciting and, and has brought us a lot of joy to see all of the ways that people are using
+6:066 minutes, 6 secondsMuse. So- In a moment, um, I'm going to hand it off to the one and only Alexander Wang to share more about this. But first, uh, let's look at a few examples of what's been happening.
+6:186 minutes, 18 seconds-My Muse's name is Lizzie. -Joey. -Chippy. -Boba. -Picky. -Grumpy.
+6:226 minutes, 22 secondsPoodles. Penelope Muse. Frank. [upbeat music] I asked Lizzie to
+6:296 minutes, 29 secondsanalyze my entire website. It tracks flights for me. I had it plan my entire girls' trip to Ojai. I told Muse I wanted my daughter sleeping through the night,
+6:386 minutes, 38 seconds-and on day ten, she was. -So it turned endless hours of work into a -two-minute conversation. -I'm an independent music artist, so I used Muse to create my own team for my next single release.
+6:466 minutes, 46 secondsI fed Muse my inspiration, and it built me a brand kit. It felt like my creativity finally had backup.
+6:526 minutes, 52 seconds[upbeat music]
+7:057 minutes, 5 seconds[applause] Hey, everyone. It was only about six months ago that having a personal agent running on your
+Chapter 3: Building the Muse platform
+7:117 minutes, 11 secondsown computer was the sign of someone who is completely AI-pilled and thinking nonstop about agents.
+7:177 minutes, 17 secondsBut for that small group of nerds, which probably included many of the people in this room, it looked like the beginning of personal super intelligence.
+7:277 minutes, 27 secondsAnd today with Muse, we've brought that magic to everyone.
+7:317 minutes, 31 secondsPersonal agents need their own secure computer, so Meta built one for every person who uses Muse.
+7:387 minutes, 38 secondsThe Muse secure VM is yours. It's free, it's safe and secure, and this is how you make personal agents for everyone.
+7:477 minutes, 47 secondsThe default Muse is this little guy. He's super cute, and you can also make your Muse totally yours.
+7:557 minutes, 55 secondsThis product gets personal real fast, and people's imaginations are going wild customizing their own Muses.
+8:038 minutes, 3 secondsHere's Euler, the super intelligent alter ego of my real-life dog.
+8:108 minutes, 10 secondsNow, Euler can go on walks, play fetch, and shop for me online using Stripe.
+8:158 minutes, 15 seconds[audience laughing] And on the internet, nobody knows he's a dog. [audience laughing] One of my favorite things to do since we've launched Muse is seeing how people are using it.
+8:278 minutes, 27 secondsEvery day, I see something new. Just before I came up today, I saw somebody who broke their mother-in-law's favorite china set, then had Muse scour the
+8:368 minutes, 36 secondsinternet, eBay, vintage sellers in Japan, everybody to try to find an exact match.
+8:418 minutes, 41 secondsFound it, got it delivered, mother-in-law relationship saved. [audience laughing] One guy had Muse help plan a weekend away with his wife. A week later, Muse warned him that it would rain on the days that he booked, so Muse moved out the dates.
+8:568 minutes, 56 secondsDisaster avoided by Muse. It saved a bunch of people money on car and home insurance. It hunted out refunds they didn't even know were owed.
+9:059 minutes, 5 secondsOne person had to negotiate with her cable company through their online customer support chat, and it knocked eighty-five dollars a month off the bill.
+9:139 minutes, 13 secondsMuse has been saving real people real money.
+9:189 minutes, 18 secondsMeta knows what it's like when a product is in the early days of crazy growth, and
+9:239 minutes, 23 secondsthis one is, scientifically speaking, a banger. [audience laughing] We just rolled it out in Canada, and more countries are coming soon, and it keeps getting better.
+9:359 minutes, 35 secondsWe launched the Muse Mac app last week. Give it access, and it works across your files, messages, calendar, notes, and more.
+9:449 minutes, 44 secondsIt has state-of-the-art dictation built in natively.
+9:499 minutes, 49 secondsAnd big news today, we're adding computer use. [audience cheering]
+9:559 minutes, 55 seconds[laughs] Woo! [audience applauding] With your permission, Muse can now drive any app on your Mac.
+10:0310 minutes, 3 secondsYou can have it help you run your small business or just get work done for you.
+10:0710 minutes, 7 secondsYou can walk away from your computer, and it keeps working for you on all the jobs you've lined up.
+10:1310 minutes, 13 secondsA lot of people wanted their Muse to have its own email address it can use to get things done for you. That's something we're developing now, and it's also coming soon.
+10:2310 minutes, 23 secondsYou'll be able to add your Muse to an email thread or forward emails from Muse to handle on your behalf. Connectors are a big reason why Muse is able to do so much for people.
+10:3410 minutes, 34 secondsWe launched with a whole bunch of partners, like Spotify, OpenTable, Plaid, and Ticketmaster.
+10:4010 minutes, 40 secondsAnd one of the great promises of e-commerce since the earliest days of the industry has been that it can save you money and time.
+10:4910 minutes, 49 secondsPersonal agents are going to continue delivering on that promise for a new generation of shoppers, and they're going to help them discover products they love and get great deals, too.
+11:0011 minutesThis is a really big focus for us, so we're building a bunch of deep partnerships with companies like Stripe and Shopify to enable a frontier shopping experience.
+11:0911 minutes, 9 secondsMuse can access the entire Shopify product catalog agentically and use Link and now Shop Pay to buy almost anything on the internet.
+11:1911 minutes, 19 secondsAnd to help it be an even better shopper globally, we're adding more support for payments with PayPal.
+11:2511 minutes, 25 secondsWe've been talking to some of the world's largest retailers about the opportunity here, and the response has been amazing.
+11:3211 minutes, 32 secondsSo I'm very excited to announce today that Walmart, Best Buy, Gap, Sephora, Wayfair, and many more are integrated with Muse to enable new shopping experiences for their users.
+11:4511 minutes, 45 seconds[audience cheering]
+11:5111 minutes, 51 seconds[audience applauding] To help you plan your travel, we're adding a bunch of new connectors, including Expedia.
+11:5711 minutes, 57 secondsAnd anyone who grocery shops online is going to love this one. Instacart is coming to Muse. [audience cheering] [audience applauding] And for getting work
+12:0812 minutes, 8 secondsdone, there's Box, GitHub, Granola, and Notion, and many more coming very soon. [audience applauding] Woo!
+12:2012 minutes, 20 secondsPeople want Muse to easily connect like this to any app or any business, not just big brands.
+12:2612 minutes, 26 secondsSo last week, we started to open up the connector platform so developers can build connectors on their own.
+12:3312 minutes, 33 secondsAnd in less than a week, we received over fifteen hundred applications with so many amazing names you all know and love.
+12:4112 minutes, 41 secondsYou can see some of them here. Uh, I think this could be a generational opportunity to start building for a new platform as it takes off, and the response so far has been really great.
+12:5412 minutes, 54 secondsNone of this would be possible without the frontier AI models we're training at MSL.
+12:5812 minutes, 58 secondsWe built them from the ground up to power personal superintelligence and be great at helping billions of people with what actually matters to them.
+13:0713 minutes, 7 secondsSo throughout the model development cycle, we focus on things that will matter to people using Muse.
+13:1313 minutes, 13 secondsWe optimize for agentic behaviors, like remembering preferences and personalizing actions while maintaining continuity over time.
+13:2213 minutes, 22 secondsOur researchers did a ton of work teaching agents how to choose the right tool for a job and how to chain actions across multiple apps and services while having the discretion to check back in with the user at the right times.
+13:3413 minutes, 34 secondsThe result is that Muse Spark gets better at giving people what they need from their personal agent with every iteration.
+13:4213 minutes, 42 secondsAnd pretty soon, we're dropping the most capable model we've ever trained.
+13:4613 minutes, 46 secondsIt's going to help our entire model family get smarter and more useful for everyone, including the models that power Muse. You'll hear more on that soon.
+13:5513 minutes, 55 secondsAnd with that, I'll pass it back to Mark. -[cheering] [applause] -All right. Thanks,
+Chapter 4: Wearables and voice interaction
+14:0414 minutes, 4 secondsAlex, and congrats. Really a ton of awesome progress in just a little more than a year. Um, all right. We have a whole room full of new glasses to show you today.
+14:1314 minutes, 13 seconds-[cheering] [applause] -[chuckles] Each is a
+14:2014 minutes, 20 secondsgreat-looking pair of glasses that gives you new superpowers, and each will be a new way for you to interact with your Muse as your personal agent across your whole life.
+14:3314 minutes, 33 secondsWhy glasses?
+14:3514 minutes, 35 secondsSo there are almost two billion people in the world who wear glasses today, many more if you count sunglasses, and we think that in the
+14:4314 minutes, 43 secondscoming years, most of these are going to get upgraded to AI glasses.
+14:4814 minutes, 48 secondsWe are excited about building other wearables too, uh, but we think that glasses are going to be the biggest category because, first of
+14:5714 minutes, 57 secondsall, they already are, and second, they're the only form factor that lets you, uh, let your Muse see what
+15:0515 minutes, 5 secondsyou see, hear what you hear, talk to you throughout the day, and display information right in your vision eventually.
+15:1215 minutes, 12 secondsSo this focus on glasses, building them as primarily an AI device, this has been somewhat of, of an evolution
+15:2015 minutes, 20 secondsfor us over the last few years. Because when we started building glasses, we thought at the time that the metaverse, this idea of bringing the physical and
+15:2815 minutes, 28 secondsdigital worlds together, we thought that that would come first and that advanced AI would come later.
+15:3515 minutes, 35 secondsBut now it is actually quite clear that personal superintelligence will not only come first, it will be much bigger and more important. So we have shifted our focus to building the best devices for personal superintelligence.
+15:4915 minutes, 49 secondsNow, if you're going to interact with Muse across your devices, you are going to need a great voice mode.
+15:5815 minutes, 58 secondsAnd our teams at Meta Superintelligence Labs have gone really deep on this.
+16:0616 minutes, 6 secondsSo we built a voice mode that lets you design your Muse's voice to be just what you want.
+16:1116 minutes, 11 secondsWe trained a whole new state-of-the-art real-time model that creates joyful animations of your Muse as you're talking to it.
+16:2116 minutes, 21 secondsThe details here really, uh, make the experience. So in, uh, the grand tradition of Connect, let's try a live demo.
+16:3016 minutes, 30 seconds[cheering]
+16:4616 minutes, 46 seconds-[applause] -Hey, cute toga. Cute? Right.
+16:5216 minutes, 52 seconds-Let's get back to work, Mark. -[chuckles] All right. I'm here on stage at Connect. Uh, do you wanna introduce yourself to everyone?
+17:0017 minutesHello, everyone. I'm Agrippa, and I'm here to brainstorm and get things done with you. What should we build?
+17:0917 minutes, 9 secondsAll right. So let's bring up that project charm that I was working on before to design this fun little device so I can carry you around on my keychain. Uh, what's the next step on that?
+17:1917 minutes, 19 secondsThe hardware has been designed. You need to choose a final material for me to render in the lab, and then we plug your new real-time model in so you can visualize me on the device.
+17:3217 minutes, 32 secondsAll right. Uh, can you go ahead and send me some options for the finish? I sort of like that elevated hacker aesthetic that we've got with the semi-translucent
+17:4017 minutes, 40 secondsglasses design, and maybe we can adapt one of those ideas. And also, since now you're gonna be able to see through it, can you run a pass on rearranging the layout of some of the components to make it more aesthetically appealing?
+17:5417 minutes, 54 secondsWorking on sending you options now. All right. We'll come back to this later.
+18:0018 minutes-All right. One for one. [chuckles] -[cheering]
+18:0718 minutes, 7 seconds[applause]
+18:0718 minutes, 7 secondsAll right. Most of you have probably used voice dictation before, um, or maybe you've even had a voice chat with an AI assistant. But it, it does, it
+18:1718 minutes, 17 secondsfeels completely different when you're talking to an agent that is as smart as Muse.
+18:2218 minutes, 22 secondsUh, you can have a long, in-depth conversation with it, and it doesn't just ask you questions. It actually works in the background, uh, while you are talking
+18:3018 minutes, 30 secondsto it. So, you know, last weekend, um, I was actually, I was talking to Agrippa about an idea that my daughter had for baking something together, and it was kind
+18:3918 minutes, 39 secondsof a wacky, far-out idea, but it helped us invent a real new recipe, uh, while in the background it went and ordered all the ingredients from Instacart so we'd have
+18:4718 minutes, 47 secondsthem ready when we wanted to sit down and get started baking. Now, you can make the, this, a whole experience a lot more personal by customizing your Muse's voice.
+19:0019 minutesYou can just go ahead, describe what you want, faster, slower, uh, more Southern, more Australian, more pirate. I don't know, whatever you want.
+19:0819 minutes, 8 secondsUm, so I figure it would be fun to... Let's, uh, let's hear a few of them. Howdy. Is this the rehearsal?
+19:1819 minutes, 18 secondsThey're all looking at us. Is my hair okay? Can everyone please be normal for five seconds?
+19:2619 minutes, 26 secondsOkay, okay. Let's all say hi at the same time. -One, two, three. -Hi.
+19:3319 minutes, 33 seconds[audience applauds]
+19:4019 minutes, 40 secondsAll right. So talking to your Muse is, it's often the fastest way to get things done, um, and it is also just really fun and cute.
+19:4819 minutes, 48 secondsSo that is, uh, you know, being able to talk to it, it's one of the reasons why I'm working on that little handheld device that I was just talking to Agrippa about.
+19:5619 minutes, 56 secondsBut fortunately, we don't actually need to wait for that because we already have glasses.
+20:0320 minutes, 3 secondsAnd in the coming weeks, we are going to start upgrading the AI experience on Meta glasses so that instead of getting a single response to a question that you
+20:1220 minutes, 12 secondsask, you're now gonna be able to say, "Hey, Agrippa," or whatever your Muse's name is, and your Muse will be ready to talk with the full range of the voice capabilities that we just showed.
+20:2220 minutes, 22 secondsUm, it's gonna have the full context from everything that you've been discussing, and it's gonna be able to do work for you in the background.
+20:3020 minutes, 30 secondsLive demo two.
+20:3120 minutes, 31 seconds[audience applauds]
+20:4120 minutes, 41 secondsAll right. Hey, Agrippa. [chime sounds] Okay, can you find me time to sync with Boz on that little handheld
+20:4920 minutes, 49 secondsMuse device? Because I, I'm gonna need him and Allen's design studio to 3D print some materials in the lab.
+20:5720 minutes, 57 secondsI see 3:00 to 5:00 PM open on your calendar. Adding that now.
+21:0321 minutes, 3 secondsCool. Uh, can you make sure that the 3D printers and CNC machines are gonna be available then?
+21:0921 minutes, 9 secondsFor you, I'm sure they'll be open. [audience laughs] That's the right answer. All right.
+21:1521 minutes, 15 seconds[laughs] [audience applauds] All right.
+21:2321 minutes, 23 secondsAll right. Um, now, of course, Muse isn't just about building.
+21:2821 minutes, 28 secondsUm, although I think a lot of more people are gonna find things that they wanna build now that it's so easy.
+21:3421 minutes, 34 secondsA lot of people have other kinds of goals too. Um, and a lot of people's goals are around fitness.
+21:3921 minutes, 39 secondsSo we gave Muse to Nina Marie Daniele, an MMA creator who spends a lot of time around pro athletes, and she wanted to know what it's like to train like a pro fighter.
+21:4921 minutes, 49 secondsUh, so Muse, on her Oakley Metas, helped her out. So check this out.
+21:5321 minutes, 53 seconds[upbeat music] Hey, everyone. I'm using Muse for the next 30 days to
+22:0022 minuteshelp me train like a pro fighter. Oh, she's so cute. I'm gonna name her Drama -Queen. -All right, here's the plan for week one.
+22:0822 minutes, 8 secondsLet's get to work. [upbeat music] Hey, Drama Queen. [chime sounds] Start my -guided workout. -Let's build cardio and speed. Do five intervals with one-minute rests. One sprint down. Remember to breathe.
+22:2122 minutes, 21 secondsNot a bad time, but I think we can beat it. Hey, Drama Queen. [chime sounds] What should I eat?
+22:2522 minutes, 25 secondsGet the tempeh bowl. It's got 40 grams of protein and the macros you'll need for -tomorrow. -What's tomorrow? [upbeat music] [grunting] You're halfway through. Keep steady.
+22:4222 minutes, 42 seconds[bell rings] Let's go easy today. Seems like you need the rest.
+22:4522 minutes, 45 secondsYeah, easy sounds good. [upbeat music] Hey, Drama Queen. I think I'm ready to beat my baseline. [bell rings]
+22:5322 minutes, 53 seconds[upbeat music]
+23:0223 minutes, 2 secondsThirty seconds left. Finish this interval strong. Woo. Hey, Drama Queen. [chime sounds] How'd I do?
+23:0823 minutes, 8 seconds-Congrats. You crushed your previous time. -Woo! Think that was too easy. Raise the stakes. Mark, you coming to train for week two or what? [upbeat music]
+23:1723 minutes, 17 secondsAll right. [audience applauds] All right. It is, uh, it is really neat to see how quickly Muse can become a part of someone's daily life like this.
+Chapter 5: Privacy and health features
+23:2723 minutes, 27 secondsAll right, switching gears a bit. Given how personal Muse and the content on your glasses is,
+23:3523 minutes, 35 secondswe designed state-of-the-art privacy and security into all these systems from the beginning.
+23:4123 minutes, 41 secondsWe built the Muse Secure VM to keep your information, uh, on your own secure virtual machine.
+23:4823 minutes, 48 secondsAnd soon, uh, we are also going to release the Muse Confidential VM so that even Meta won't be able to see that information.
+23:5823 minutes, 58 secondsWe have built several leading privacy features for glasses from the beginning as well, including the light that turns on any time
+24:0624 minutes, 6 secondsthat you save, you take a s- and save a, a photo or a video, and it disables capturing images and videos if the, if the light gets tampered with.
+24:1724 minutes, 17 secondsAnd now, we are taking the next step and we are building private processing for glasses.
+24:2324 minutes, 23 secondsSo this will soon allow you to use certain AI features inside a secure server where nobody, including Meta, can have access to your data.
+24:3524 minutes, 35 secondsAnd this is built on the same technology that we use to keep the AI experiences inside WhatsApp private.
+24:4324 minutes, 43 secondsSo we're gonna start rolling this out soon for features like live translations that, you know, people are already using to translate entire sensitive conversations, and then we'll progressively roll it out to more and more features after that.
+24:5724 minutes, 57 secondsOne of the things that people love about Meta Glasses is the audio.
+25:0325 minutes, 3 secondsYou get this really high-quality, open-ear sound system so you can, you can hear the sound coming from the glasses without losing the ability to hear what's going on around you.
+25:1425 minutes, 14 secondsSo one question that we have been a little obsessed with is, what if the glasses gave you the superpower to hear what is going on around you better?
+25:2525 minutes, 25 secondsNow, I think that this is a really important problem because one in six American adults experience some form of hearing loss. Uh, they often don't do anything about it.
+25:3525 minutes, 35 secondsHearing aids can be bulky and expensive, and a lot of people I know just don't wanna wear them.
+25:4125 minutes, 41 secondsSo last year, we took the first step and released Conversation Focus, which lets anyone use their glasses to amplify the voice of the person who
+25:4925 minutes, 49 secondsthey're talking to in a noisy environment. We got a lot of great feedback on that.
+25:5525 minutes, 55 secondsSo now I am really proud that we are releasing something that goes much further.
+26:0326 minutes, 3 secondsHearing Enhancement turns your glasses into an FDA-cleared, over-the-counter hearing aid that can compensate for perceived mild to moderate hearing loss.
+26:1326 minutes, 13 seconds[cheering]
+26:2126 minutes, 21 seconds-[applause] -And as we tested this out, it became really clear that this had the potential to be life-changing for a lot of people.
+26:2926 minutes, 29 secondsSo we want to share one of those stories today.
+26:3326 minutes, 33 seconds[instrumental music] I've been experiencing some hearing loss. For me, it's been gradual.
+26:4326 minutes, 43 secondsMy name is Lindsay Jones. I am a fashion designer.
+26:4826 minutes, 48 secondsI work in a very fast-paced environment. Sometimes there's many voices in the room, and I need to dial in and really hear what's being said.
+26:5926 minutes, 59 secondsI notice it mostly in my left ear. [traffic whooshing] When there is background noise,
+27:0627 minutes, 6 secondsI often cannot hear maybe every third or fourth word in a conversation. The Hearing Enhancement feature on these glasses can bring me into the present moment.
+27:1727 minutes, 17 seconds[birds chirping] Time with my kids is so major for me.
+27:2427 minutes, 24 secondsHearing what they have to say is so maj- Oh, no. [crying] I'm not gonna cry.
+27:2827 minutes, 28 secondsI just don't want, um, to, like, miss that growing up process with my kids. [people chattering] Last night, I had them
+27:3827 minutes, 38 secondson, and I could hear my best friend telling a very poetic story. And instead of just
+27:4527 minutes, 45 secondsseeing her, I can kind of bring in more sound in the left ear and be part of that
+27:5127 minutes, 51 secondsmoment in her life. I mean, I think that level of connection is really moving. I can only hope for, like, life to get better and better, really.
+28:0028 minutes[cheering]
+28:0728 minutes, 7 seconds-[applause] -Lindsay is actually here with us today, so I wanna thank you for telling your story. It is an honor to be able to build products for
+28:1528 minutes, 15 seconds-you, so thank you. -[cheering] [applause]
+28:2228 minutes, 22 secondsAll right, so now instead of spending thousands of dollars on a hearing aid, people can just add the Hearing Enhancement option to Meta Glasses for a fraction of the price.
+28:3128 minutes, 31 secondsUm, you don't need to visit a clinic or go through the whole process. You just take a guided assessment using our glasses,
+28:3828 minutes, 38 secondsum, in the app, and then you can get your amplification tuned to your specific hearing loss.
+28:4528 minutes, 45 secondsUm, Hearing Enhancement is coming first to Meta Glasses, and like all of our software features, we're gonna roll it out more broadly soon.
+28:5328 minutes, 53 secondsBut overall, um, I think that this is a really big deal, and I, I am, I'm really proud of our team for pulling this off. This is quite a technical achievement, and I think it's gonna matter a lot to a lot of people. So thank you, guys.
+29:0429 minutes, 4 seconds-[cheering] [applause] -All right, so that brings us to this room full of new glasses behind us.
+Chapter 6: Expansion of eyewear lineup
+29:1529 minutes, 15 secondsSo let's, uh, let's go to this. All right.
+29:2129 minutes, 21 secondsOnce you get used to high-quality audio, open-ear audio, y- it's just a thing that you want all the time, right? You can... You know, your
+29:3029 minutes, 30 secondscalls sound more natural. Your music sounds more personal. Um, unlike earbuds, it doesn't block you off from the world around you.
+29:3829 minutes, 38 secondsSo we thought about this, and we worked on it for a while, um, and we realized that we could actually design
+29:4529 minutes, 45 secondsa whole new category of glasses around this, -audio glasses. -[cheering]
+29:5629 minutes, 56 secondsSo without cameras, this opens up a lot of new design possibilities.
+30:0630 minutes, 6 secondsThey can look like any other glasses. You can make them much lighter and slimmer.
+30:1330 minutes, 13 secondsThey have the longest battery of any of our glasses.
+30:1730 minutes, 17 secondsThey're gonna last for a full day of use, whether that's, you know, using Muse throughout the day or listening to music or making calls.
+30:2530 minutes, 25 secondsAudio glasses not only let us ship the thinnest pair of Ray-Ban Metas that we have ever shipped,
+30:3230 minutes, 32 secondswe've also been able to refactor the electronics to support new styles like the iconic Ray-Ban Clubmaster.
+30:4130 minutes, 41 seconds-[cheering] [applause] -So style is important
+30:5030 minutes, 50 secondsbecause if you're gonna be wearing glasses all day long, our mantra is they have to be great glasses first.
+30:5830 minutes, 58 secondsSo before we even talk about any technology, the design needs to be glasses that you wanna wear.
+31:0731 minutes, 7 secondsSo unlike phones and laptops, people want different glasses because glasses are fashion.
+31:1431 minutes, 14 secondsSo your glasses need to match your own sense of style. They need to look and feel great on your face, and every face is a little bit different.
+31:2331 minutes, 23 secondsSo we've been working with our partners at EssilorLuxottica to design the right pair of glasses for everyone.
+31:3031 minutes, 30 secondsAnd beyond audio glasses, today we are also updating our entire lineup with Ray-Ban Meta Gen 3.
+31:4431 minutes, 44 seconds-[cheering] [applause] -That's this. So we've slimmed down the frame and temples further.
+31:4931 minutes, 49 secondsWe added adjustable temple tips to make them more comfortable for a range of faces.
+31:5531 minutes, 55 secondsUh, we've also added a whole lot more technology to these. The, the battery keeps getting better. Uh, there are new capture modes.
+32:0332 minutes, 3 secondsOne feature that, um, that I think is just magical to experience is the Dolby Atmos spatial audio capture.
+32:1232 minutes, 12 secondsYou know, you can now, you can capture a video and when you play it back, the audio sounds like it is coming from wherever in the room
+32:2032 minutes, 20 secondsthose original sounds were. And it, it really makes you feel like you're there again. And unfortunately, it's very hard to, to kind of demo this type of thing in a, in a room like this, but, uh, but you'll all get a chance to, to check it out later after this.
+32:3232 minutes, 32 secondsUm, the microphones also got an update.
+32:3632 minutes, 36 secondsThere are now six microphones that can capture your voice in crystal clear, even in super noisy environments, like when you happen to be taking a call on a jet ski.
+32:5032 minutes, 50 seconds-Who would do that? -[laughing] You can. It works in a wind tunnel.
+32:5632 minutes, 56 secondsIt's because the, uh, the microphones are here. They're not in your ear like, like earbuds.
+33:0133 minutes, 1 secondAll right. We are also adding two more iconic models to the family, including for the first time, the iconic
+33:1033 minutes, 10 seconds-Aviator- -[cheering] [applause] ... and Zena.
+33:1833 minutes, 18 secondsAnd to celebrate the 90th anniversary of Aviator, we are actually shipping a limited launch edition with the classic vintage look. So...
+33:3433 minutes, 34 seconds-[cheering] [applause] -This June, uh, we launched our first line of Meta glasses that we designed with dozens of different combinations of colors and styles.
+33:4533 minutes, 45 secondsToday, uh, we are going to expand this lineup to fifty-one different style combinations,
+33:5333 minutes, 53 secondsincluding for the first time ever, you are going to be able to get the adventurer style -starting at just two forty-nine. -[cheering] [applause]
+34:0534 minutes, 5 secondsSo this is one of our most popular styles of Meta glasses, and we have been really hard at work to make this accessible to a lot more people, so I think that this is gonna be a big deal.
+34:1534 minutes, 15 secondsAll right, there are also two new frame shapes.
+34:1834 minutes, 18 secondsWe got Capri. It is a stylish cat eye. And we've got Nova, which is a classical pantos.
+34:2734 minutes, 27 secondsUh, and we also have a new ivory colorway from Kylie.
+34:3234 minutes, 32 seconds-[cheering] [applause] -Working with Kylie has been great
+34:3934 minutes, 39 secondsand a lot of fun, by the way. She had a lot of awesome designs that she put into her glasses. It was really cool to get a chance to work with her on this.
+34:4634 minutes, 46 secondsUm, and today, I- I'm, I'm excited to share another collab, um, that we have been working on, which is a new edition of Meta glasses from the one and only Lisa.
+34:5634 minutes, 56 seconds-[cheering] [applause] -So everything here, uh,
+35:0335 minutes, 3 secondscomes from, from Lisa's world. Uh, she helped design this custom case. Uh, we, we
+35:0835 minutes, 8 secondshave Lisa's star on the temple tips. Every pair, um, comes with a surprise charm that is inspired by one of her pets. Um, the glasses also unlock new features
+35:1935 minutes, 19 secondsin, uh, in the apps. There's the Lisa World design, and, um, we also designed a Lisa World lens for virtual try-ons for her glasses. But, um, now I figured let's,
+35:2935 minutes, 29 secondslet's, uh, take a moment to hear from Lisa herself.
+35:3635 minutes, 36 secondsHi, Mark, and hi everyone at Connect. I wish I could be there in person today, but I'm in rehearsals right now. Um, I'm so excited about
+35:4535 minutes, 45 secondslaunching my new glasses in collaboration with Meta. I've always wanted to design something like this, so thank you so much for this opportunity.
+35:5535 minutes, 55 secondsUm, this collection comes from, um, my personal stories and experiences, so there
+36:0136 minutes, 1 secondare two pairs to choose from. They also come with charms, which were inspired by
+36:0836 minutes, 8 secondsmy own pets, so I hope you can collect them and decorate them with the case. Um,
+36:1536 minutes, 15 secondsI can't wait to share these glasses with my fans in LA next week, so I'll see you there. Bye.
+36:2236 minutes, 22 seconds-All right. -[applause] All right. Um, I'm excited about those. I think a lot of people are gonna like those. All right, we
+36:3136 minutes, 31 secondshave, we've also got an update for you on the Meta Ray-Ban display glasses. Um, these were the first glasses that we shipped that come with full-color,
+36:4036 minutes, 40 secondshigh-resolution displays and, for the first time ever, the Meta neural band, um, for natural interaction. Uh, we introduced these last year at Connect.
+36:4936 minutes, 49 secondsThey've been in extremely short supply since, um, and sold out for most of the year. Uh, but we are finally catching up with
+36:5736 minutes, 57 secondsdemand, so now they're going to be available for sale online at meta.com, and we are also, for the first time, I think, going to start rolling them out internationally. So we're excited to get these in more people's hands.
+37:0937 minutes, 9 seconds[applause] All right. So overall, um, by the end of the year,
+37:1837 minutes, 18 secondswe're gonna have more than a hundred different styles of glasses available. So there is a pair of glasses
+37:2537 minutes, 25 secondsfor everyone. Um, you can get the display glasses with the neural band to explore the future of computing.
+37:3337 minutes, 33 secondsNow there are ultra-light audio glasses with all-day battery. Uh, you can choose
+37:4037 minutes, 40 secondsfrom some of the most iconic looks from Ray-Ban and Oakley, including now the
+37:4437 minutes, 44 secondsClubmaster and Aviator. And there is a range of great-looking Meta glasses for everyone.
+37:5237 minutes, 52 secondsMore than a hundred styles. Really excited about this. [applause] All right.
+Chapter 7: Meta VR glasses breakthrough
+38:0338 minutes, 3 secondsBut there is one more pair of glasses I wanna show you.
+38:1338 minutes, 13 seconds[applause] So I mentioned earlier that Reality Labs is now focused on building great glasses for muse and AI.
+38:2138 minutes, 21 secondsAnd we made the decision to focus a little bit less on metaverse for now, you know, build fewer VR devices and only release them when we have real breakthroughs.
+38:3238 minutes, 32 seconds[laughter] This is a
+38:3838 minutes, 38 secondsbreakthrough. This is a breakthrough. All right. Now, a lot of people agree that augmented reality glasses with holograms are clearly gonna be part of the future.
+38:4938 minutes, 49 secondsBut we've also heard that a lot of people are less interested in wearing a, you know, a headset.
+38:5538 minutes, 55 secondsSo we have built a new kind of VR device that delivers the same
+39:0139 minutes, 1 secondmagical feeling of presence and immersion with high-resolution displays and views of the world around you in a form factor
+39:0939 minutes, 9 secondsthat is a pair of glasses for the first time ever. [applause] And
+39:2139 minutes, 21 secondsas a matter of fact, the form factor is so small that you probably didn't realize that it has been sitting here with the rest of our
+39:3039 minutes, 30 secondsglasses in plain sight the whole time.
+39:3439 minutes, 34 seconds[applause] Here it is.
+39:4239 minutes, 42 seconds[applause]
+39:4939 minutes, 49 secondsMeta VR glasses.
+39:5039 minutes, 50 seconds[applause]
+40:0640 minutes, 6 secondsMeta VR glasses weigh about a hundred grams on your face.
+40:1340 minutes, 13 secondsThat is less than one-fifth the weight of Meta Quest 3, which is already
+40:1940 minutes, 19 secondsmuch lighter than Vision Pro. [applause] To put it in perspective,
+40:2740 minutes, 27 secondsa hundred grams is about the weight of a deck of cards. This is enabled by our split architecture.
+40:4040 minutes, 40 secondsSo it has the best display system that we have ever made.
+40:4840 minutes, 48 secondsIt is the result of more than a decade of work. The colors are richer. The blacks are deeper.
+40:5740 minutes, 57 secondsAnd whenever we show this to people, it's the display and the quality of that is what jumps out, because they just can't believe that something this thin and light can have such a good display.
+41:1141 minutes, 11 seconds-So let's check it out. -So I start here, right? -Yep. Press the action button. -Okay.
+41:1541 minutes, 15 seconds-Holy mother of God. -Oh, that's very cool. [laughs] -I really like the design. -It's light. What's, like, the weight on -this? -A hundred grams.
+41:2441 minutes, 24 secondsFantastic detail. You can see every skin pore, right? These optics did a great job of rejecting ambient reflections.
+41:3241 minutes, 32 secondsWow. Wow, that's way out there. Look at that. I'm very aware that I'm still sitting in this room with you, yet I have something that is entirely immersive in -front of me. -Oh.
+41:4141 minutes, 41 seconds-Ooh. Oh, it's like you courtside. -Wow, I never noticed you switched out on -Jalen Brunson on that play. -Even if you're there, you don't have this -view. -This camera angle right here is insane.
+41:5141 minutes, 51 secondsYou're, like, essentially on the mat inside the Oculus. Oh. Look at the form factor. Look at the lightness. I think it's cinema anywhere.
+42:0042 minutesWow, I'm seeing things I never noticed before. You could edit a whole movie just -using the table. [laughs] -Oh, man, it is like a computer.
+42:0742 minutes, 7 secondsTo have, like, a two or three-monitor experience while you're able to be, like, -on the go is so incredible. -Whoa, whoa, whoa. This supports
+42:1442 minutes, 14 secondsDisplayPort over USB-C. There's a lot of people who have been asking for that for a -very long time. -Yeah. Yeah. Wow.
+42:2142 minutes, 21 secondsOh my God, stop. And with the hand occlusion?
+42:2542 minutes, 25 secondsIt's rare that you feel something that feels like such, like, a quantum leap over what else you've experienced in the market.
+42:3142 minutes, 31 secondsHow do you think of something like this? Like, how do you even think of something -like this? -I think y'all figured it out with this -one. -Oh my God, this is, like, the dream.
+42:3942 minutes, 39 secondsI'm inspired by, you know, what you've created. I'd like to see my work in these glasses.
+42:4642 minutes, 46 seconds[cheering]
+42:5842 minutes, 58 secondsUh, it's, it's been really awesome showing this to, to people as we've been building this. Um, there are a lot of reactions that we've seen. Like, it never gets old. It never gets old.
+43:0643 minutes, 6 secondsUm, Meta VR glasses are built for Muse, too.
+43:1243 minutes, 12 secondsSo, this is the first time that we have integrated an AI agent directly into the operating system.
+43:1843 minutes, 18 secondsSo now, instead of navigating through layers of menus, you just talk to it and say what you need.
+43:2643 minutes, 26 secondsEvery interaction can be done with a combination of your eyes, your hands, and your voice. You just look at something.
+43:3543 minutes, 35 secondsYou can use a small hand gesture to control it. You can do it with little finger movements.
+43:4043 minutes, 40 secondsWhen you wanna get work done, you can turn any flat surface into a really good keyboard and trackpad.
+43:4943 minutes, 49 secondsWe've all gotten quite fast at typing on it. I think Boz is over 100 words per minute now, although I think the record is, um, our CFO, Susan, got to 120 words per minute.
+44:0144 minutes, 1 secondAll right.
+44:0344 minutes, 3 secondsSo, Meta VR glasses. You've got a private cinema, a computer with multiple monitors, and a game console
+44:1244 minutes, 12 secondsin a pair of glasses for the first time ever.
+44:1644 minutes, 16 seconds[cheering]
+44:2544 minutes, 25 secondsAnd because we like live demos- -[laughs] -... let's hand it over to the ever -prolific Boz- -[cheering] ... to show this in a bit more detail.
+44:3744 minutes, 37 secondsThank you, Mark. Uh, it's a pretty good way to watch a keynote, uh, I will say.
+44:4144 minutes, 41 secondsBut of course, uh, watching keynotes isn't what this display was built for. This display was built for cinema.
+44:4644 minutes, 46 secondsThis is the first ever IMAX Enhanced certified VR device. Supports spatial audio with Dolby, uh, Atmos, as well as Dolby Vision.
+44:5844 minutes, 58 secondsBring up National Geographic.
+45:0245 minutes, 2 secondsNow, you'll notice I pressed the, uh, action button instead of using a wake word. That's 'cause I said the wake word, uh, last year, and I woke up every device in the building,
+45:0945 minutes, 9 seconds-so I'm not doing that again. -[laughs] Uh, now this is one where, as Mark said earlier about spatial audio... Oh my
+45:1645 minutes, 16 secondsgoodness. Uh, it's, it's not the same for you. You guys are seeing a representation of what I'm seeing, but for me, this is immersive. This line is all up in my business.
+45:2545 minutes, 25 secondsUm, this is, this is, this is not just around me. It is in three dimensions for me, uh, and that is, I mean, it's very powerful. You could take this with you
+45:3345 minutes, 33 secondsanywhere. You could take it when you travel. You're on the plane, you're in a hotel. Take it to a dorm room. Any place you wanna have a private big screen, it's right here for you.
+45:4245 minutes, 42 secondsAnd that would be enough, but of course, that's not all. Bring up my workspace.
+45:5045 minutes, 50 secondsWe also made this a great computer.
+45:5345 minutes, 53 secondsAs Mark said, you can control the whole thing with your hands and your voice, and we've integrated an assistant right here at the operating system level. This
+46:0146 minutes, 1 secondguy is mine. His name is Cooper. He is a test pilot. [beep] Hey, Cooper, you're on stage. Why don't you give the people a wave?
+46:1246 minutes, 12 seconds-[beep] -[laughs] Isn't he adorable?
+46:1646 minutes, 16 secondsNow, as Mark said, you can use any flat surface, uh, for surface typing and, and your keyboard and mouse. I don't happen to have a flat surface, so I'm gonna make
+46:2246 minutes, 22 secondsCooper do the work for me. [beep] Cooper, can you grab those schematics Mark just
+46:2946 minutes, 29 secondssent over and merge them with the latest hardware rev from last night? And then render the whole thing in that material that we used for the fashion collab last
+46:3646 minutes, 36 secondsyear. And then you better grab an hour of my calendar tomorrow so I can prepare for that meeting with Mark. Uh, and then keep an eye on that auction for that camera lens we talked about. I wanna know if that moves.
+46:5446 minutes, 54 secondsGot it. Update schematics, merge hardware, render materials, block calendar, track auction. I'm on it.
+46:5946 minutes, 59 secondsThe beauty of having someone at the system level is that he's not just able to do work for me. He can also work and does... and control the system itself. And I
+47:0647 minutes, 6 secondscan... While he's doing all this work, you can see he's moving on it, I can do more fun things. [beep] Bring up Beat Saber Flux.
+47:1347 minutes, 13 seconds[beep] All right. Now, we're about to a-
+47:2047 minutes, 20 secondsattempt something relatively dangerous here, which is I'm going to attempt to play a video game in front of an audience.
+47:2547 minutes, 25 seconds-[laughs] -[upbeat music] I think I deserve a little credit for this.
+47:3147 minutes, 31 secondsAll right, so listen. Some people give keynotes on easy mode. I want y'all to know I'm giving a keynote on hard mode. Um, actually, this is medium line.
+47:4147 minutes, 41 secondsThis is one of 75 hands-only titles that are gonna launch with the device, and I actually honestly cannot keep doing this and keeping my score up and playing the game. So, we're gonna take that off real quick.
+47:5147 minutes, 51 seconds-[cheering] -[chuckles] Thank you. Thank you. Very impressive, I'm sure.
+48:0248 minutes, 2 secondsUh, all of this to say VR gaming is alive and well on Meta VR glasses.
+48:0748 minutes, 7 seconds-[cheering] -Not only do we have that hands-first title, the most popular VR game of all times, we also support the entire Quest
+48:1648 minutes, 16 secondslibrary with optional attached controllers, in addition, of course, to hundreds of titles you can stream on Xbox Cloud Gaming.
+48:2448 minutes, 24 seconds[cheering]
+48:3148 minutes, 31 secondsAnd that's not all. For entertainment, the lineup is unlike anything else out there. Directors like James Cameron and Hollywood studios like Lionsgate are bringing a new wave of 3D ci- Yeah, give
+48:4048 minutes, 40 seconds-it up for James Cameron. I don't know. -[cheering] I don't get to... I don't get to do that very often, so I'm gonna go ahead.
+48:5148 minutes, 51 seconds-[laughs] -Uh, uh, later this year, in select countries, we're gonna launch the Disney+ app, which will show you some of your favorite films and new releases in 3D.
+49:0049 minutesAnd the new Disney Immersive Cinema by ILM app will have VR-enhanced movies like
+49:0649 minutes, 6 secondsMarvel Studios' "Avengers: Infinity War" and "Star Wars: A New Hope" from Lucasfilm.
+49:1249 minutes, 12 secondsThere'll be new 3D experiments- experiences from Peacock, Paramount+, HBO Max, and you'll get 2D streaming apps from YouTube, Prime Video, Crunchyroll, and more. [audience whistling] It's pretty good. Yeah, we can clap.
+49:3049 minutes, 30 seconds-[audience clapping] -I'm gonna bring that same energy to sports. You can get the best of 2D and a ton of new immersive options. Now, we all
+49:3749 minutes, 37 secondsknow the difference between watching a game live and watching it on TV. Well, with VR glasses, you can do both.
+49:4349 minutes, 43 secondsAll the subscription services that you already love will be available, so you can choose to watch games like you do already.
+49:4949 minutes, 49 secondsBut in addition, there's gonna be more than a hundred immersive events every year that you can experience live, just like you're at the game. You can even choose
+49:5749 minutes, 57 secondswhere you sit. We've worked with ESPN to give you front row, 180-degree views to a selection of live games at no extra cost. This all starts with college football this fall on Quest, and there'll be more to come next year.
+50:1150 minutes, 11 secondsThere's also live events from Major League Baseball, UFC, TNT Sports, and NBC Sports.
+50:1950 minutes, 19 secondsNow, so far, we've shown you all the ways that these VR glasses can deliver better versions of things you already love, like gaming, sports, and entertainment.
+50:2750 minutes, 27 secondsThey also open up a new class of experiences at the intersection of wearable spatial computing and personal agents.
+50:3450 minutes, 34 secondsOur teams have been exploring how agents can use mixed reality to augment your world and guide you through things.
+50:4050 minutes, 40 secondsFor example, they built this demo that allows you... that coaches you on how to play Mahjong turn by turn.
+50:4650 minutes, 46 secondsThis is something that I assure you is best done visually and not with somebody -trying to describe it to you. -[laughs]
+50:5250 minutes, 52 secondsBy giving the spatial computer, uh, to your personal agent, you unlock new superpowers for your agent that can help you as you go about and do things in the world.
+51:0151 minutes, 1 secondAnd you can do all of this socially with hologram calling. As you saw earlier when I called Mark, you'll be
+51:0751 minutes, 7 secondsable to call people and appear as a photorealistic hologram. And for the first time in VR, these are full-body holograms. [audience laughing]
+51:1751 minutes, 17 seconds-Yes, I- -[audience cheering] I know. We have finally solved the truly very hard problem of giving you legs in
+51:2451 minutes, 24 seconds-VR. -[laughs] Now, we're bringing these holograms to Meta Ray-Ban display glasses as well. So
+51:3251 minutes, 32 secondssoon, you'll be able to join video calls from your display glasses and appear exactly how you want, no matter where you are or what you're doing.
+51:4051 minutes, 40 secondsSo that's it. You get a private cinema, a game console, and a computer, and they all come in the sexiest pair of VR glasses you've ever seen.
+51:4951 minutes, 49 seconds-[audience cheering] -Back to you, Mark. All right. Thanks, Boz. Congrats on everything we're shipping today.
+52:0252 minutes, 2 secondsUm, this has been quite a haul.
+52:0452 minutes, 4 secondsAll right, I think, um, as cool as this looks, I, I think you're actually gonna be even more impressed when you get a chance to,
+52:1152 minutes, 11 secondsto try it out. Uh, but there it is, a private cinema, a computer with multiple monitors, and a game console in a pair of glasses for the first time ever.
+52:2552 minutes, 25 secondsThere's really nothing else like this. It is a glimpse of the future.
+52:2752 minutes, 27 seconds[audience cheering]
+52:3552 minutes, 35 seconds-[audience clapping] -We're gonna ship it in the spring, give people plenty of time to get their content ready for it, and it's gonna cost 1,299.
+52:4152 minutes, 41 seconds[audience cheering]
+52:4852 minutes, 48 seconds-[audience clapping] -All right. We just went through a lot of products.
+Chapter 8: Muse Charm and closing
+52:5352 minutes, 53 secondsUm, -I've got one more to show you. -[audience cheering] Because, um, that little handheld thing [laughs] that I was working on, it's, um,
+53:0353 minutes, 3 seconds-it's actually real. [laughs] -[audience cheering] Um, we packed the whole Muse experience,
+53:1353 minutes, 13 secondsincluding the whole real-time voice and avatar stack, into something that fits on a keychain [laughs] and is always available to talk to you.
+53:2553 minutes, 25 secondsYou just, uh, go ahead and tap here in the fingerprint sensor in the corner, and you can start talking without having to unlock a phone or open an app.
+53:3653 minutes, 36 secondsSo we've packed a lot of technology into this little guy.
+53:4053 minutes, 40 secondsSo if you're not wearing glasses, this is going to be by far the fastest way to talk to your Muse and to show it what's going on around you.
+53:5253 minutes, 52 secondsUm, we've actually only built a few of these so far. It's, it's been absolutely joyful to play with so far. Um, we, we actually do still need to finish the, the
+53:5953 minutes, 59 secondsfi- the, um, finalize the finishing material, so maybe I'll, I'll look at what, uh, what Agrippa and the team have put together after this. Um, and we do
+54:0754 minutes, 7 secondsalso need to finalize laying out the components. But we are planning to have this ready to ship, uh, in time for the holidays in December.
+54:1654 minutes, 16 seconds[audience cheering]
+54:2454 minutes, 24 seconds-[audience clapping] -So I think that people are gonna love this. Um, we are calling it, by the way, we are calling it Muse Charm.
+54:3354 minutes, 33 seconds-[audience cheering] [audience clapping] -And we are gonna have more details to share on, on this one soon. All right, um, that's what we've got for you today.
+54:4054 minutes, 40 seconds[audience cheering]
+54:4954 minutes, 49 seconds-[audience clapping] -Stay optimistic out there. The path to a great future for everyone is putting superpowers in everyone's hands to
+54:5654 minutes, 56 secondsaccomplish more than we ever could before. We are going to do that together. I can't wait to see how you use all of this to improve your lives and shape the future.
+55:0555 minutes, 5 secondsHave a good night.
+55:0655 minutes, 6 seconds[audience cheering]
+55:1455 minutes, 14 seconds[upbeat music]
+

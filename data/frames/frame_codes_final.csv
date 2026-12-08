@@ -1,0 +1,61 @@
+frame_id,event_id,filename,frame_content,worker_shown,footage_or_demo,audience_visible,note,coder,mean_lum,mean_sat,dark_share,video_time_hms,url
+f01,nvda_gtc23,f01_nvda_gtc23_01133.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.448,0.266,0.153,0:11:33,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=693s
+f02,nvda_gtc23,f02_nvda_gtc23_01535.png,product,robot_digital,no,no,3D diagram render,hand,0.373,0.422,0.029,0:15:35,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=935s
+f03,nvda_gtc23,f03_nvda_gtc23_01849.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.442,0.262,0.154,0:18:49,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=1129s
+f04,nvda_gtc23,f04_nvda_gtc23_01936.png,nvidia_media,none,no,no,3D diagram render,claude_from_contact_sheet,0.372,0.429,0.027,0:19:36,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=1176s
+f05,nvda_gtc23,f05_nvda_gtc23_02158.png,nvidia_media,none,yes,no,surgical-type footage with AI labels,claude_from_contact_sheet,0.25,0.156,0.589,0:21:58,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=1318s
+f06,nvda_gtc23,f06_nvda_gtc23_02613.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.441,0.263,0.149,0:26:13,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=1573s
+f07,nvda_gtc23,f07_nvda_gtc23_02838.png,product,none,no,no,Huang's hand holding a chip board,claude_from_contact_sheet,0.37,0.184,0.391,0:28:38,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=1718s
+f08,nvda_gtc23,f08_nvda_gtc23_04023.png,product,robot_digital,no,no,AI Foundations cloud graphic with partner logos,hand,0.386,0.443,0.041,0:40:23,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=2423s
+f09,nvda_gtc23,f09_nvda_gtc23_04426.png,slide,none,no,no,app screenshots arranged as a slide; ambiguous with footage_or_demo,claude_from_contact_sheet,0.333,0.061,0.114,0:44:26,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=2666s
+f10,nvda_gtc23,f10_nvda_gtc23_05008.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.449,0.273,0.135,0:50:08,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=3008s
+f11,nvda_gtc23,f11_nvda_gtc23_05406.png,nvidia_media,none,yes,no,basketball-court footage,claude_from_contact_sheet,0.6,0.322,0.065,0:54:06,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=3246s
+f12,nvda_gtc23,f12_nvda_gtc23_10010.png,product,none,yes,no,grid of factory/warehouse views,hand,0.35,0.12,0.156,1:00:10,https://www.youtube.com/watch?v=DiGB5uAYKAg&t=3610s
+f13,nvda_gtc24,f13_nvda_gtc24_00333.png,nvidia_media,none,no,no,title text 'i am ai' from the opening film,claude_from_contact_sheet,0.01,0.237,0.994,0:03:33,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=213s
+f14,nvda_gtc24,f14_nvda_gtc24_01450.png,nvidia_media,none,yes,yes,statue video on stage screen; audience silhouettes at bottom,claude_from_contact_sheet,0.105,0.295,0.707,0:14:50,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=890s
+f15,nvda_gtc24,f15_nvda_gtc24_01858.png,huang_screen,none,no,yes,Huang full-length in spotlight; audience behind,hand,0.034,0.542,0.923,0:18:58,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=1138s
+f16,nvda_gtc24,f16_nvda_gtc24_02619.png,huang_screen,none,no,yes,chip graphics; Huang small on stage and on side screens,hand,0.071,0.291,0.831,0:26:19,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=1579s
+f17,nvda_gtc24,f17_nvda_gtc24_03226.png,product,none,no,no,chip board close-up,hand,0.266,0.252,0.384,0:32:26,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=1946s
+f18,nvda_gtc24,f18_nvda_gtc24_04440.png,huang_alone,none,no,yes,,claude_from_contact_sheet,0.038,0.61,0.902,0:44:40,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=2680s
+f19,nvda_gtc24,f19_nvda_gtc24_04657.png,huang_screen,none,no,yes,,hand,0.052,0.265,0.857,0:46:57,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=2817s
+f20,nvda_gtc24,f20_nvda_gtc24_04852.png,huang_alone,none,no,no,,hand,0.053,0.507,0.87,0:48:52,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=2932s
+f21,nvda_gtc24,f21_nvda_gtc24_05257.png,huang_alone,none,no,no,,hand,0.053,0.324,0.87,0:52:57,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=3177s
+f22,nvda_gtc24,f22_nvda_gtc24_10119.png,huang_alone,none,no,no,,hand,0.054,0.315,0.869,1:01:19,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=3679s
+f23,nvda_gtc24,f23_nvda_gtc24_12643.png,slide,none,no,no,agent diagram with a digital-human avatar icon as a node (not coded as worker),claude_from_contact_sheet,0.021,0.02,0.96,1:26:43,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=5203s
+f24,nvda_gtc24,f24_nvda_gtc24_13452.png,huang_screen,none,no,yes,,claude_from_contact_sheet,0.053,0.324,0.858,1:34:52,https://www.youtube.com/watch?v=Y2F8yisiS6E&t=5692s
+f25,nvda_gtc25,f25_nvda_gtc25_00207.png,product,robot_digital,yes,no,legged robot in a lab,hand,0.262,0.157,0.539,0:02:07,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=127s
+f26,nvda_gtc25,f26_nvda_gtc25_01215.png,huang_alone,none,no,no,'AGENTIC AI' text behind him,hand,0.077,0.045,0.86,0:12:15,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=735s
+f27,nvda_gtc25,f27_nvda_gtc25_01915.png,huang_screen,none,no,no,hand-drawn scaling-laws slide,claude_from_contact_sheet,0.026,0.52,0.963,0:19:15,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=1155s
+f28,nvda_gtc25,f28_nvda_gtc25_03116.png,nvidia_media,human_working,yes,no,"person at monitors, headphones",claude_from_contact_sheet,0.344,0.215,0.341,0:31:16,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=1876s
+f29,nvda_gtc25,f29_nvda_gtc25_04053.png,huang_alone,none,no,no,,hand,0.075,0.162,0.822,0:40:53,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=2453s
+f30,nvda_gtc25,f30_nvda_gtc25_10503.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.07,0.051,0.831,1:05:03,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=3903s
+f31,nvda_gtc25,f31_nvda_gtc25_11108.png,huang_alone,none,no,no,'0' and '100' text overlay,hand,0.059,0.046,0.877,1:11:08,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=4268s
+f32,nvda_gtc25,f32_nvda_gtc25_12459.png,huang_screen,none,no,no,Blackwell Ultra slide,claude_from_contact_sheet,0.054,0.462,0.9,1:24:59,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=5099s
+f33,nvda_gtc25,f33_nvda_gtc25_13701.png,huang_alone,none,no,no,holding cables; 'Silicon Photonics' text behind,claude_from_contact_sheet,0.154,0.191,0.713,1:37:01,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=5821s
+f34,nvda_gtc25,f34_nvda_gtc25_13924.png,huang_screen,none,no,no,photonics diagram,claude_from_contact_sheet,0.107,0.39,0.755,1:39:24,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=5964s
+f35,nvda_gtc25,f35_nvda_gtc25_14229.png,huang_screen,none,no,no,photonics product slide,hand,0.051,0.321,0.902,1:42:29,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=6149s
+f36,nvda_gtc25,f36_nvda_gtc25_14945.png,huang_screen,none,yes,no,big screen shows laptop and software window; small figure on stage; ambiguous,hand,0.181,0.309,0.581,1:49:45,https://www.youtube.com/watch?v=_waPvOwL9Z8&t=6585s
+f37,nvda_gtcdc25,f37_nvda_gtcdc25_01422.png,huang_screen,none,yes,no,Earth render,claude_from_contact_sheet,0.083,0.766,0.724,0:14:22,https://www.youtube.com/watch?v=lQHK61IDFH4&t=862s
+f38,nvda_gtcdc25,f38_nvda_gtcdc25_01800.png,huang_alone,none,no,no,full-length on dark stage,claude_from_contact_sheet,0.078,0.153,0.841,0:18:00,https://www.youtube.com/watch?v=lQHK61IDFH4&t=1080s
+f39,nvda_gtcdc25,f39_nvda_gtcdc25_02639.png,huang_alone,none,no,no,logo wall incl. national labs; government disclaimer text,claude_from_contact_sheet,0.085,0.352,0.783,0:26:39,https://www.youtube.com/watch?v=lQHK61IDFH4&t=1599s
+f40,nvda_gtcdc25,f40_nvda_gtcdc25_04559.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.043,0.581,0.884,0:45:59,https://www.youtube.com/watch?v=lQHK61IDFH4&t=2759s
+f41,nvda_gtcdc25,f41_nvda_gtcdc25_04822.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.052,0.496,0.866,0:48:22,https://www.youtube.com/watch?v=lQHK61IDFH4&t=2902s
+f42,nvda_gtcdc25,f42_nvda_gtcdc25_10557.png,nvidia_media,human_working,yes,no,Foxconn assembly worker,claude_from_contact_sheet,0.435,0.128,0.096,1:05:57,https://www.youtube.com/watch?v=lQHK61IDFH4&t=3957s
+f43,nvda_gtcdc25,f43_nvda_gtcdc25_10842.png,huang_alone,none,no,no,holding a board,claude_from_contact_sheet,0.069,0.281,0.859,1:08:42,https://www.youtube.com/watch?v=lQHK61IDFH4&t=4122s
+f44,nvda_gtcdc25,f44_nvda_gtcdc25_11334.png,product,none,no,no,hardware on display; Huang small,hand,0.067,0.497,0.841,1:13:34,https://www.youtube.com/watch?v=lQHK61IDFH4&t=4414s
+f45,nvda_gtcdc25,f45_nvda_gtcdc25_11500.png,huang_screen,none,yes,no,aerial render of factory campus,claude_from_contact_sheet,0.479,0.143,0.09,1:15:00,https://www.youtube.com/watch?v=lQHK61IDFH4&t=4500s
+f46,nvda_gtcdc25,f46_nvda_gtcdc25_12140.png,huang_alone,none,no,no,map of lights behind him,claude_from_contact_sheet,0.177,0.348,0.59,1:21:40,https://www.youtube.com/watch?v=lQHK61IDFH4&t=4900s
+f47,nvda_gtcdc25,f47_nvda_gtcdc25_13222.png,huang_screen,robot_digital,yes,no,Caterpillar digital-twin slide; robot arms only in a small inset,hand,0.11,0.518,0.772,1:32:22,https://www.youtube.com/watch?v=lQHK61IDFH4&t=5542s
+f48,nvda_gtcdc25,f48_nvda_gtcdc25_14243.png,slide,none,no,no,logo collage; photo of Huang and Foxconn chair jumping,claude_from_contact_sheet,0.052,0.449,0.908,1:42:43,https://www.youtube.com/watch?v=lQHK61IDFH4&t=6163s
+f49,nvda_gtc26,f49_nvda_gtc26_00224.png,nvidia_media,none,yes,no,rocket engine flame footage,claude_from_contact_sheet,0.16,0.182,0.573,0:02:24,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=144s
+f50,nvda_gtc26,f50_nvda_gtc26_01220.png,huang_alone,none,no,no,'RTX 50' text behind him,hand,0.125,0.228,0.711,0:12:20,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=740s
+f51,nvda_gtc26,f51_nvda_gtc26_02001.png,huang_screen,none,no,no,partner quote and chart slide,hand,0.112,0.356,0.788,0:20:01,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=1201s
+f52,nvda_gtc26,f52_nvda_gtc26_03711.png,huang_alone,none,no,no,,claude_from_contact_sheet,0.079,0.444,0.831,0:37:11,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=2231s
+f53,nvda_gtc26,f53_nvda_gtc26_04426.png,huang_screen,none,no,no,ecosystem graphic,claude_from_contact_sheet,0.063,0.381,0.897,0:44:26,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=2666s
+f54,nvda_gtc26,f54_nvda_gtc26_04805.png,huang_alone,none,no,no,,hand,0.073,0.318,0.853,0:48:05,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=2885s
+f55,nvda_gtc26,f55_nvda_gtc26_11817.png,huang_alone,none,no,no,hardware boards beside him,claude_from_contact_sheet,0.129,0.133,0.692,1:18:17,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=4697s
+f56,nvda_gtc26,f56_nvda_gtc26_12239.png,huang_alone,none,no,no,'High' / MoE text behind him,hand,0.093,0.379,0.84,1:22:39,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=4959s
+f57,nvda_gtc26,f57_nvda_gtc26_15155.png,huang_alone,none,no,no,,hand,0.072,0.39,0.866,1:51:55,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=6715s
+f58,nvda_gtc26,f58_nvda_gtc26_15635.png,huang_screen,none,no,no,agent architecture slide (NemoClaw),claude_from_contact_sheet,0.068,0.476,0.847,1:56:35,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=6995s
+f59,nvda_gtc26,f59_nvda_gtc26_15713.png,huang_screen,none,no,no,leaderboard graphic,hand,0.05,0.446,0.865,1:57:13,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=7033s
+f60,nvda_gtc26,f60_nvda_gtc26_15751.png,slide,none,yes,no,grid of app/model demo cards,hand,0.39,0.553,0.176,1:57:51,https://www.youtube.com/watch?v=jw_o0xr8MWU&t=7071s

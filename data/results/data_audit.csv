@@ -1,0 +1,13 @@
+event_id,segments_total,segments_kept,pct_dropped,words_kept,punct_per_100_words,music_applause_tags,caption_type
+nvda_gtc23,94,92,2.1,8262,13.3,0,punctuated
+nvda_gtc24,169,150,11.2,15249,0.3,46,raw auto-caption (no punctuation)
+nvda_gtc25,168,161,4.2,17162,0.2,38,raw auto-caption (no punctuation)
+nvda_gtcdc25,130,127,2.3,13161,12.4,0,punctuated
+nvda_gtc26,178,167,6.2,16813,14.6,0,punctuated
+oai_devday25,68,68,0.0,9090,11.5,7,punctuated
+oai_devday26,70,67,4.3,5934,10.2,0,punctuated
+meta_connect25,103,70,32.0,6634,13.3,0,punctuated
+meta_connect26,72,69,4.2,7877,16.4,0,punctuated
+anth_cwc25,122,96,21.3,12760,0.1,93,raw auto-caption (no punctuation)
+msft_build25,150,146,2.7,17070,12.4,0,punctuated
+msft_build26,193,179,7.3,17495,12.1,51,punctuated

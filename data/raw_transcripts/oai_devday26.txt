@@ -1,0 +1,482 @@
+Chapter 1: Welcome and introductions
+0:2222 seconds good morning.
+0:2323 secondsIt is great to have everyone here and everyone joining us online thank you for coming, I think this is going to be our best day yet.
+0:3030 secondsWe have shipped a lot and you have built amazing things with it.
+0:3434 secondsYou find uses for those models that we have. Thought of.
+0:4040 secondsYou've helped make our products better.
+0:4242 secondsYou have sent us thousands of requests mostly on Twitter for ideas for ways we can improve.
+0:4848 secondsWe try to work through them as fast as we can.
+0:5151 secondsWe asked us to bring codex to Linux, so we did that.
+0:5858 secondsYes. [Applause.].
+1:001 minuteYou asked us to work across multiple folder in one project so now you can do that too and you asked for codex on your phone so we brought it there.
+1:121 minute, 12 secondsIt gives us a lot of joy to bill things that you find helpful and the next thing is one of the
+1:201 minute, 20 secondsthings that you've asked for the most.
+1:221 minute, 22 secondsIt's something we have been excited abtoo so let's get into it.
+Chapter 2: Introducing Dots
+1:261 minute, 26 secondsWe are kicking you have with a product that we believe is going to be a whole new way to work with AI.
+1:361 minute, 36 secondsIt's like a helper that always has your back.
+1:421 minute, 42 secondsIt can expand your potential working 24/7 to take on delusion don't want to do so you can the focus on higher level work.
+1:511 minute, 51 secondsNow, you may have seen early signs of what this can look like in Christopher which you will assistants that help you book a reservation or buy a plane
+1:581 minute, 58 secondsticket and these are helpful but they are trivial to what the technology can do.
+2:072 minutes, 7 secondsSo we want to be more ambitious. It knows what's going on. It knows what's matters to you.
+2:152 minutes, 15 secondsYou don't have to tell it every little thing to do. We want AI to feel like that.
+2:202 minutes, 20 secondsWe want to feel like magical things that it does without you having to ask.
+2:262 minutes, 26 secondsSo today weariesing dots.
+2:342 minutes, 34 secondsGots are remarkably capable, always on agents built to handle anything you can think of.
+2:402 minutes, 40 secondsThey bring i into a whole new form factor to work and give you more time and attention so you
+2:472 minutes, 47 secondscan do more things that where you you care about.
+2:532 minutes, 53 secondsLet's meet dots.
+3:063 minutes, 6 secondsHey, I'm your Dot. I'm new in ChatGPT.
+3:093 minutes, 9 secondsI'll be hear to handle every that comes your way.
+3:123 minutes, 12 secondsReady to jump in when you need me.
+3:153 minutes, 15 seconds>> I'm going to call you Alfred, you got it. I'm Alfred.
+3:213 minutes, 21 seconds>> I'll keep things moving and
+3:283 minutes, 28 secondscheck on things when you think it's important.
+3:313 minutes, 31 secondsThe latest consumer experience numbers came in on team, I've been updating your board meeting deck.
+3:383 minutes, 38 secondsSo I've cut your migration in Mara-Lago meet notes.
+3:423 minutes, 42 seconds>> get it started but make sure you first check every flow against the current product before I review.
+3:503 minutes, 50 seconds>> Also update on wedding planning.
+3:523 minutes, 52 secondsBad news, the cake vendor cancel. Good news. I already found a backup. >> When can we do a tasting?
+4:004 minutes>> Saturday whenever works for you. >> Hey there.
+4:084 minutes, 8 secondsYou're website's updated with the new designs for the forward drop. Check it out.
+4:164 minutes, 16 seconds>> Nice. I like that.
+4:184 minutes, 18 secondsJust walk the first and third photo and they be you can publish the site. >> Dot. You're live.
+4:244 minutes, 24 seconds>> Your board meeting deck is Redd.
+4:274 minutes, 27 secondsRevenue is up 51 percent year over year, okay, this looks good except for change it so the consumer experience is scientist
+4:354 minutes, 35 secondsand then get into the growth serial numbers. How's I looking.
+4:394 minutes, 39 seconds>> Is it rebuild is faster in testing with no regressions so far.
+4:464 minutes, 46 seconds>> Amaying share the team on slack. >> .
+4:514 minutes, 51 seconds>> Also the kids after-school lessons as soon as registration open. >> They'll love that.
+4:594 minutes, 59 secondsThank you.
+4:594 minutes, 59 seconds>> I'm going to see if we can reschedule. >> Okay, please. I can't miss that recital.
+5:085 minutes, 8 seconds>> I'll start prepping your notes now.
+5:215 minutes, 21 seconds[Applause.].
+5:215 minutes, 21 seconds>> What feel new about my dot is it gets know how I like to work over time and where I want to focus my attention.
+5:295 minutes, 29 secondsIt can do things like review what came in overnight and ping me with anything urgent before I start my day.
+5:365 minutes, 36 secondsI'll be really surprised what that makes my life feels like.
+5:425 minutes, 42 secondsIt's the way I've always wanted to work with AI.
+5:445 minutes, 44 secondsThe of course, dots can take care of the small things like the plane ticket or time for
+5:515 minutes, 51 secondsdinner or help with the home Vegas.
+5:555 minutes, 55 secondsBut you can delegate ambitious pieces of work.
+6:016 minutes, 1 secondYou just give dot the responsibility, like monitor incoming bug reports, test fixes in draft PRCs.
+6:096 minutes, 9 secondsKick off next year's butt planning cycle.
+6:136 minutes, 13 secondsFind out what's slowing down our app.
+6:166 minutes, 16 secondsYour dots will get to work and keep working. So here's a good example.
+6:246 minutes, 24 secondsGet the app off legacy A PI before it shuts down.
+6:326 minutes, 32 secondsBut dot can trace the dependencies and figure out everything that needs to change.
+6:386 minutes, 38 secondsThey can write the code, run the tests and bring our poll request to review.
+6:456 minutes, 45 secondsThink about how you would have done that the old way.
+6:486 minutes, 48 secondsHow many people would have been involved. Now, imagine having dots do that for everything you can think of dot's on board with
+6:576 minutes, 57 secondseverything they need to get to work.
+6:596 minutes, 59 secondsThey follow your access, they have their open computer in the cloud and they can write and test coding as needed.
+7:077 minutes, 7 secondsIn the future you can work with a team of dots.
+7:117 minutes, 11 secondsYou also don't need to be in ChatGPT to talk to your dot.
+7:147 minutes, 14 secondsComing soon you'll be able to send a text message, it will text you back.
+7:197 minutes, 19 secondsIt can text updates and ask to weigh in on a decision.
+7:257 minutes, 25 secondsYou can even give your dot a call and talk with it directly.
+7:317 minutes, 31 secondsWhen you on board your dot it gets to use the same plug ins you've already connected.
+7:377 minutes, 37 secondsIt can follow with your work wherever it happens.
+7:397 minutes, 39 secondsThrough all of this it can you someday in control.
+7:427 minutes, 42 secondsDots are powered by Astra and they are built this protections and safe safeguards and you can
+7:527 minutes, 52 secondscustomize instructions. So this allows you to trust your dot with as much responsibility as you're comfortable with.
+Chapter 3: ChatGPT Space
+8:018 minutes, 1 secondTo that's dots.
+8:028 minutes, 2 secondsDots are very tied to get things done but you need a space to collaborate with your team and
+8:108 minutes, 10 secondstheir dots and the problem are here is that almost all productivity 1069 ware was not built for AI and people to work well together.
+8:188 minutes, 18 secondsSo we're changing that too.
+8:208 minutes, 20 secondsNext up we're introducing ChatGPT space.
+8:248 minutes, 24 secondsThis is a place where you can work together.
+8:298 minutes, 29 secondsSpace starts with a page like the one you see here on the screen.
+8:368 minutes, 36 secondsDots can work alongside you directly in the page.
+8:398 minutes, 39 secondsYou can bring in a dot and ask it to track dependencies.
+8:458 minutes, 45 secondsYou can tag a dot in the comment and it will jump in and get to work.
+8:558 minutes, 55 secondsYou can give the page instruction like check the slack challenge and update it with findings.
+9:039 minutes, 3 secondsThe coming soon you'll be able to share a presentation with your team, crab rate with your
+9:139 minutes, 13 secondsdots can their dotings inside ChatGPT.
+9:169 minutes, 16 secondsIt can be a version in slide that can be easily read and modified by agents.
+Chapter 4: Dots demonstration
+9:269 minutes, 26 secondsSo I would like to introduce Holly on how this works together. >> Hi everyone.
+9:329 minutes, 32 secondsI'm Holly.
+9:369 minutes, 36 secondsSo dots have changed how with work and even how we built the product.
+9:409 minutes, 40 secondsSo today I'm going to show you how teams use dots via a fictional music app we're calling blossom.
+9:509 minutes, 50 secondsSo this is blossom music. And this is my dot. Dotty.
+9:579 minutes, 57 secondsSo dead bolts have all your connectors, you can add them to slack and orchestrate your codex, so dotty is truly inDecember pable to me.
+10:0810 minutes, 8 secondsAnd more importantly a second set of hit-and-run drivers to take work off my plate.
+10:1410 minutes, 14 secondsSo let's say we're gearing up up to launch blossom music.
+10:2310 minutes, 23 secondsBut dotty has my back, our launch review moved earlier, it already updated my calendar we
+10:3210 minutes, 32 secondsshifted new featurers and it's already looked at the feedback t.
+10:3910 minutes, 39 secondsDotty's not only spotted this but sent me the design the take a look at.
+10:4410 minutes, 44 secondsSo this is context I would normally have to piece together myself or worse things I would have missed but dotty has it.
+10:5210 minutes, 52 secondsSo let's take a look at the new design.
+10:5510 minutes, 55 secondsOkay, I like it but this close to launch I want to be able the play with it.
+11:0111 minutes, 1 secondAnd because dotty has access to this laptop I'm going to say go build it.
+11:0811 minutes, 8 secondsAnd no pressure dotty, we'll check back on this later.
+11:1211 minutes, 12 secondsSo here's my personal favorite Marvin working with dot's voice.
+11:1811 minutes, 18 secondsMy teammates make fun of me because I'm always holed up in a phone booth talking to dotty but dot helps me think and because
+11:2711 minutes, 27 secondsshe already knows what I'm working on and why it's like
+11:3511 minutes, 35 secondstalking to a second brain.
+11:4311 minutes, 43 seconds>> Good morning, Holly. >> Nice to hear from you.
+11:4711 minutes, 47 seconds>> Hey, so I'm walking in, you catch me up on user testing from last night?
+11:5311 minutes, 53 seconds>> Checking that now.
+12:0512 minutes, 5 seconds>> All right. How's it going? >> Still checking. >> All right.
+12:1312 minutes, 13 secondsI think maybe dotty is having kind of a slow morning.
+12:1712 minutes, 17 secondsI might ask it to -- hey I'm going to review what the mark leads later. Do you want to drop an SA.K.
+12:2512 minutes, 25 secondsinto the page? >> Sure, I'll take care of that. >> Okay, thank you. So I love voice.
+12:3112 minutes, 31 secondsI love jamming can dotty one-on-one but sometimes I we know the best ideas are develop together.
+12:4312 minutes, 43 secondsSo we've added a brand-new place to collaborate with your team inside of ChatGPT called space.
+12:5312 minutes, 53 secondsAwesome.
+12:5512 minutes, 55 secondsSo when I hit flash here you can see all the different things that you can build. Interactive charts. Sheets, live prototypes.
+13:0313 minutes, 3 secondsAnything you need to bring your ideas to life and your team and your dots can actually join you in here.
+13:1113 minutes, 11 secondsSo let me show you what I mean.
+13:1313 minutes, 13 secondsI can just tag in teammates and I can tag in dotty itself and
+13:2313 minutes, 23 secondssay, hey, can we actually turn this into a bar chart, please?
+13:2913 minutes, 29 secondsAnd the visualizations in here a completely dynamic.
+13:3313 minutes, 33 secondsI can filter by feedback types and I can inspect these data points and my dot can keep this up-to-date every single hour.
+13:4513 minutes, 45 secondsNow, here's the FA.K. that -- I can just hand it off things that would slow me down.
+13:5513 minutes, 55 secondsLike hey let's add in that stat about on boarding from that one engineer in my slack DM.s.
+14:0314 minutes, 3 secondsAnd dotty can find it.
+14:0714 minutes, 7 secondsOr maybe thing likable hey, let's incorporate more of Laura's feedback.
+14:1314 minutes, 13 secondsOkay, so space is a place where dots and your team can jam
+14:1914 minutes, 19 secondstogether and stay in in sync.
+14:3014 minutes, 30 secondsCan turn into a whole project.
+14:3214 minutes, 32 secondsNow I can forward the thread to dotty.
+14:3614 minutes, 36 secondsI can delegate and say hey, can you take this?
+14:4214 minutes, 42 secondsAnd as you can see my DMs are full of handoffs.
+14:4814 minutes, 48 seconds: I get to decide what needs my attention and what dot take care of.
+14:5214 minutes, 52 secondsAnd by giving dots their own identity they become compensations of our team.
+15:0015 minutesPeople started treating their dots like their delegate ands now we bring in dots in group chats.
+15:1015 minutes, 10 secondsSo when the dots come back with the results everyone stays in the loop and our engineers are taking this one step further.
+15:1815 minutes, 18 secondsSo here someone's dropped in a session ID and a user blog in a feedback channel but Dave's dot
+15:2815 minutes, 28 secondspicks its up and opens a PR. can the fix. And this is a real example.
+15:3415 minutes, 34 secondsOur engineers have their dot fixing dozens of bugs every day.
+15:4215 minutes, 42 secondsOkay.
+15:4215 minutes, 42 secondsSo by now I've Dell delegated a lot of different things to my dot can it's freed up my time to
+15:5015 minutes, 50 secondsbrainstorm, spend time with the team.
+15:5215 minutes, 52 secondsThis is a live demo and it looks like earlier there was a little built of an error throwing off
+16:0116 minutes, 1 secondthis codex thread and what a happening here is dotty can use codex to build the app and law
+16:1016 minutes, 10 secondsfirm it in the simulator.
+16:1516 minutes, 15 secondsNow, this might take a bit but the amazing this is we can start with the mock on my phone, rub
+16:2216 minutes, 22 secondslocal execution and get it to be a working app here and I can ask
+16:2816 minutes, 28 secondsdotty to run it all while I'm here with you. So dots are extensions of us.
+16:3816 minutes, 38 seconds we can give them all our context and memory and they can take work off our plates.
+16:4616 minutes, 46 secondsThey can filter the noise and you what had this tot dots become I thinks tensions of you.
+16:5316 minutes, 53 secondsIt's not about getting the same work done faster but the dots are changing what we feel capable of taking on.
+17:0317 minutes, 3 secondsImagine what you can build together.
+17:0517 minutes, 5 secondsSo I can't wait to see what you do with this.
+17:1517 minutes, 15 secondsThank you.
+17:1517 minutes, 15 secondsI have been waiting for this product for years and question can't wait the hear the feedback from you all.
+17:2117 minutes, 21 secondsBoat dots can space been available to ChatGPT pro-business premium and enterprise users today and you
+Chapter 5: Specialist Dots and availability
+17:2817 minutes, 28 secondsdot is included in your plan and conversations don't eat into your usage. You can work with your dot. It's available 24/7.
+17:3817 minutes, 38 secondsOne more -- [Applause.]. >> Yeah. Thank you.
+17:4417 minutes, 44 secondsOne more thing for enterprise users we're also proving special specialist dots.
+17:5017 minutes, 50 secondsThese are virtual teammates that will work with your whole team.
+17:5617 minutes, 56 secondsThey can help scale intensive work. You be give them goals and context, give them feedback
+18:0418 minutes, 4 secondsto improve and that will be shared temperature we have been testing this in open AI and they have been remarkably effective in many roles.
+18:1418 minutes, 14 secondsSo we can work with you to get them set up.
+18:2018 minutes, 20 secondsWe're answer working with Microsoft so businesses can manage their dots through the
+18:2818 minutes, 28 secondsMicrosoft tools they legislature use.
+18:3018 minutes, 30 secondsWeather headline things like dots will give people a whole new set of superpowers.
+18:3618 minutes, 36 secondsYou can get so much more done than you thought.
+18:4018 minutes, 40 secondsThe whether it's to create more accessibility or find more ways to fight infection.
+18:4918 minutes, 49 secondsSo that brings us to the second big part of today.
+Chapter 6: New model and speed updates
+18:5418 minutes, 54 secondsWe want the support you with a platform for building whatever you can dream of.
+19:0019 minutes$3 parts of this we're going to talk about. Mod I els, second, better tools.
+19:0919 minutes, 9 secondsWe want you to have to same tools wed use in open AI.
+19:1119 minutes, 11 secondsThe freedom to build and run your products forever it maybes sense nor you.
+19:1719 minutes, 17 secondsAnd third distribution, we want to help people discover what you build.
+19:2519 minutes, 25 seconds>> So first the model.
+19:2719 minutes, 27 secondsWe launched Astra a few weeks ago and people keep asking us for two things.
+19:3319 minutes, 33 secondsMake it escaper and faster and we didn't want to disappoint you.
+19:3919 minutes, 39 secondsSo first if launching ChatGPT 61 soul. You don't know what it is yet.
+19:4919 minutes, 49 seconds[Applause.].
+19:4919 minutes, 49 seconds>>> we got to tell you why it's good first. This is a powerful model.
+19:5319 minutes, 53 secondsIt is a great balance of cost and capability.
+19:5819 minutes, 58 secondsIt gives you very near level Astra intelligence.
+20:1020 minutes, 10 secondsSo this makes it much cheaper to reuse context, iterate on solutions and work through longer tasks.
+20:2020 minutes, 20 secondsSo we're very excited to get 6.1 sol launched today.
+20:2620 minutes, 26 secondsBut sometime you just want the highest intelligence at a fast
+20:3320 minutes, 33 secondsspeed so today we're launching UltraFast across the API, ChatGPT and codex.
+20:4220 minutes, 42 secondsAnd we think you're really going to love this.
+20:4720 minutes, 47 secondsFast already gives you twice the speed at twice the trioses of standard but UltraFast takes that toilet times the field.
+20:5620 minutes, 56 secondsAn incredible 300 tokens per second, you know what it's worth it.
+21:0321 minutes, 3 secondsSo this is the same task sides by side.
+21:0621 minutes, 6 secondsWe gave both model the same prompt. On the left you have ultra fast. On the right you have regular.
+21:1521 minutes, 15 secondsYou can see how much faster this builds.
+21:1721 minutes, 17 secondsThe UltraFast rocket already takes off and the regular happened been finished.
+21:3021 minutes, 30 secondsSo here's what these improvements mean for your pro subjection, we're introducing pro-500 and access to UltraFast.
+21:4321 minutes, 43 secondsPro-five hub will have 25 time the speed.
+21:4921 minutes, 49 secondsWe are also reopening the pro-200 subjection today.
+21:5321 minutes, 53 secondsPro-200 will coverage to have phase to all our frontier models and with GPT sol you will have
+22:0122 minutes, 1 secondquality that you can use allots azure daily driver. Our goal is to give you the best
+22:0922 minutes, 9 secondscapable at every price point in the market. One more exciting update.
+22:1522 minutes, 15 secondsToday we're proving our decisions API.
+22:2322 minutes, 23 secondsIt will decisions API lets the model respond in a fraction of a second, it's so fast.
+22:3322 minutes, 33 secondsYou can see heroizing a computer, this is not sped up.
+22:3622 minutes, 36 secondsThis works by giving your luna model a pre-defined set of
+22:4422 minutes, 44 secondsoptions and by focusing the model on that's choice we can make it extremely fast like
+22:5222 minutes, 52 secondsmaking capables -- we're very commuted to see what you'll build with this.
+Chapter 7: Research and development impact
+23:0023 minutes . [Applause.]. >> Thank you.
+23:0423 minutes, 4 secondsSo open AI now offers leading models across intelligence, price, speed, voice, images,
+23:1323 minutes, 13 secondsfrontier models in every category.
+23:1623 minutes, 16 secondsWe want to be a one stop shop where you can build.
+23:2023 minutes, 20 secondsI'm really proud of our research team.
+23:2623 minutes, 26 secondsNow, there's a question of how the researchers can do this.
+23:3423 minutes, 34 secondsLast year we maded a bold prediction saying we would see the first AI research intern in the text year.
+23:4023 minutes, 40 secondsSo say is it world had not a lot of offed confidence in that an understatement.
+23:4823 minutes, 48 secondsA few weeks ago we reached that goal.
+23:5223 minutes, 52 secondsWe now have an AI research intern.
+23:5823 minutes, 58 secondsAnd we want to show you what that the looks like and how capable these models have become so nor that I would like to
+24:0624 minutes, 6 secondsbring up at a Tejal.
+24:1524 minutes, 15 secondsHi.
+24:1724 minutes, 17 secondsI'm a research lead for post training and I'm excited to share how these models are changing the way we do research.
+24:2524 minutes, 25 secondsAstra represented models are great for math, coating and computer use and these matter for research.
+24:3324 minutes, 33 secondsBeing I think to use a great moll el helps us train more models in the future so we can bring capables that are usable
+24:4324 minutes, 43 secondsto you.
+24:4924 minutes, 49 seconds here's some examples not it seems to meed um of the model helping with legal tasks designing assets for a video
+24:5724 minutes, 57 secondsgame, a dashboard or filling in where you are taxes and our
+25:0525 minutes, 5 secondsmodels help make this improved training possible.
+25:0925 minutes, 9 secondsHere you have latency on the the X axis and you have performance on the why canner axis and we
+25:1625 minutes, 16 secondshad the models rub in a con us loop.
+25:2525 minutes, 25 secondsThis has built in already more than two -- that we have shipped to all of you.
+25:3625 minutes, 36 secondsEven more importantly and I'm proud of this one our models help maybe it safer by improving
+25:4425 minutes, 44 secondsour training to improve refusals.
+25:4925 minutes, 49 secondsSo our models are much less likely to make a mistake when navigating a desktop or browser.
+26:0426 minutes, 4 secondsBeyond computer use our models have accelerating our research program.
+26:0826 minutes, 8 secondsOur team tracks open use within research and you can see especially after this summer stoken use really skyrocketed and we're seeing returns on this investment.
+26:1726 minutes, 17 secondsFor example, we tracked how often a model can carry out a task in research.
+26:2726 minutes, 27 secondsIt failed the vast majority of times on a task that took a day or longer but as of July and
+26:3526 minutes, 35 secondsE-our models have taken on over a third of day long research tasks with no intervention required. So what does this mean?
+26:4326 minutes, 43 secondsThe mission of open AI is to Ensure that AGI B.s all of humanity.
+26:5126 minutes, 51 secondsModels have already helped solve over 100 math problems that were open for decades and they're
+26:5926 minutes, 59 secondshelping accelerate creating mu antibiotics, studiering ancient languages and history and improve energy first pages and
+27:0927 minutes, 9 secondsaccelerating trill robotics in manufactureing.
+27:1727 minutes, 17 secondsWe're excited to see what you discover and build next. Thank you and back to you.
+Chapter 8: Tools for developers
+27:2827 minutes, 28 secondsTexas, that was awesome.
+27:2827 minutes, 28 secondsWe have a lot more stuff so that brings us to the second part of supporting cop developers.
+27:3827 minutes, 38 secondsWe want you to have access to the same foundations we have at open AI this. Starts with a codeck harness. It powers codex work and dots.
+27:4827 minutes, 48 secondsWe have put a lot of work into makeing this efficient and it's open scattered showers so you
+27:5627 minutes, 56 secondscan look under the hood and bit it yourself.
+28:0228 minutes, 2 secondsDo power products like captious that same scale is there to support your products too.
+28:1228 minutes, 12 secondsWe're making this available in the cloud.
+28:1628 minutes, 16 secondsThis is something I know you've all been waiting for.
+28:2028 minutes, 20 secondsCodex is now in the cloud. So this means you can start a task
+28:2628 minutes, 26 secondson your phone and pick it up on your desktop.
+28:3428 minutes, 34 secondsThis cloud harness unlox a lot of possibilities and one important example that we think you're going to love is our no curt cloud that we're launching today.
+28:4428 minutes, 44 secondsWe wanted to give defenders a better set of tools to harden their flurry and the new cloud
+28:5028 minutes, 50 secondsthe runs this cloud environments.
+28:5728 minutes, 57 secondsWe've add some highly requested new features liker about deduplication, scheduled scans, a new interSanta Fees and you can start using it today.
+29:0829 minutes, 8 secondsNext up we're launching a new AP I canner to make this available to you.
+29:1229 minutes, 12 secondsThe API includes great components like the harness, multi-agent controls and much more.
+29:2029 minutes, 20 secondsThis is the same technology that powers dots.
+29:2829 minutes, 28 secondsAnd we're bringing computer use to API.
+29:3529 minutes, 35 secondsWe want to show you a demo so say you're building an agent that tests websites this. Agent
+29:4329 minutes, 43 secondscan use a computer do open the browser, click through the panhandles and test the flow.
+29:5329 minutes, 53 secondsWe've worked with them on bedrock managed agents.
+29:5729 minutes, 57 secondsYou be build open AI agents acing long side your existing applications and data.
+30:1030 minutes, 10 secondsOkay, here's a big one.
+30:1230 minutes, 12 secondsWhen you build these agents nay need to work safely and protect your data.
+30:1630 minutes, 16 secondsSo today we're proving open AI private tension.
+30:2630 minutes, 26 secondsZ E-ZD.R. liver delivers frontier model safety without storing your content on our
+30:3430 minutes, 34 secondsservers and we can provide privacy.
+30:3630 minutes, 36 secondsTogether we think these set a new standards for privacy.
+30:4330 minutes, 43 secondsWe have worked with our largest customers to design systems that meet their highest standards so
+30:5130 minutes, 51 secondsthey can apply this tension and you can too.
+30:5630 minutes, 56 secondsNow, all of this and everything you're becoming needs both speed and reliability.
+31:0031 minutesWe've been hard alts work on this.
+31:0631 minutes, 6 secondsWe've still kept more than 99 percent reliability.
+31:1031 minutes, 10 secondsWe have cut the time to first token by 45 percent and we will
+31:1631 minutes, 16 secondskeep going on this but these improvements make this the most reliable API available on the market today.
+Chapter 9: Building with new developer tools
+31:3031 minutes, 30 secondsThank you.
+31:3031 minutes, 30 secondsThat's a lot of new things for developers to build with and it
+31:3631 minutes, 36 secondswouldn't be dev day -- >> Thanks.
+31:4631 minutes, 46 secondsI'll be right there. Hey codex can you help me?
+31:5631 minutes, 56 secondsCan you welcome everyone and share a fun fact.
+32:0532 minutes, 5 seconds>> Hello dev day.
+32:0832 minutes, 8 secondsGreat to have you here and hello to everyone watching around the world.
+32:1132 minutes, 11 secondsFun fact at San Francisco's 1915 world fair visitors could hear voicings from New York over the telephone.
+32:1932 minutes, 19 secondsToday you have an AI on the mic.
+32:3332 minutes, 33 secondsThere's Romain.
+32:3732 minutes, 37 seconds>> Last year we did not have an alpha codex, now I don't have enough time today to show you
+32:4532 minutes, 45 secondshalf the things we're shipping so let's dive in.
+32:4932 minutes, 49 secondsIt's been awesome to see how you've been creating 3-D worlds.
+32:5932 minutes, 59 secondsWhat I wanted to try is how question change it in realtime with UltraFast.
+33:0633 minutes, 6 secondsSo let's dive in.
+33:3333 minutes, 33 secondsWe might have to tie it this time. It's okay. Okay.
+33:3933 minutes, 39 secondsYou know what I'll just simply tell you. Fly me to the stage.
+33:4933 minutes, 49 secondsAll right.
+33:5033 minutes, 50 secondsSo what's interesting here is that I'm be the interact with the room with UltraFast so what
+33:5833 minutes, 58 secondsI'll do here is I'll go back here and let's go something else with this room now.
+34:0434 minutes, 4 secondsIt feels a little empty so I'll say why don't you fly the dots to their seats, for instance.
+34:1534 minutes, 15 secondsSo we're sending this world in realtime as we go. Pretty cool.
+34:2234 minutes, 22 secondsMaybe we can do something a bit more risky and why don't we turn
+34:3034 minutes, 30 secondsthe camera to the room and I'll say put the live stream on the big screen and let's see what happens this.
+34:3834 minutes, 38 secondsThere we go. Wow.
+34:4034 minutes, 40 secondsSo if you want to wave at thed a conference for those of you
+34:4834 minutes, 48 secondswatching on uni. Great to have you.
+34:4834 minutes, 48 secondsSo with UltraFast you can build and change the world like this or build anything almost as fast as you can think.
+34:5834 minutes, 58 secondsBut I want to show you a few -- so let's switch to the terminal.
+35:0535 minutes, 5 secondsNow, we've refreshed the -- with tons of improvementings you've been asking for. So let's start
+35:1135 minutes, 11 secondswith this empty project here on react.
+35:1735 minutes, 17 secondsSo let's see if I can start voice here.
+35:2135 minutes, 21 secondsWe might have have some voice difficulties at the moment which is unfortunate but it's okay.
+35:2735 minutes, 27 secondsWe're going to do ultra fast anyway but this time we'll do it with simply the command line, so
+35:3535 minutes, 35 secondswe'll say build an app that picks three attendee at random.
+35:4135 minutes, 41 secondsI want do give them free tickets for next year. So let's see what happens here.
+35:4935 minutes, 49 secondsSo it would be surfacer and better with voice but -- I wish I could show it to you but we have this powered by GPT live.
+36:0136 minutes, 1 secondSo this is not dictation, you can react in realtime.
+36:0536 minutes, 5 secondsAnd boom our app is now ready with ultra fast.
+36:1136 minutes, 11 secondsNow, let's do something more interesting and try switching is that seven and I'll say make it six attendees.
+36:2136 minutes, 21 secondsWhy no and boom it's already changed.
+36:2536 minutes, 25 secondsSo okay, let's bring in full screen and shall we click on this button? Let's do it.
+36:3336 minutes, 33 secondsLegislate see who's coming back to dev day 2027 now.
+36:3936 minutes, 39 secondsNow we have six winners. Congrats! [Applause.].
+36:4736 minutes, 47 secondsMy dot will take I want from here and e-mail you these details later.
+36:5136 minutes, 51 secondsSo that was UltraFast and with
+36:5936 minutes, 59 secondsthat -- but let's go back to the an.
+37:0237 minutes, 2 secondsNow, I want to show you something cool here but before we do so I will actually start this project right now.
+37:1037 minutes, 10 secondsWe will go back to it in a second, I. to tell you awe Astra adventures came together.
+37:1737 minutes, 17 secondsIt's a simple idea to build a game where you can fly into space in 3-D and it started from this sketch on paper.
+37:2437 minutes, 24 secondsNow, few why take a look after a couple turns we go place but as you can tell the graphics were a little rough.
+37:3437 minutes, 34 secondsSo as you can see it's easy to then after a few turns go to a place where you have this
+37:4237 minutes, 42 secondsamazing graphics and go from a sketch to something that is very beautiful that you can use in a real game.
+37:5037 minutes, 50 secondsSo we have to refine the game dynamic and it should now be waiting nor us.
+37:5637 minutes, 56 secondsNow, instead of playing this game what I will say is show us how you play the game.
+38:0438 minutes, 4 secondsWhat's doctoring here is is that now that we're initiating a use connection so that's means
+38:1238 minutes, 12 secondsthatted Astra will be able to start the game, and if you take
+38:2038 minutes, 20 secondsa look at the screen on the lefe model is making and on the far
+38:2838 minutes, 28 secondsright of the screen you'll see the keys I said expressing on the game.
+38:3438 minutes, 34 secondsBut I love watching Astra figure occupant a game that was designed for us humans.
+38:4438 minutes, 44 secondsSo you get the idea.
+38:4638 minutes, 46 secondsI'll pause it hereful Astra is also incredible at using any other app on your commuter.
+38:5838 minutes, 58 secondsN. let me show you.
+39:0039 minutesIf I bring in a different project here what I can do is take an app shot and using an
+39:0839 minutes, 8 secondsapp shot I'll dictate a quick prompt here.
+39:1239 minutes, 12 secondsAudit my app across screen sizes acing long the way and send this prompt.
+39:2239 minutes, 22 secondsNice.
+39:2239 minutes, 22 secondsSo now that I sent this prompt let's broking back tonight app here.
+39:2739 minutes, 27 secondsI'm learning to fly so this is a little personal project I made.
+39:3439 minutes, 34 secondsNow, if you look at what's happening, I love app shots.
+39:4039 minutes, 40 secondsThey bring the context and in this case it teaches codex to navigate the computer in this app.
+39:4639 minutes, 46 secondsSo it starting to click on the simulator, opening the new app, figuring out the features and trying everything.
+39:5639 minutes, 56 secondsIt'ses in the Nateing to watch live but as you're working on something else you can move on and let it run in the background.
+40:0640 minutes, 6 secondsSo now you've seen the app, the CL.I. and I'm excited about how we've completely reimagined codex in the cloud.
+40:1640 minutes, 16 secondsIt's fast.
+40:1640 minutes, 16 secondsIt works with all the same tools and you can now send your most
+40:2440 minutes, 24 secondsambitious apps on the the cloud without having to reopen some
+40:3240 minutes, 32 secondsfor this example length say I want to create a new task but I'll choose the cloud and I'll send the prompt, like rewrite
+40:4040 minutes, 40 secondsthe entire back end in rust. Why not?
+40:4640 minutes, 46 secondsNow, this will take a while but that's great.
+40:5240 minutes, 52 secondsI know it will get cowboy in the cloud and I can check oven it later and do the handoff.
+41:0041 minutesIt's been a very popular feature for all of you. All right.
+41:0641 minutes, 6 secondsSo zooming of codex we have incent models.
+41:1441 minutes, 14 secondsWhat's exciting that we build products like dots and codex using the same tools.
+41:2441 minutes, 24 secondsSo before I go I wanted to show you one last demo that brings all the modalityies together.
+41:3841 minutes, 38 secondsLast light I asked codex to wire everything up here so let's take
+41:4441 minutes, 44 secondsa look here if we can connect to it. All right.
+41:5241 minutes, 52 secondsLet's see if it can work over here.
+41:5641 minutes, 56 secondsLook at the audience and make a cool drawing. All right.
+42:0442 minutes, 4 secondsYou're in this picture. Let's see what happens.
+42:1042 minutes, 10 secondsIt's incredible what you can now accomplish in codeck.
+42:1842 minutes, 18 secondsI add image generation, added voice intelligence to see entrap
+42:2542 minutes, 25 secondsthis little robot and give it dozens of capabilities and so much more we can add.
+42:3242 minutes, 32 secondsHey lavender can you quack if you can hear me?
+42:4042 minutes, 40 secondsAre you excited to be at dev?
+42:4642 minutes, 46 seconds[Quacking.]
+42:4742 minutes, 47 seconds>>.
+42:4842 minutes, 48 seconds>> And here's the photo of you that it just made.
+42:5742 minutes, 57 seconds[Applause.].
+42:5842 minutes, 58 seconds>>> of course the duck can back around and do so many other things.
+43:0643 minutes, 6 secondsSo think the key takeaway here is this is just a quick demo but
+43:1443 minutes, 14 secondswe're excited about using our AP I canses with hard ware.
+43:1943 minutes, 19 secondsThey will now be able to do things like helping robots take fast actions based on what they see in realtime.
+43:2943 minutes, 29 secondsSo come see me later if you want to see that.
+43:3543 minutes, 35 secondsWe're in an amazing time to be a builder.
+43:4543 minutes, 45 secondsSo so much and have a great day, and back to you, Sam. >> .
+43:5443 minutes, 54 seconds>> Thanks, Romain. That was awesome. It's amazing what you can build.
+Chapter 10: Monetization and distribution
+44:0444 minutes, 4 secondsWe want to help people what you build and help you build a business.
+44:1144 minutes, 11 secondsAround 1.2 billion people use ChatGPT.
+44:1844 minutes, 18 secondsWe have try versions of this before but I feel good about our approach this time because we're giving you the same tools we
+44:2544 minutes, 25 secondsused toe to build ChatGPT.
+44:3944 minutes, 39 secondsSo weather headline signing with ChatGPT they can sign into your app can use their tokens they use in their ChatGPT plan.
+44:5244 minutes, 52 secondsThis makes I would easier for people the try your product: they're already paying for an AI subjection and now you don't have to cover their cost.
+45:0045 minutesWe're starting with the 16 launch partners today.
+45:0745 minutes, 7 secondsNext we're launching plug in extensions so the developers can builded in plug ins.
+45:1745 minutes, 17 secondsWith plug inextensions you be build an editor, a dashboard and a work space to work in ChatGPT
+45:2645 minutes, 26 secondsand codex. You can see your upcoming meetings from your calendar.
+45:3645 minutes, 36 secondsYou can take notes in ChatGPT.
+45:4345 minutes, 43 secondsHere's another example.
+45:4645 minutes, 46 secondsYou can open a design, see your team's comments and ask ChatGPT to maybe a revision.
+45:5345 minutes, 53 secondsYou can work on your designs alongside your conversation.
+45:5945 minutes, 59 secondsHere's another example from Adobe.
+46:0646 minutes, 6 secondsWe are very excited to see what you all build.
+46:1046 minutes, 10 secondsAnd you can bring these same plugs into ChatGPT sites now too.
+46:1446 minutes, 14 secondsWe've seen millions of sites of Al types get built within a few months of launch.
+46:2746 minutes, 27 secondsYou can see how can experience changes based on the user.
+46:3146 minutes, 31 secondsIt may recollects it easy to create personal sizeized
+46:3846 minutes, 38 secondssoftware anniversary.
+46:4546 minutes, 45 secondsNow we're mixing it so that plugs can get discovers within the flow of a conversation.
+46:5546 minutes, 55 secondsChatGPT will recognize if your plug in can help and they can connect it right there.
+47:0047 minutesWe've also heard your feedback about the plug in submission process and we're going to simplify that.
+47:0847 minutes, 8 secondsYou can request a human review without starting the whole submission over.
+47:1347 minutes, 13 secondsSo finally with all the tot we want to make it easy I to sell your product.
+47:2147 minutes, 21 secondsWe have 30 plus launch partners today and our enterprise
+47:2947 minutes, 29 secondscustomers can use their -- this gives you a are another way to reach customers already working with us.
+47:3747 minutes, 37 secondsThrough our partnership with base ten you can access open source models today.
+47:4947 minutes, 49 seconds[Applause.]. >>> thank you.
+47:5147 minutes, 51 secondsWe shipped a lot of stuff this morning.
+Chapter 11: Future outlook and closing
+47:5447 minutes, 54 secondsNew ways to work with AI and dots in space.
+47:5847 minutes, 58 secondsNow models with ChatGPT 6.1 and sol.
+48:0648 minutes, 6 secondsCodeck and the cloud. A lot of new ways to help o you build a business.
+48:1448 minutes, 14 secondsIt's a big day for us and we're excited to see what you're going to do with this.
+48:2448 minutes, 24 secondsEvery day we hear stories about how you're adding this technology to do this is that last year would have in the
+48:3248 minutes, 32 secondsmeantime out of reach.
+48:3848 minutes, 38 secondsAnd we want to show you a video of people here with uss dev day today.
+48:4748 minutes, 47 secondsSo let's meet them. >> Highlights on. Cameras rolling.
+48:5448 minutes, 54 secondsHere's to you. The builders. The new artists. The makers of our time.
+49:0249 minutes, 2 secondsThe momentum generation. You're not just writing code.
+49:1049 minutes, 10 secondsYou're rewriting what's possible. Expanding the collective. Letting intuition guide the way.
+49:1949 minutes, 19 secondsYou help dream up new businesses and upcycle old ones.
+49:2649 minutes, 26 secondsYou're opening the doors of learning and decoding the immune system.
+49:3749 minutes, 37 secondsWhat you create, it lives. It changes. It moves with us.
+49:4649 minutes, 46 secondsHere's to you. The builders.
+49:5149 minutes, 51 secondsThe makers of our time.
+50:0150 minutes, 1 second[Applause.].
+50:0150 minutes, 1 second>>> we get me to bill AI every day and that's often but still one of the coolst things egret to do is to see what you create.
+50:1250 minutes, 12 secondsWe have a great rest of the day planned. We hope you really enjoy it.
+50:1650 minutes, 16 secondsPeter will be here for a special session on how we're continuing do investor in the open sourcen
+50:2650 minutes, 26 secondsand we have a bunch of great sessions.
+50:3250 minutes, 32 secondsAnd at the end of the day Tejal and I will be back here. I'm
+50:4050 minutes, 40 secondssure a lot of you have tried something like this but we wanted to give you a special way to build with play with what you build.
+50:5050 minutes, 50 secondsSo everybody here today is going to take home a special I edition -- it's very cool.
+51:0051 minutesI think you're going to like it.
+51:0351 minutes, 3 secondsYou can pick yours up this the mer. Shop.
+51:0851 minutes, 8 secondsFinally with all of to new things we shipped today because
+51:1351 minutes, 13 secondswe want you all to big we have
+51:2051 minutes, 20 secondsdone so many of these that we've
+51:2651 minutes, 26 secondsbeen campaigning to rename the company.
+51:3051 minutes, 30 secondsI think he's in the audience somewhere.
+51:3551 minutes, 35 secondsCan we find him.
+51:4451 minutes, 44 seconds[Applause.].
+51:4451 minutes, 44 seconds>> I think it would beside nice to do a low key reset here. Maybe we can do it?
+51:5251 minutes, 52 secondsIs that a real thing? >> Shall we just press it.
+52:0552 minutes, 5 seconds>> I'm very excited to press this. I have my laptop ready to go. Ready the for a count down?
+52:1552 minutes, 15 secondsLet's go. Three, two, one!
+52:2452 minutes, 24 seconds>> thank you for that.
+52:2652 minutes, 26 secondsThat's obviously for everyone in the world not just people here.
+52:3252 minutes, 32 secondsBefore we wrap up I want to share one more thought.
+52:3652 minutes, 36 secondsPeople often talk about AI as an industrial rev revolution. The
+52:4452 minutes, 44 secondsbest part of AI is not about making people cogs in a machine
+52:5052 minutes, 50 secondsI believing the future in we get this right can be more like a
+52:5852 minutes, 58 secondsRenaissance than an industrial revolution.
+53:0253 minutes, 2 secondsAI should beside about giving people more power in their lives and with everything we launch
+53:1053 minutes, 10 secondstoday we hope we can get do that future.
+53:1453 minutes, 14 secondsSo thank you all very much for all you do.
+53:1653 minutes, 16 secondsThank you for coming to San
+

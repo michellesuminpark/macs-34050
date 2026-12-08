@@ -1,0 +1,774 @@
+Chapter 1: America, the Land of Innovation
+0:000 secondsAmerica,
+0:066 secondsthe land of innovation, where invention shaped destiny
+0:1515 secondsand technology helped dreams take flight.
+0:2121 secondsAt Bell Labs, the transistor was born, sparking the age of semiconductors and giving rise to Silicon Valley.
+0:3232 secondsHedy Lamarr reimagined communication, paving the way for wireless connectivity.
+0:3939 secondsIBM's system 360 put a universal computer at the heart of industry.
+0:4646 secondsIntel's microprocessor drove the digital age forward and Cray’s supercomputers expanded
+0:5454 secondsthe frontiers of science. So, we think we're at the beginning of something with this technology,
+1:001 minuteand we're going to go just as fast as we can. Apple made computing personal. Hello,
+1:091 minute, 9 secondsI imagine us. Microsoft opened the window to a new world of software. Long before the web,
+1:181 minute, 18 secondsyou've got mail. US government researchers built ARPANET connecting the first computers,
+1:241 minute, 24 secondsthe foundation for the internet. An iPod, a phone. Are you getting it? Then Apple again
+1:341 minute, 34 secondsput a thousand songs in your pocket and the internet in your hand. Every era a leap. We
+1:411 minute, 41 secondschoose to go to the moon in this decade and do the other things not because they are easy but
+1:481 minute, 48 secondsbecause they are hard. Every leap America leap for mankind. Now the next era is here launched by a
+1:591 minute, 59 secondsrevolutionary new computing model. This is likely going to be the most important contribution we've
+2:042 minutes, 4 secondsmade to the computer industry. It will likely be recognized as a revolution. Machine learning
+2:122 minutes, 12 secondsis a branch of artificial intelligence. Computers that almost appear to think
+2:202 minutes, 20 secondsamount of computational resource is ultimately what's going to turbocharge this field.
+2:262 minutes, 26 secondsArtificial intelligence, the new industrial revolution.
+2:332 minutes, 33 secondsAt its heart, NVIDIA GPUs invented here in America. Like electricity and the internet,
+2:412 minutes, 41 secondsAI is essential infrastructure. Every company will use it. Every nation will
+2:482 minutes, 48 secondsbuild it. Winning this competition will be a test of our capacities unlike anything since
+2:542 minutes, 54 secondsthe dawn of the space age. And today, AI factories are rising. Built in America
+3:033 minutes, 3 secondsfor scientists, engineers, and dreamers across universities, startups, and industry. I think
+3:133 minutes, 13 secondswe want to try to reach new heights as a civilization, discovering the nature of
+3:183 minutes, 18 secondsthe universe. And now, American innovators are clearing the way for abundance, saving lives,
+3:313 minutes, 31 secondsshaping vision into reality, lending us a hand, and delivering the future.
+3:453 minutes, 45 secondsWe will soon power it all with unlimited clean energy.
+3:523 minutes, 52 secondsWe will extend humanity's reach to the stars.
+4:034 minutes, 3 secondsThis is America's next Apollo moment. Together,
+4:094 minutes, 9 secondswe take the next great leap to boldly go where no one has gone before.
+4:194 minutes, 19 secondsAnd here is where it all begins.
+Chapter 2: Intro
+4:294 minutes, 29 secondsWelcome to the stage, NVIDIA founder and CEO, Jensen Huang.
+4:414 minutes, 41 secondsWashington D.C. Washington D.C. Welcome to GTC.
+4:514 minutes, 51 secondsIt's hard not to be sentimental and proud of America. I got to tell you that. Was that
+4:564 minutes, 56 secondsvideo amazing? Thank you. NVIDIA's creative team does an amazing job. Welcome to GTC. We have a
+5:055 minutes, 5 secondslot to cover with you today. GTC is where we talk about industry, science, computing,
+5:155 minutes, 15 secondsthe present, and the future. So, I've got a lot to cover with you today, but before I start,
+5:215 minutes, 21 secondsI want to thank all of our partners who helped sponsor this great event. You'll see all of them
+5:285 minutes, 28 secondsaround the show. They're here to meet with you and uh uh really great. We couldn't do what we do
+5:345 minutes, 34 secondswithout all of our ecosystem partners. This is the Super Bowl of AI, people say. And therefore, every
+5:425 minutes, 42 secondsSuper Bowl should have an amazing pregame show. What do you guys think about the pregame show
+5:475 minutes, 47 secondsand our all all star allstar athletes and allstar cast? Look at these guys. Somehow I turned out the
+5:575 minutes, 57 secondsbuffest. What do you guys think? I don't know if I had something to do with that. NVIDIA invented
+Chapter 3: GPU to CPU Accelerated Computing Shift
+6:046 minutes, 4 secondsa new computing model for the first time in 60 years. As you saw in the video, a new computing
+6:116 minutes, 11 secondsmodel rarely comes about. It takes an enormous amount of time and set of conditions. We observed,
+6:196 minutes, 19 secondswe invented this computing model because we wanted to solve problems that generalpurpose computers,
+6:256 minutes, 25 secondsnormal computers could not. We also observed that someday transistors will continue the number of
+6:326 minutes, 32 secondstransistors will grow but the performance and the power of transistors will slow down that Moore's
+6:406 minutes, 40 secondslaw will not continue beyond limited by the laws of physics and that moment has now arrived dinard
+6:476 minutes, 47 secondsscaling has stopped it's called dinard scaling dinard scaling has stopped nearly a decade ago
+6:526 minutes, 52 secondsand in fact the transistor performance and its power associated ated has slowed tremendously and
+6:596 minutes, 59 secondsyet the number of transistor continued. We made this observation a long time ago and for 30 years we've been advancing this form of computing we call accelerated computing. We invented the GPU.
+7:097 minutes, 9 secondsWe invented the programming model called CUDA. And we observed that if we could add a
+7:157 minutes, 15 secondsprocessor that takes advantage of more and more and more transistors, apply parallel computing,
+7:227 minutes, 22 secondsadd that to a sequential processing CPU that we could extend the capabilities of computing well
+7:307 minutes, 30 secondsbeyond well beyond. And that moment has really come. We have now seen that inflection point.
+7:367 minutes, 36 secondsAccelerated computing its moment has now arrived. However, accelerated computing is a fundamentally
+7:437 minutes, 43 secondsdifferent programming model. You can't just take a CPU software software written by hand executing
+7:507 minutes, 50 secondssequentially and put it onto a GPU and have it run properly. In fact, if you just did that, it
+7:577 minutes, 57 secondsactually runs slower. And so, you have to reinvent new algorithms. You have to create new libraries.
+8:058 minutes, 5 secondsYou have to in fact rewrite the application which is the reason why it's taken so long. It's taken
+Chapter 4: CUDA-X Libraries
+8:128 minutes, 12 secondsus nearly 30 years to get here. But we did it one domain at a time. This is the treasure of
+8:198 minutes, 19 secondsour company. Most people talk about the GPU. The GPU is important, but without a programming model
+8:268 minutes, 26 secondsthat sits on top of it, and without dedication to that programming model, keeping it compatible over
+8:348 minutes, 34 secondsgenerations, we're now CUDA 13 coming up with CUDA 14, hundreds of millions of GPUs running
+8:418 minutes, 41 secondsin every single computer, perfectly compatible. If we didn't do that, then developers wouldn't target
+8:498 minutes, 49 secondsthis computing platform. If we didn't create these libraries, then developers wouldn't know how to
+8:568 minutes, 56 secondsuse the algorithm and use the architecture to its fullest. One application after another. I mean,
+9:029 minutes, 2 secondsthese this is really the this is really the treasure of our company. cuLitho computational
+9:079 minutes, 7 secondslithography. It took us nearly seven years to get here with cuLitho and now TSMC uses it,
+9:139 minutes, 13 secondsSamsung uses it, ASML uses it. This is an incredible library for computational
+9:189 minutes, 18 secondslithography. the first step of making a chip. Sparse solvers for CAE applications. cuOpt, a
+9:269 minutes, 26 secondsnumerical optimization is broken just about every single record. The traveling salesperson problem,
+9:329 minutes, 32 secondshow to connect millions of products with millions of customers in the supply chain. Warp Python
+9:399 minutes, 39 secondssolver for CUDA for simulation. QDF a data frame approach basically accelerating SQL data frame
+9:499 minutes, 49 secondsdata frame databases. This library is the one that started AI al together CUDA, the
+9:589 minutes, 58 secondsthe library on top of it called Megatron Core made it possible for us to simulate and train extremely
+10:0510 minutes, 5 secondslarge language models. The list goes on. Uh, Monai, really, really important, the number one
+10:1110 minutes, 11 secondsmedical imaging AI framework in the world. Uh, by the way, we're not going to talk a lot about
+10:1710 minutes, 17 secondshealth care today, but be sure to see Kimberly's keynote. She's going to talk a lot about the work that we do in healthcare. And the list goes on. Uh, genomics processing, Ariel, pay attention.
+10:2910 minutes, 29 secondsWe're going to do something really important here today. Um, cuQuantum quantum computing.
+10:3310 minutes, 33 secondsThis is just a representative of 350 different libraries in our company. And each one of these
+10:4010 minutes, 40 secondslibraries redesigned the algorithm necessary for accelerated computing. Each one of these libraries
+10:4610 minutes, 46 secondsmade it possible for all of the ecosystem partners to take advantage of accelerated computing. And each one of these libraries opened new markets for us. Let's take a look at what CUDA-X can do.
+11:0411 minutes, 4 secondsReady, go.
+Chapter 5: CUDA Opens New Markets
+14:0114 minutes, 1 secondIs that amazing? Every everything you saw was a simulation. There was no art,
+14:1014 minutes, 10 secondsno animation. This is the beauty of mathematics. This is deep computer science,
+14:1614 minutes, 16 secondsdeep math. And it's just incredible how beautiful it is. Every industry was covered from healthcare
+14:2314 minutes, 23 secondsand life sciences to manufacturing, robotics, autonomous vehicles, computer graphics,
+14:2914 minutes, 29 secondseven video games. That first shot that you saw was the first application NVIDIA ever ran. And that's
+14:3814 minutes, 38 secondswhere we started in 1993. And we kept believing in what we were trying to do. And it took,
+14:4414 minutes, 44 secondsit's hard to imagine that you could see that first virtual fighter scene come alive and that same
+14:5014 minutes, 50 secondscompany believed that we would be here today. It's just a really, really incredible journey. I want
+14:5514 minutes, 55 secondsto thank all the NVIDIA employees for everything that you've done. It's really incredible.
+15:0715 minutes, 7 secondsWe have a lot of industries to cover today. I'm going to cover AI, 6G, quantum, models, enterprise
+15:1815 minutes, 18 secondscomputing, robotics, and factories. Let's get started. We have a lot to cover, a lot of big
+15:2415 minutes, 24 secondsannouncements to make, a lot of new partners that would very much surprise you. Telecommunications
+15:3015 minutes, 30 secondsis the backbone, the lifeblood of our economy, our industries, our national security. And yet ever
+Chapter 6: Telecommunications
+15:4015 minutes, 40 secondssince the beginning of wireless where we defined the technology, we defined the global standards,
+15:4615 minutes, 46 secondswe exported American technology all around the world so that the world can build on top of American technology and standards. It has been a long time since that's happened.
+15:5915 minutes, 59 secondswireless technology around the world largely today deployed on foreign technologies. Our
+16:0716 minutes, 7 secondsfundamental communication fabric built on foreign technologies. That has to stop and we have an
+16:1616 minutes, 16 secondsopportunity to do that especially during this fundamental platform shift. As you know computer
+16:2316 minutes, 23 secondstechnology is at the foundation of literally every single industry. It is the single most important instrument of science. It's the single most important instrument of industry. And I just
+16:3416 minutes, 34 secondssaid we're going through a platform shift. That platform shift should be the once-in-a-lifetime opportunity for us to get back into the game for us to start innovating with American technology.
+16:4816 minutes, 48 secondsToday, today we're announcing that we're going to do that. We have a big partnership with Nokia.
+16:5616 minutes, 56 secondsNokia is the second largest telecommunications maker in the world. It's a three trillion dollar
+17:0217 minutes, 2 secondsindustry. Infrastructure is hundreds of billions of dollars. There are millions of base stations
+17:0817 minutes, 8 secondsaround the world. If we could partner, we could build on top of this incredible new technology
+17:1717 minutes, 17 secondsfundamentally based on accelerated computing and AI. and for United States, for America to be at
+17:2417 minutes, 24 secondsthe center of the next revolution in 6G. So today we're announcing that NVIDIA has a new product
+17:3117 minutes, 31 secondsline. It's called the NVIDIA Arc. The Aerial Radio Network Computer, Aerial RAM computer,
+Chapter 7: Nokia to Build AI-Native 6G on New NVIDIA Arc
+17:4017 minutes, 40 secondsArc. Arc is built from three fundamental new technologies. the Grace CPU, the Blackwell GPU,
+17:4917 minutes, 49 secondsand our ConnectX Mellanox ConnectX networking designed for this application. And all of that
+17:5617 minutes, 56 secondsmakes it possible for us to run this library, this CUDA-X library that I mentioned earlier
+18:0218 minutes, 2 secondscalled Aerial. Ariel is essentially a wireless communication system running on top of CUDA X.
+18:1218 minutes, 12 secondsWe're going to we're going to create for the first time a softwaredefined programmable computer
+18:2018 minutes, 20 secondsthat's able to communicate wirelessly and do AI processing at the same time. This is completely
+18:2818 minutes, 28 secondsrevolutionary. We call it NVIDIA Arc. And Nokia is going to work with us to integrate our technology,
+18:3618 minutes, 36 secondsrewrite their stack. This is a company with 7,000 fundamental essential 5G patents.
+18:4618 minutes, 46 secondsHard to imagine any greater leader in telecommunications. So, we're going to partner
+18:5118 minutes, 51 secondswith Nokia. They're going to make NVIDIA Arc their future base station. NVIDIA Arc is also compatible
+19:0019 minuteswith Airscale, the current Nokia base stations. So what that means is we're going to take this new
+19:0619 minutes, 6 secondstechnology and we'll be able to upgrade millions of base stations around the world with 6G and AI.
+19:1519 minutes, 15 secondsNow 6G and AI is really quite fundamental in the sense that for the first time we'll be able
+19:2019 minutes, 20 secondsto use AI technology AI for RAN to make radio communications more spectral efficient doing
+19:3219 minutes, 32 secondsusing artificial intelligence reinforcement learning adjusting the beam forming in real
+19:3619 minutes, 36 secondstime in context depending on the surroundings and the traffic and the mobility the weather
+19:4319 minutes, 43 secondsall of that could be taken into account so that we could improve spectral efficiency. Spectral
+19:4819 minutes, 48 secondsefficiency consumes about 1 and a half to 2% of the world's power. So improving spectral
+19:5519 minutes, 55 secondsefficiency not only improves the amount of data we can put through wireless networks without
+20:0120 minutes, 1 secondincreasing the amount of energy necessary. The other thing that we could do AI for RAN
+20:0920 minutes, 9 secondsis AI on RAM. This is a brand new opportunity. Remember the internet enabled communications
+20:1820 minutes, 18 secondsbut amazingly smart companies AWS built a cloud computing system on top of the internet. We are
+20:2620 minutes, 26 secondsnow going to do the same thing on top of the wireless telecommunications network. This new
+20:3320 minutes, 33 secondscloud will be an edge industrial robotics cloud. This is where AI on RAN the first is AI for RAN
+20:4420 minutes, 44 secondsto improve radio radio spectrum efficiency. The second is AI on RAN essentially cloud computing
+20:5220 minutes, 52 secondsfor wireless telecommunications. Cloud computing will be able to go right out to the edge where
+20:5720 minutes, 57 secondsdata centers are not are not because we have base stations all over the world. This announcement is
+21:0321 minutes, 3 secondsreally exciting. Justin Hodari the CEO I think he's somewhere in the room. Thank you for your partnership. Thank you for helping United States bring telecommunication technology
+21:1321 minutes, 13 secondsback to America. This is really a fantastic, fantastic partnership. Thank you very much.
+21:3321 minutes, 33 secondsThat's the best way to celebrate Nokia.
+Chapter 8: Quantum Computing
+21:3721 minutes, 37 secondsLet's talk about quantum computing. 1981 particle physicist quantum physicist Richard Feman imagined
+21:4821 minutes, 48 secondsa new type of computer that can simulate nature directly to simulate nature directly because
+21:5621 minutes, 56 secondsnature is quantum. He called it a quantum computer. 40 years later the industry has
+22:0322 minutes, 3 secondsmade a fundamental breakthrough. 40 years later, just last year, a fundamental breakthrough. It
+22:0922 minutes, 9 secondsis now possible to make one logical cubit. One logical cubit. One logical cubit that's coherent,
+22:2022 minutes, 20 secondsstable, and error corrected in past. Now that one logical cubit consists of could be sometimes tens,
+22:2822 minutes, 28 secondssometimes hundreds of physical cubits all working together. As you know, cubits,
+22:3422 minutes, 34 secondsthese particles are incredibly fragile. They could be unstable very easily. Any observation,
+22:4222 minutes, 42 secondsany sampling of it, any environmental condition causes it to become decoherent. And so,
+22:4822 minutes, 48 secondsit takes an extraordinarily well-controlled environments. And now also a lot of different
+22:5422 minutes, 54 secondsphysical cubits for them to work together and for us to do error correction on these what are
+23:0123 minutes, 1 secondcalled auxiliary or syndrome cubits for us to error correct them and infer what that logical
+23:1023 minutes, 10 secondscubit state is. There are all kinds of different types of quantum computers. superconducting,
+23:1723 minutes, 17 secondsphotonic, trapped ion, stable atom, all kinds of different ways to create a quantum computer.
+23:2523 minutes, 25 secondsWell, we now realize that it's essential for us to connect a quantum computer directly to
+23:3223 minutes, 32 secondsa GPU supercomputer so that we could do the error correction so that we could do the
+23:3723 minutes, 37 secondsartificial intelligence calibration and control of the quantum computer and so that we could do
+23:4423 minutes, 44 secondssimulations collectively working together. the right algorithms running on the GPUs,
+23:5223 minutes, 52 secondsthe right algorithms running on the QPUs and the two processors, the two computers working side by side. This is the future of quantum computing. Let's take a look.
+Chapter 9: The Future of Quantum Computing
+24:0624 minutes, 6 secondsThere are many ways to build a quantum computer. Each uses cubits, quantum bits as its core
+24:1324 minutes, 13 secondsbuilding block. But no matter the method, all cubits, whether superconducting cubits, trapped
+24:2024 minutes, 20 secondsions, neutral atoms, or photons, share the same challenge. They're fragile and extremely sensitive
+24:2724 minutes, 27 secondsto noise. Today's Qubits remain stable for only a few hundred operations. But solving meaningful
+24:3424 minutes, 34 secondsproblems requires trillions of operations. The answer is quantum error correction. Measuring
+24:4124 minutes, 41 secondsdisturbs a cubit which destroys the information inside it. The trick is to add extra cubits in
+24:4824 minutes, 48 secondstangle so that measuring them gives us enough information to calculate where errors occurred without damaging the cubits we care about. It's brilliant but needs beyond
+24:5824 minutes, 58 secondsstate-of-the-art conventional compute. That's why we built NVQLink, a new interconnect architecture
+25:0525 minutes, 5 secondsthat directly connects quantum processors with NVIDIA GPUs. Quantum error correction requires
+25:1325 minutes, 13 secondsreading out information from QIDS, calculating where errors occur and sending data back
+25:1925 minutes, 19 secondsto correct them. NVQLink is capable of moving terabytes of data to and from quantum hardware,
+25:2625 minutes, 26 secondsthe thousands of times every second needed for quantum error correction. At its heart is CUDA-Q,
+25:3425 minutes, 34 secondsour open platform for quantum GPU computing. Using NVQL link and CUDA-Q, researchers will be able to
+25:4125 minutes, 41 secondsdo more than just error correction. They will also be able to orchestrate quantum devices and AI supercomputers to run quantum GPU applications. Quantum computing won't replace classical systems.
+25:5525 minutes, 55 secondsThey will work together fused into one accelerated quantum supercomputing platform.
+26:0926 minutes, 9 secondsWow, this is a really long stage.
+Chapter 10: Announcing NVIDIA NVQLink Quantum-GPU Interconnect
+26:1726 minutes, 17 secondsYou know, CEOs, we don't just sit at our desk typing. It's this is a physically job. Physical
+26:2326 minutes, 23 secondsjob. So, so today we're announcing the NVQ link. NVQL link and it's made possible
+26:2926 minutes, 29 secondsby two things. Of course, this interconnect that does quantum computer control and calibration,
+26:3726 minutes, 37 secondsquantum error correction as well as connects two computers, the QPU and our GPU supercomputers to do hybrid simulations.
+26:5026 minutes, 50 secondsIt is also completely scalable. It doesn't just do error correction for today's number of few cubits. It does error correction for tomorrow where we're going to essentially scale up these
+27:0127 minutes, 1 secondquantum computers from the hundreds of cubits we have today to tens of thousands of cubits,
+27:0627 minutes, 6 secondshundreds of thousands of cubits in the future. So we now have an architecture that can do control,
+27:1227 minutes, 12 secondsco- simulation, quantum error correction and scale into that future. The industry support has
+27:2027 minutes, 20 secondsbeen incredible between the invention of CUDA Q. Remember CUDA was designed for GPU CPU accelerated
+27:3027 minutes, 30 secondscomputing. Basically using both processors to do use the right tool to do the right job. Now CUDA
+27:3727 minutes, 37 secondsQ has been extended beyond CUDA so that we could support QPU and have the two processors QPU and
+27:4427 minutes, 44 secondsthe GPU work and have computation move back and forth within just a few microsconds. The essential
+27:5227 minutes, 52 secondslatency to be able to cooperate with the quantum computer. So now CUDA-Q is such an incredible
+27:5927 minutes, 59 secondsbreakthrough adopted by so many different developers. We are announcing today 17 different
+28:0528 minutes, 5 secondsquantum computer industry companies supporting the NVQ link and and I'm so excited about this eight
+28:1528 minutes, 15 secondsdifferent DOE labs. Berkeley, Brook Haven, Fermy Labs in Chicago, Lincoln Laboratory,
+28:2028 minutes, 20 secondsLos Alamos, Oakidge, Pacific Northwest, San Diego Lancho Lab, just about every single DOE
+28:2828 minutes, 28 secondslab has engaged us working with our ecosystem of quantum computer companies and these quantum
+28:3428 minutes, 34 secondscontrollers so that we could integrate quantum computing in into the future of science. Well,
+Chapter 11: Department of Energy Partnering with NVIDIA to Build 7 New AI Supercomputers
+28:4228 minutes, 42 secondsI have one more additional announcement to make. Today, we're announcing the Department of Energy
+28:4728 minutes, 47 secondsis partnering with NVIDIA to build seven new AI supercomputers to advance our nation's science.
+29:0229 minutes, 2 secondsI have to have a shout out for Secretary Chris Wright. He has brought so much energy to the DOE,
+29:0829 minutes, 8 secondsa surge of energy, a surge of passion to make sure that America leads science. Again, as I mentioned,
+29:1529 minutes, 15 secondscomputing is the fundamental instrument of science and we are going through several platform shifts. On the one hand, we're going to accelerated computing. That's why every future
+29:2429 minutes, 24 secondssupercomputer will be GPUbased supercomputer. We're going to AI so that AI and principled solvers, principled simulation, principal physics simulation is not going to go away.
+29:3629 minutes, 36 secondsBut it could be augmented, enhanced, scaled, use surrogate models, AI models working together. We
+29:4429 minutes, 44 secondsalso know that principal solvers, classical computing could be enhanced to understand the
+29:4929 minutes, 49 secondsstate of nature using quantum computing. We also know that in the future, we have so much signal, so much data we have to sample from the world. Remote sensing is more important than ever.
+30:0230 minutes, 2 secondsAnd these laboratories are impossible to experiment at the scale and speed we need to
+30:0830 minutes, 8 secondsunless they're robotic factories, robotic laboratories. So all of these different
+30:1430 minutes, 14 secondstechnologies are coming into science at exactly the same time. Secretary Wright understands this
+30:1930 minutes, 19 secondsand he wants the DOE to take this opportunity to supercharge themselves and make sure the United States stay at the forefront of science. I want to thank all of you for that. Thank you.
+Chapter 12: AI - The New Industrial Revolution
+30:3630 minutes, 36 secondsLet's talk about AI. What is AI? Most people would say that AI is a chatbot and it it's
+30:4430 minutes, 44 secondsrightfully so. There's no question that Chat GPT is at the forefront of what people would
+30:5130 minutes, 51 secondsconsider AI. However, just as you see right now, these scientific supercomputers are not
+30:5830 minutes, 58 secondsgoing to run chatbots. They're going to do basic science. Science, AI, the world of AI is much,
+31:0531 minutes, 5 secondsmuch more than a chatbot. Of course, the chatbot is extremely important and AGI is fundamentally
+31:1131 minutes, 11 secondscritical. Deep computer science, incredible computing, great breakthroughs are still
+31:1631 minutes, 16 secondsessential for AGI. But beyond that, AI is a lot more. AI is in fact, I'm going to describe AI in
+31:2531 minutes, 25 secondsa couple different ways. This first way, the first way you think about AI is that it has completely
+31:3131 minutes, 31 secondsreinvented the computing stack. The way we used to do software was hand coding. Hand coding software
+31:4031 minutes, 40 secondsrunning on CPUs. Today AI is machine learning training data inensive programming if you will
+31:5131 minutes, 51 secondstrained and learned by AI that runs on a GPU. In order to make that happen, the entire computing
+31:5831 minutes, 58 secondsstack has changed. Notice you don't see Windows up here. You don't see CPU up here. You see a
+32:0532 minutes, 5 secondswhole different a whole fundamentally different stack. Everything from the need for energy. And this is another area where our administration, President Trump gets deserves enormous credit.
+32:1732 minutes, 17 secondsHis pro- energy initiative, his recognition that this industry needs energy to grow. It needs
+32:2432 minutes, 24 secondsenergy to advance. and we need energy to win. His recognition of that and putting the weight of the
+32:2932 minutes, 29 secondsnation behind pro- energy growth completely changed the game. If this didn't happen, we could have been in a bad situation and I want to thank President Trump for that.
+32:4432 minutes, 44 secondsOn top of energy are these GPUs and these GPUs are connected into built into infrastructure that I'll
+32:5132 minutes, 51 secondsshow you later. On top of this infrastructure which in consists of giant data centers like
+32:5732 minutes, 57 secondseasily many times the size of this room enormous amount of energy which then transfer transforms
+33:0533 minutes, 5 secondsthe energy through this new machine called GPU supercomputers to generate numbers. These
+33:1233 minutes, 12 secondsnumbers are called tokens. the language, if you will, the computational unit, the vocabulary
+33:2033 minutes, 20 secondsof artificial intelligence. You can tokenize almost anything. You can tokenize, of course, the English word. You can tokenize images. That's the reason why you're able to recognize images
+33:3033 minutes, 30 secondsor generate images, tokenize video, tokenize 3D structures. You could tokenize chemicals
+33:3633 minutes, 36 secondsand proteins and genes. You could tokenize cells, tokenize almost anything with structure, anything
+33:4333 minutes, 43 secondswith information content. Once you could tokenize it, AI can learn that language and the meaning of
+33:5233 minutes, 52 secondsit. Once it learns the meaning of that language, it can translate. It can respond just like you
+34:0034 minutesrespond just like you interact with chat GPT. And it could generate just as chat GPD can generate.
+34:0634 minutes, 6 secondsSo all of the fundamental things that you see Chad GPD do, all you have to do is imagine what
+34:1234 minutes, 12 secondsif it was a protein, what if it was a chemical, what if it was a 3D structure like a factory,
+34:1834 minutes, 18 secondswhat if it was a robot and the token was understanding behavior and tokenizing motion
+34:2634 minutes, 26 secondsand action. All of those concepts are basically the same, which is the reason why AI is making
+34:3434 minutes, 34 secondssuch extraordinary progress. And on top of these models are applications transformers. Transformers
+34:4234 minutes, 42 secondsis not a universal model. It's an incredibly effective model. But there's no one universal model. It's just that AI has universal impact. There are so many different types of models.
+34:5434 minutes, 54 secondsThere's in the last several years we enjoyed the invention and went through the innovation
+35:0035 minutesbreakthroughs of multimodality. There's so many different types of models. There's CNN models,
+35:0735 minutes, 7 secondscompetition neuronet network models, their state space models, their graph neuronet network models, multimodal models, of course, all the different tokenizations and token methods that I just
+35:1735 minutes, 17 secondsdescribed. You could have models that are spatial and it's understanding optimized for spatial awareness. You could have models that are optimized for long sequence recognizing
+35:2635 minutes, 26 secondssubtle information over a long period of time. There are so many different types of models.
+35:3435 minutes, 34 secondsOn top of these models architectures, on top of these model architectures are applications,
+35:4035 minutes, 40 secondsthe software of the past. And this is a a profound understanding, a profound observation of artificial intelligence that the software industry of the past was about creating tools.
+35:5335 minutes, 53 secondsExcel is a tool. Word is a tool. A web browser is a tool. The reason why I know these are tools is
+36:0136 minutes, 1 secondbecause you use them. The tools industry, just as screwdrivers and hammers, the tools industry
+36:0836 minutes, 8 secondsis only so large. In the case of IT tools, they could be database tools. These IT tools is about
+36:1736 minutes, 17 secondsa trillion dollars or so. But AI is not a tool. AI is work. That is the profound difference.
+36:2836 minutes, 28 secondsAI is in fact workers that can actually use tools. One of the things I'm really excited about is the
+36:3636 minutes, 36 secondswork that Irvin's doing at Perplexity. Perplexity using web browsers to book vacations or do
+36:4336 minutes, 43 secondsshopping basically an AI using tools. Cursor is an AI anantic AI system that we use at NVIDIA. Every
+36:5136 minutes, 51 secondssingle software engineer at NVIDIA uses cursor has improved our productivity tremendously. It's
+36:5736 minutes, 57 secondsbasically a partner for every one of our software engineers to generate code and it uses a tool and
+37:0537 minutes, 5 secondsthe tool it uses is called VS code. So cursor is an AI agentic AI system that uses VS code. Well,
+37:1337 minutes, 13 secondsall of these different industries, these different industries, whether it's chat bots or digital
+37:1837 minutes, 18 secondsbiology where we have AI assistant researchers or what is a robo taxi inside a robo taxi? Of course,
+37:2737 minutes, 27 secondsit's invisible, but obviously there's a AI chauffeur. That chauffeur is doing work and
+37:3637 minutes, 36 secondsthe tool that it uses to do that work is the car. And so everything that we've made up until now,
+37:4437 minutes, 44 secondsthe whole world, everything that we've made up until now are tools. Tools for us to use. For
+37:4937 minutes, 49 secondsthe very first time, technology is now able to do work and help us be more productive. The list of
+37:5737 minutes, 57 secondsopportunities go on and on, which is the reason why AI addresses the segment of the economy that
+38:0538 minutes, 5 secondsit has never addressed. It is a few trillion dollars that sits underneath the tools of a
+38:1538 minutes, 15 secondshundred trillion dollar global economy. Now for the first time AI is going to engage that hundred trillion dollar economy and make it more productive, make it grow faster, make it larger.
+38:2738 minutes, 27 secondsWe have a severe shortage of labor. Having AI that augments labor is going to help us grow. Now
+38:3538 minutes, 35 secondswhat's interesting about this from a technology industry perspective also is that in addition to
+38:4038 minutes, 40 secondsthe fact that AI is new technology that addresses new segments of the economy AI in itself is also
+38:4738 minutes, 47 secondsa new industry this token as I was explaining earlier these numbers after you tokenize all these
+38:5738 minutes, 57 secondsdifferent modalities of information there's a factory that needs to produce these numbers unlike
+39:0339 minutes, 3 secondsthe computer industry indry and the chip industry of the past. Notice if you look at the chip
+39:0939 minutes, 9 secondsindustry of the past, the chip industry represents about 5 to 10% maybe less 5% or so of a multi-
+39:2039 minutes, 20 secondstrillion dollar few trillion dollar IT industry. And the reason for that is because it doesn't take
+39:2739 minutes, 27 secondsthat much computation to use Excel. It doesn't take that much computation to use browsers. It
+39:3239 minutes, 32 secondsdoesn't take that much computation to use Word. We do the computation. But in this new world,
+39:4039 minutes, 40 secondsthere needs to be a computer that understands context all the time. It can't precomputee that
+39:4739 minutes, 47 secondsbecause every time you use the computer for AI, every time you ask the AI to do something, the context is different. So, it has to process all of that information. Environmental, for example, in
+39:5839 minutes, 58 secondsthe case of a self-driving car, it has to process the context of the car. context processing. What
+40:0440 minutes, 4 secondsis the instruction you're asking the AI to do? Then it's got to go and break down the problem
+40:0940 minutes, 9 secondsstep by step, reason about it, and come up with a plan and execute it. Every single one of that step
+40:1540 minutes, 15 secondsrequires enormous number of tokens to be generated which is the reason why we need a new type of
+40:2140 minutes, 21 secondssystem and I call it an AI factory. It's an AI factory for short. It's unlike a data center of
+40:2840 minutes, 28 secondsthe past. It's an AI factory because this factory produces one thing unlike the data centers of the past that does everything. Stores files for all of us, runs all kinds of different applications.
+40:4040 minutes, 40 secondsYou could use that data center like you can use your computer for all kinds of applications. You could use it to play game one day. You could use it to browse the web. You could use it, you know,
+40:4840 minutes, 48 secondsto do your accounting. And so that is a computer of the past, a universal generalpurpose computer.
+40:5640 minutes, 56 secondsThe computer I'm talking about here is a factory. It runs basically one thing. It runs AI and its
+41:0241 minutes, 2 secondspurpose, its purpose is designed to produce tokens that are as valuable as possible,
+41:0941 minutes, 9 secondsmeaning they have to be smart. And you want to produce these tokens at incredible rates because
+41:1441 minutes, 14 secondswhen you ask an AI for something, you would like it to respond. And notice during peak hours,
+41:2241 minutes, 22 secondsthese AIs are now responding slower and slower because it's got a lot of work to do for a lot
+41:2741 minutes, 27 secondsof people. And so you wanted to produce valuable tokens at incredible rates and you wanted to
+41:3341 minutes, 33 secondsproduce it cost effectively. Every single word that I used are consistent with an AI factory,
+41:3941 minutes, 39 secondswith a car factory or any factory. It is absolutely a factory. And these factories,
+41:4541 minutes, 45 secondsthese factories never existed before. And inside these factories are mountains and mountains of
+41:5141 minutes, 51 secondschips. Which brings to today. What happened in the last couple years? And in fact, what happened this
+42:0042 minuteslast year? Something fairly profound happened this year. Actually, if you look in the beginning of
+42:0642 minutes, 6 secondsthe year, everybody has some attitude about AI. That attitude is generally this is going to be big. It's going to be the future. And somehow a few months ago, it kicked into turbocharge.
+Chapter 13: Three Scaling Laws
+42:1642 minutes, 16 secondsAnd the reason for that is several things. The first is that we in the last couple years have
+42:2342 minutes, 23 secondsfigured out how to make AI much much smarter. Rather than just pre-training, pre-training
+42:2942 minutes, 29 secondsbasically says let's take all of the all of the information that humans have ever created. Let's
+42:3442 minutes, 34 secondsgive it to the AI to learn from. It's essentially memorization and generalization. It's no it's not
+42:4142 minutes, 41 secondsunlike going to school back when we were kids. the first stage of learning. Pre-training was
+42:4642 minutes, 46 secondsnever meant just as preschool was never meant to be the end of education. Pre-training,
+42:5342 minutes, 53 secondspreschool was simply teaching you the basic skills of intelligence so that you can understand how to
+43:0043 minuteslearn everything else. Without vocabulary, without understanding of language and how to communicate,
+43:0743 minutes, 7 secondshow to think, it's impossible to learn everything else. The next is post-training. Post-training
+43:1343 minutes, 13 secondsafter pre-training is teaching you skills. Skills to solve problem. Break down problems. Reason about it. How to solve math problems. How to code. How to think about these problems step by step.
+43:2843 minutes, 28 secondsUse first principle reasoning. And then after that is where computation really kicks in. As you know
+43:3643 minutes, 36 secondsfor many of us, you know, we went to school and that's in my case decades ago. But ever since I've
+43:4443 minutes, 44 secondslearned more, thought about more. And the reason for that is because we're constantly grounding
+43:4843 minutes, 48 secondsoursel in new knowledge. We're constantly doing research and we're constantly thinking. Thinking is really what intelligence is all about. And so now we have three fundamental technology skills.
+44:0144 minutes, 1 secondWe have these three technologies. Pre-training, which still requires enormous enormous amount of
+44:0744 minutes, 7 secondscomputation. We now have post training which uses even more computation and now thinking
+44:1344 minutes, 13 secondsputs incredible amounts of computation load on the infrastructure because it's thinking on our
+44:1944 minutes, 19 secondsbehalf for every single human. So the amount of computation necessary for AI to think inference is really quite extraordinary. Now I used to hear people say that inference is easy.
+44:3244 minutes, 32 secondsNVIDIA should do training. NVIDIA is going to do you know they are really good at this. So they're going to do training. The inference was easy. How could thinking be easy? Regurgitating
+44:4344 minutes, 43 secondsmemorized content is easy. Regurgitating the multiplication tables easy. Thinking is hard.
+44:5144 minutes, 51 secondsWhich is the reason why these three scales, these three new scaling laws which is all of
+44:5744 minutes, 57 secondsit in in full steam has put so much pressure on the amount of computation. Now another thing has
+45:0345 minutes, 3 secondshappened from these three scaling laws. We get smarter models and these smarter models need more
+45:0945 minutes, 9 secondscompute. But when you get smarter models, you get more intelligence. People use it
+45:2545 minutes, 25 secondsas if anything happens. I want to be the first one out.
+45:3045 minutes, 30 secondsJazz kick. I'm sure it's fine. Probably just lunch. My stomach. Was that me? And so,
+45:3945 minutes, 39 secondsso where was I? The smarter your models are, the smarter your models are, the more people use it.
+45:4645 minutes, 46 secondsIt's now more grounded. It's able to reason. It's able to solve problems it never learn how
+45:5245 minutes, 52 secondsto solve before because it could do research. Go learn about it. come back, break it down, reason about how to solve your how to answer your question, how to solve your problem,
+46:0046 minutesand go off and solve it. The amount of thinking is making the models more intelligent. The more intelligent it is, the more people use it. The more intelligent it is, the more computation
+46:1046 minutes, 10 secondsis necessary. But here's what happened. This last year, the AI industry turned the corner,
+46:1946 minutes, 19 secondsmeaning that the AI models are now smart enough. They're making they're worthy. They're worthy to
+46:2646 minutes, 26 secondspay for. NVIDIA pays for every license of Cursor. And we gladly do it. We gladly do it because
+46:3546 minutes, 35 secondsCurser is helping a several hundred,000 employee software engineer or AI researcher be many,
+46:4246 minutes, 42 secondsmany times more productive. So, of course, we'd be more than happy to do that. These AI models have
+46:4846 minutes, 48 secondsbecome good enough that they are worthy to be paid for. Cursor, 11 Labs, Syntheasia, A Bridge, Open
+46:5646 minutes, 56 secondsEvidence, the list goes on. Of course, Open AI, of course, Claude. These models are now so good that
+47:0447 minutes, 4 secondspeople are paying for it. And because people are paying for it and using more of it, and every time
+47:0847 minutes, 8 secondsthey use more of it, you need more compute. We now have two exponentials. These two exponentials,
+47:1647 minutes, 16 secondsone is the exponential compute requirement of the three scaling law. And the second exponential,
+47:2247 minutes, 22 secondsthe more people, the smarter it is, the more people use it, the more people use it, the more
+47:2647 minutes, 26 secondscomputing it needs. Two exponentials now putting pressure on the world's computational resource
+47:3647 minutes, 36 secondsat exactly the time when I told you earlier that Moore's law has largely ended. And so the question
+47:4447 minutes, 44 secondsis what do we do? If we have these two exponential demands growing and if we don't if we don't find a
+47:5247 minutes, 52 secondsway to drive the cost down then this positive feedback system this circular feedback system
+47:5847 minutes, 58 secondsessentially called the virtuous cycle essential for almost any industry essential for any platform
+48:0548 minutes, 5 secondsindustry. It was essential for NVIDIA. We have now reached the virtual cycle of CUDA. The more
+48:1348 minutes, 13 secondsapplications, the more the more applications people create, the more valuable CUDA is. The
+48:1948 minutes, 19 secondsmore valuable CUDA is, the more CUDA computers are purchased. The more CUDA computers are purchased,
+48:2448 minutes, 24 secondsmore developers want to create applications for it. That virtual cycle for NVIDIA has now been
+48:3148 minutes, 31 secondsachieved after 30 years. We have achieved that also. 15 years later, we've achieved that for AI.
+48:4048 minutes, 40 secondsAI has now reached the virtual cycle and so the more you use it because the AI is smart and we pay for it the more profit is generated the more profit generated the more computes
+48:5048 minutes, 50 secondsput to on the on the grid the more compute is put into AI factories the more comput the AI
+48:5648 minutes, 56 secondsbecomes smarter the smarter more more people use it more applications use it the more problems we
+49:0249 minutes, 2 secondscan solve this virtual cycle is now spinning what we need to do is drive the cost down tremendously
+49:0949 minutes, 9 secondsSo that one the user experience is better when you prompt the AI it responds to you much faster and
+49:1649 minutes, 16 secondstwo so that we keep this virtual cycle going by driving its cost down so that it could get
+49:2249 minutes, 22 secondssmarter so that more people use it so that so on so forth that virtual cycle is now spinning but
+49:2849 minutes, 28 secondshow do we do that when Moore's law has really reached this limit well the answer is called co-design you can't just design chips and hope that things on on top of it is going to go faster.
+49:4349 minutes, 43 secondsThe best you could do in designing chips is add I don't know 50% more transistors every couple
+49:4849 minutes, 48 secondsof years and if you added more transistors just you know we can add more transistors and TSMC's
+49:5449 minutes, 54 secondsgot a lot of transistor incredible company we just keep adding more transistors however that's
+49:5949 minutes, 59 secondsall in percentages not exponentials we need to compound exponentials to keep this virtual cycle
+Chapter 14: Extreme Co-Design
+50:0750 minutes, 7 secondsgoing extreme code design is the only company in the world today that literally starts from
+50:1450 minutes, 14 secondsa blank sheet of paper and can think about new fundamental architecture, computer architecture,
+50:2050 minutes, 20 secondsnew chips, new systems, new software, new model architecture and new applications all at the same
+50:2750 minutes, 27 secondstime. So many of the people in this room are here because you're different parts of that layer that different parts of that stack and working with NVIDIA. We fundamentally rearchitect
+50:3850 minutes, 38 secondseverything from the ground up and then because AI is such a large problem, we scale it up. We
+50:4650 minutes, 46 secondscreated a whole computer, a computer for the first time that has scaled up into an entire
+50:5150 minutes, 51 secondsrack. That's one computer, one GPU. And then we scale it out by inventing a new AI Ethernet
+50:5850 minutes, 58 secondstechnology we call Spectrum Ethernet. Everybody will say Ethernet is Ethernet. Ethernet is hardly
+51:0351 minutes, 3 secondsEthernet. Ethernet spectrum X Ethernet is designed for AI performance and it's the reason why it's so
+51:1151 minutes, 11 secondssuccessful. And even that's not big enough. We'll fill this entire room of AI supercomputers and
+51:1851 minutes, 18 secondsGPUs. That's still not big enough because the number of applications and the number of users
+51:2451 minutes, 24 secondsfor AI is continuing to grow exponentially. And we connect multiple of these data centers
+51:2951 minutes, 29 secondstogether and we call that scale across spectrum XGS gigascale X spectrum X gigascale XGS. By
+51:4051 minutes, 40 secondsdoing so, we do code design at such a such an enormous level, such an extreme level that the
+51:4751 minutes, 47 secondsperformance benefits are shocking. Not 50% better each generation, not 25% better each generation,
+51:5551 minutes, 55 secondsbut much much more. This is the most extreme code-designed computer we've ever made and quite
+Chapter 15: Grace Blackwell NVL72 - "A Thinking Machine"
+52:0352 minutes, 3 secondsfrankly made in modern times. Since the IBM system 360, I don't think a computer has been ground up,
+52:1052 minutes, 10 secondsreinvented like this ever. This system was incredibly hard to create. I'll show you the
+52:1752 minutes, 17 secondsbenefits in just a second. But essentially what we've done, essentially what we've done, we've
+52:2352 minutes, 23 secondscreated otherwise Hey Janine, you can come out. It's you have to have to meet me like halfway. All
+52:3652 minutes, 36 secondsright. So, this is kind of like Captain America shield. So, NVLink 72, NVLink72,
+52:4652 minutes, 46 secondsif we were to create one giant chip, one giant GPU, this is what it would look like. This is
+52:5352 minutes, 53 secondsthe level of wafer scale processing we would have to do. It's incredible. All of this,
+53:0053 minutesall of these chips are now put into one giant rack. Did I do that or did somebody else do that?
+53:1053 minutes, 10 secondsInto that one giant rack. You know, sometimes I don't feel like I'm up here by myself. Just
+53:2053 minutes, 20 secondsthis one giant rack makes all of these chips work together as one. It's actually completely
+53:2653 minutes, 26 secondsincredible. And I'll show you the benefits of that. The way it looks is this. So, thanks, Janine. I I like this. All right, ladies and gentlemen, Janine Paul.
+Chapter 16: Extreme Co-Designed Blackwell NVL72
+53:4253 minutes, 42 secondsI got it. In the future next, I'm just going to go like Thor.
+53:5553 minutes, 55 secondsIt's like when you're at home and and you can't reach the remote and you just go like this and
+54:0154 minutes, 1 secondsomebody brings it to you. That's Yeah. Same idea. It never happens to me. I'm just dreaming
+54:0954 minutes, 9 secondsabout it. I'm just saying. Okay. So, so anyhow, anyhow, um we basically this is what we created
+54:1754 minutes, 17 secondsin the past. This is NVLink NVLink 8. Now, these models are so gigantic. The way we solve it is we turn this model, this gigantic model, into a whole bunch of experts. It's a little bit like a team.
+54:2954 minutes, 29 secondsAnd so, these experts are good at certain types of problems. And we collect a whole bunch of experts
+54:3454 minutes, 34 secondstogether. And so, this giant multi-trillion dollar AI model has all these different experts and we
+54:4154 minutes, 41 secondsput all these different experts on a GPU. Now, this is NVLink 72. We could put all of the chips
+54:4954 minutes, 49 secondsinto one giant fabric and every single expert can talk to each other. So the master the the primary
+54:5754 minutes, 57 secondsexpert could talk to all of the true work and all of the necessary contexts and prompts and bunch of
+55:0355 minutes, 3 secondsdata that we have to bunch of tokens that we have to send to all of the experts. The experts would
+55:0955 minutes, 9 secondswhichever one of the experts are selected to solve the answer would then go off and try to respond
+55:1655 minutes, 16 secondsand then it would go off and do that layer after layer after layer. Sometimes eight, sometimes
+55:2155 minutes, 21 seconds16 and sometimes these experts, sometimes 64, sometimes 256. But the point is there are more
+55:2755 minutes, 27 secondsand more and more experts. Well, here NVLink 72, we have 72 GPUs. And because of that, we could put
+55:3655 minutes, 36 secondsfour experts in one GPU. The most important thing you need to do for each GPU is to generate tokens,
+55:4455 minutes, 44 secondswhich is the amount of bandwidth that you have in HBM memory. We have one H one GPU generating
+55:5255 minutes, 52 secondsthinking for four experts versus here because each one of the computers can only put eight GPUs. We
+56:0056 minuteshave to put 32 experts into one GPU. So this one GPU has to think for 32 experts versus this system
+56:0956 minutes, 9 secondseach GPU only has to think for four. And because of that the speed difference is incredible. And
+56:1656 minutes, 16 secondsthis just came out. This is the benchmark done by semi analysis. They do a really really thorough job and they benchmarked all of the GPUs that are benchmarkable and it turns out it's not that many.
+56:2856 minutes, 28 secondsIf you look at the list of looks list of GPUs you could actually benchmark is like 90% NVIDIA. Okay.
+56:3556 minutes, 35 secondsAnd but so we're comparing ourselves to ourselves but the second best GPU in the world is the H200
+56:4056 minutes, 40 secondsand runs all the workload. Grace Blackwell per GPU is 10 times the performance. Now, how do you get
+56:5156 minutes, 51 seconds10 times the performance when it's only twice the number of transistors? Well, the answer is extreme
+56:5756 minutes, 57 secondscode design. And by understanding the nature of the future of AI models and we're thinking across
+57:0557 minutes, 5 secondsthat entire stack, we can create architectures for the future. This is a big deal. It says we can now respond a lot faster. But this is even bigger deal. This next one, look at this. This
+57:1657 minutes, 16 secondssays that the lowest cost tokens in the world are generated by Grace Blackwell NVLink72. The most
+57:2657 minutes, 26 secondsexpensive computer. On the one hand, GB200 is the most expensive computer. On the other hand, its
+57:3457 minutes, 34 secondstoken generation capability is so great that it produces it at the lowest cost because the tokens
+57:4157 minutes, 41 secondsper second divided by the t by the total cost of ownership of Grace Blackwell is so good. It is
+57:4757 minutes, 47 secondsthe lowest cost way to generate tokens. By doing so, delivering incredible performance, 10 times
+57:5357 minutes, 53 secondsthe performance, incre delivering 10 times lower cost, that virtual cycle can continue. Which then
+58:0158 minutes, 1 secondbrings me to this one. I just saw this literally yesterday. This is uh the CSP capex. People are
+Chapter 17: CSP Capex Spend
+58:0958 minutes, 9 secondsasking me about capex these days and um this is a good way to look at it. In fact, the capex of the top six CSPs and this one this one is Amazon, Corewave, Google, Meta, Microsoft and Oracle.
+58:1958 minutes, 19 secondsOkay, these CSPs together are going to invest this much in capex and I would I would tell you the
+58:2758 minutes, 27 secondstiming couldn't be better and the reason for that is now we have the Grace Blackwell NVLink72 in all
+58:3458 minutes, 34 secondsvolume production supply chain everywhere in the world is manufacturing it. So we can now deliver
+58:4058 minutes, 40 secondsto all of them this new architecture so that the capex invests in instruments computers that
+58:4858 minutes, 48 secondsdeliver the best TCO. Now underneath this there are two things that are going on. So when you
+58:5558 minutes, 55 secondslook at this it's actually fairly extraordinary and it's fairly extraordinary anyhow. But what's happening under underneath is this there are two platform shifts happening at the same time.
+59:0959 minutes, 9 secondsOne platform shift is going from general purpose computing to accelerated computing. Remember accelerated computing as I mentioned to you before it does data processing, it does image processing,
+59:1859 minutes, 18 secondscomputer graphics, it does com comput computation of all kinds. It runs SQL, runs spark, it runs,
+59:2559 minutes, 25 secondsyou know, you you ask it, you tell us what you need to have run, and I'm fairly certain we have an amazing library for you. You could be, you know, a data center trying to make masks
+59:3559 minutes, 35 secondsto manufacture semiconductors. we have a great library for you. And so underneath irrespective
+59:4259 minutes, 42 secondsof AI, the world is moving from general purpose computing to accelerated computing irrespective of AI. And in fact, many of the CSPs already have services that have been here long ago before AI.
+59:5459 minutes, 54 secondsRemember, they were invented in the era of machine learning. classical machine learning
+1:00:001 houralgorithms like XG Boost, algorithms like um uh data frames that are used for recommener systems,
+1:00:071 hour, 7 secondscollaborative filtering, content filtering, all of those technologies were created in the
+1:00:121 hour, 12 secondsold days of general purpose computing. Even those algorithms, even those architectures
+1:00:181 hour, 18 secondsare now better with accelerated computing. And so even without AI, the world's CSPs are going
+1:00:251 hour, 25 secondsto invest into acceleration. NVIDIA's GPU is the only GPU that can do all of that plus AI.
+1:00:341 hour, 34 secondsAnd ASIC might be able to do AI, but it can't do any of the others. NVIDIA could do all of that,
+1:00:401 hour, 40 secondswhich explains why it is so safe to just lean into NVIDIA's architecture. We have now
+1:00:481 hour, 48 secondsreached our virtual cycle, our inflection point. And this is quite extraordinary.
+1:00:541 hour, 54 secondsI have many partners in the room and all of you are part of our supply chain and I know how hard
+1:01:001 hour, 1 minuteyou guys are working. I want to thank all of you how hard you are working and thank you very much.
+Chapter 18: Exceptionally Strong Demand for Grace Blackwell NVL72
+1:01:121 hour, 1 minute, 12 secondsNow I'm going to show you why this is what's going on in our company's business. We're seeing
+1:01:201 hour, 1 minute, 20 secondsextraordinary growth for Grace Blackwell for all the reasons that I just mentioned. It's driven by
+1:01:251 hour, 1 minute, 25 secondstwo exponentials. We now have visibility. I think we're probably the first technology company in
+1:01:321 hour, 1 minute, 32 secondshistory to have visibility into half a trillion dollars of cumulative Blackwell and early ramps
+1:01:411 hour, 1 minute, 41 secondsof Rubin through 2026. And as you know, 2025 is not over yet and 2026 hasn't started. This
+1:01:501 hour, 1 minute, 50 secondsis how much business is on the books. Half a trillion dollars worth so far. Now, this is
+1:01:581 hour, 1 minute, 58 secondsout of that. We've already shipped 6 million of the Blackwells in the first several quarters. I
+1:02:041 hour, 2 minutes, 4 secondsguess the first four quarters of production, three and a half quarters of production. We still have one more quarter to go for 2025. And then we have four quarters. So the next five quarters there's
+1:02:151 hour, 2 minutes, 15 seconds$500 million $500 billion half a trillion dollars. That's five times the growth rate of Hopper. That
+1:02:231 hour, 2 minutes, 23 secondskind of tells you something. This is Hopper's entire life. This doesn't include China and and
+1:02:281 hour, 2 minutes, 28 secondsum and Asia. So this is just uh the West. Okay. This is just uh we're excluding China. So Hopper
+1:02:361 hour, 2 minutes, 36 secondsin its entire life 4 million GPUs. Blackwell. Each one of the Blackwells has two GPUs in it in one large package. 20 million GPUs of Blackwells in the early parts of Rubin.
+1:02:501 hour, 2 minutes, 50 secondsIncredible growth. So, I want to thank all of our supply chain partners. Everybody, I know how hard you guys are working. I made a video to celebrate your work. Let's play it.
+Chapter 19: Blackwell: Made in America, Made for the World
+1:03:051 hour, 3 minutes, 5 secondsThe age of AI has begun. Blackwell is its engine, an engineering marvel. In Arizona,
+1:03:141 hour, 3 minutes, 14 secondsit starts as a blank silicon wafer. Hundreds of chip processing and ultraviolet lithography steps
+1:03:231 hour, 3 minutes, 23 secondsbuild up each of the 200 billion transistors layer by layer on a 12in wafer. In Indiana,
+1:03:321 hour, 3 minutes, 32 secondsHBM stacks will be assembled in parallel. HBM memory dies with 1,024 IO's are fabricated using
+1:03:401 hour, 3 minutes, 40 secondsadvanced EUV technology through silicon via is used in the back end to connect 12 stacks of HBM
+1:03:481 hour, 3 minutes, 48 secondsmemory and base dye to produce HBM. Meanwhile, the wafer is scribed into individual Blackwell dye,
+1:03:571 hour, 3 minutes, 57 secondstested and sorted, separating the good dyes to move forward. The chip on wafer on substrate
+1:04:041 hour, 4 minutes, 4 secondsprocess attaches 32 Blackwell dyes and 128 HBM stacks on a custom silicon interposer wafer.
+1:04:151 hour, 4 minutes, 15 secondsMetal interconnect traces are etched directly into it, connecting Blackwell GPUs and HBM stacks into
+1:04:221 hour, 4 minutes, 22 secondseach system and package unit, locking everything into place. Then the assembly is baked, molded,
+1:04:301 hour, 4 minutes, 30 secondsand cured, creating the GB300 Blackwell Ultra Super Chip. In Texas, robots will work around
+1:04:371 hour, 4 minutes, 37 secondsthe clock to pick and place over 10,000 components onto the Grace Blackwell PCB.
+1:04:441 hour, 4 minutes, 44 secondsIn California, Connect X8 Super Nix for scaleout communications and Bluefield 3 DPUs for offloading
+1:04:521 hour, 4 minutes, 52 secondsand accelerating networking, storage, and security are carefully assembled into GB300 compute trays.
+1:05:031 hour, 5 minutes, 3 secondsNVLink is the breakthrough high-speed link that NVIDIA invented to connect multiple GPUs and scale
+1:05:101 hour, 5 minutes, 10 secondsup into a massive virtual GPU. The NVLink switch tray is constructed with NVLink switch chips
+1:05:181 hour, 5 minutes, 18 secondsproviding 14.4 terabytes per second of all toall bandwidth. NVLink spines form a custom blindmated
+1:05:271 hour, 5 minutes, 27 secondsback plane with 5,000 copper cables connecting all 72 Blackwells or 144 GPU dies into one giant GPU
+1:05:361 hour, 5 minutes, 36 secondsdelivering 130 tab per second of all to-all bandwidth nearly the global internet's peak
+1:05:431 hour, 5 minutes, 43 secondstraffic. Skilled technicians assemble each of these parts into a rack scale AI supercomput.
+1:05:531 hour, 5 minutes, 53 secondsIn total, 1.2 million components, 2 m of copper cable, 130 trillion transistors, weighing nearly
+1:06:021 hour, 6 minutes, 2 seconds2 tons. From silicon in Arizona and Indiana to systems in Texas, Blackwell and future NVIDIA AI
+1:06:121 hour, 6 minutes, 12 secondsfactory generations will be built in America, writing a new chapter in American history
+1:06:191 hour, 6 minutes, 19 secondsand industry. America's return to making and reindustrialization, reignited by the age of AI.
+1:06:311 hour, 6 minutes, 31 secondsThe age of AI has begun. Made in America. Made for the world.
+Chapter 20: NVIDIA Extreme Co-Design Delivers X-Factors on One-Year Rhythm
+1:06:501 hour, 6 minutes, 50 secondsWe are manufacturing in America again. It is incredible. The first thing that
+1:06:561 hour, 6 minutes, 56 secondsPresident Trump asked me for is bring manufacturing back. Bring manufacturing back because it's it's necessary for national security. bring manufacturing back because
+1:07:041 hour, 7 minutes, 4 secondswe want the jobs and we want that part of the economy. And nine months later, nine months later, we are now manufacturing in full production Blackwell in Arizona.
+1:07:211 hour, 7 minutes, 21 secondsExtreme Blackwell GB 200 NV Grace Blackwell NV72 extreme co-design gives us 10x
+1:07:311 hour, 7 minutes, 31 secondsgenerationally. It's utterly incredible. Now, the part that's really incredible is this. This is the first AI supercomput we made. This is in 2016 when I delivered it to a startup in
+1:07:411 hour, 7 minutes, 41 secondsSan Francisco which turned out to have been open AI. This was the computer. And in order
+1:07:461 hour, 7 minutes, 46 secondsto do the create that computer, we designed one chip. We designed one new chip in order
+1:07:541 hour, 7 minutes, 54 secondsfor us to do code design. Now, look at all of the chips we have to do. This is what it takes.
+1:08:011 hour, 8 minutes, 1 secondYou're not going to take one chip and make a computer 10 times faster. That's not going to happen. The way to make computers 10 times faster that we can keep increasing
+1:08:111 hour, 8 minutes, 11 secondsthe performance exponentially, we can keep driving cost down exponentially is extreme code design and working on all these different chips at the same time. We now have Ruben back
+Chapter 21: Vera Rubin Superchip, Vera Rubin Compute Tray, Vera Rubin CPX Compute Tray, BlueField-4, NVLink Switch Tray
+1:08:211 hour, 8 minutes, 21 secondshome. This is Ruben. This is the Vera Rubin and and Ruben. Ladies and gentlemen, Ruben
+1:08:361 hour, 8 minutes, 36 secondsThis is this is our third generation NVLink 72 rack scale computer. Third generation GB200 was
+1:08:441 hour, 8 minutes, 44 secondsthe first one. All of our partners around the world, I know how hard you guys worked. It was insanely hard. It was insanely hard to do. Second generation, so much smoother. And this generation,
+1:08:551 hour, 8 minutes, 55 secondslook at this. Completely cableless. completely cableless. And this is this is all back in the
+1:09:031 hour, 9 minutes, 3 secondslab now. This is the next generation Rubin. While we're shipping GB300's, uh we're preparing Rubin to be in production. You know, this time next year,
+1:09:121 hour, 9 minutes, 12 secondsmaybe slightly earlier. And so, every single year, we are going to come up with the most
+1:09:181 hour, 9 minutes, 18 secondsextreme co-design system so that we can keep driving up performance and keep driving down
+1:09:241 hour, 9 minutes, 24 secondsthe token generation cost. Look at this. This is just an incredibly beautiful computer. Now,
+1:09:341 hour, 9 minutes, 34 secondsso this is amazing. This is 100 pedlops. I know this doesn't mean anything. 100 pedlops,
+1:09:421 hour, 9 minutes, 42 secondsbut compared to the DGX1 I delivered to OpenAI 10 years ago, nine years ago, it's 100 times
+1:09:511 hour, 9 minutes, 51 secondsthe performance right here versus 100 times of that supercomput. A 100 times a 100 of those,
+1:09:591 hour, 9 minutes, 59 secondslet's see, a hundred of those would be like 25 of these racks all replaced by this one thing. One
+1:10:101 hour, 10 minutes, 10 secondsVera Rubin. Okay. So this is this is the compute tray and this is so Vera Rubin super chip. Okay.
+1:10:231 hour, 10 minutes, 23 secondsAnd this is the compute tray. This Oh right here. It's incredibly easy to install. Just
+1:10:291 hour, 10 minutes, 29 secondsflip these things open, shove it in. Even I could do it. Okay. And this is the ver
+1:10:351 hour, 10 minutes, 35 secondsVera Rubin compute tray. If you decide you wanted to add a special processor, we've added another processor. It's called its context processor because the amount of
+1:10:441 hour, 10 minutes, 44 secondscontext that we give AIS are larger and larger. We wanted to read a whole bunch of PDFs before it answered question. Wanted to read a whole bunch of archive papers, watch a whole bunch of videos,
+1:10:541 hour, 10 minutes, 54 secondsgo learn all this before you answer a question for me. All of that context processing could be added.
+1:10:591 hour, 10 minutes, 59 secondsAnd so you see on the bottom eight connectx9 new super nicks. You have CX you have uh CPXs eight
+1:11:111 hour, 11 minutes, 11 secondsof them. You have uh BlueField 4 this new data processor two Vera CPUs and four Rubin packages
+1:11:221 hour, 11 minutes, 22 secondsor eight Rubin GPUs. All of that in this one node, completely cableless, 100% liquid cooled.
+1:11:311 hour, 11 minutes, 31 secondsAnd then this new processor, I won't talk too much about it today. I don't have enough time, but this is completely revolutionary. And the reason for that is because your AIs need to have more and more memory. You're interacting with it more. You wanted to remember our last conversation.
+1:11:471 hour, 11 minutes, 47 secondsEverything that you've learned on my behalf, please don't forget it when I come back next time.
+1:11:511 hour, 11 minutes, 51 secondsAnd so all of that memory is going to create this thing called KV caching. And that KV caching
+1:11:581 hour, 11 minutes, 58 secondsretrieving it, you might have noticed every time you go into your your your AIS these days, it takes longer and longer to refresh and retrieve all of the previous conversations and and the
+1:12:081 hour, 12 minutes, 8 secondsreason for that is we need a revolutionary new processor and that's called BlueField 4. Next is
+1:12:151 hour, 12 minutes, 15 secondsthe the ConnectX switch, excuse me, the NVLink switch which is right here. Okay, this is the NVLink switch. This is what makes it possible for us to con connect all of the computers together.
+1:12:271 hour, 12 minutes, 27 secondsAnd this switch is now several times the bandwidth of the entire world's peak internet traffic. And
+1:12:381 hour, 12 minutes, 38 secondsso that spine is going to communicate and carry all of that data simultaneously to all of the
+1:12:441 hour, 12 minutes, 44 secondsGPUs. On top of that, on top of that, this is the this is the Spectrum X switch. And this Ethernet
+1:12:531 hour, 12 minutes, 53 secondsswitch was designed so that all of the processors could talk to each other at the same time and not
+1:13:011 hour, 13 minutes, 1 secondgum up the network. Gum up the network. That's very technical. Okay. So, um, so these are the these three combined. And then this is the quantum switch. This is for Infiniband. This is Ethernet.
+1:13:141 hour, 13 minutes, 14 secondsWe don't care what language you would like to use, whatever standard you like to use. We have great scale out fabrics for you. Whether it's Infiniban or Quant or Spectrum Ethernet,
+1:13:241 hour, 13 minutes, 24 secondsthis one uses silicon photonics and is completely co-acked options. Basically, the laser comes right
+1:13:301 hour, 13 minutes, 30 secondsup to the silicon and connects it to our chips. Okay. So, this is the Spectrum X Ethernet. And so,
+1:13:371 hour, 13 minutes, 37 secondsnow let's talk about Thank you. Oh, this is this is what it looks like. This is a rack. This is
+1:13:441 hour, 13 minutes, 44 secondstwo and a half. This is two uh 2000. This is two tons. 1.5 million parts. And the spine, this spine
+1:13:551 hour, 13 minutes, 55 secondsright here carries the entire internet traffic in one second. Same speed moves across all of these
+1:14:011 hour, 14 minutes, 1 seconddifferent processors. 100% liquid cooled. All for the, you know, fastest token generation rate in
+1:14:091 hour, 14 minutes, 9 secondsthe world. Okay, so that's what a rack looks like. Now that's one rack. A gigawatt data center would
+1:14:161 hour, 14 minutes, 16 secondshave you know call it let's see 16 racks would be a thousand um and then 500 of those. So whatever
+1:14:291 hour, 14 minutes, 29 seconds500 time 16 and so call it 9,000 of these 8,000 of these would be a one gigawatt data center. Okay.
+1:14:391 hour, 14 minutes, 39 secondsAnd so that's a future AI factory. Now we used, as you notice, NVIDIA started out by designing
+Chapter 22: AI Factories
+1:14:451 hour, 14 minutes, 45 secondschips and then we started to design systems and we designed AI supercomputers. Now we're designing
+1:14:511 hour, 14 minutes, 51 secondsentire AI factories. Every single time we move out and we integrate more of the problem to solve,
+1:15:001 hour, 15 minuteswe come up with better solutions. We now build entire AI factories. This is going,
+1:15:071 hour, 15 minutes, 7 secondsthis AI factory is what we're building for Vera Rubin and we created a technology that makes it
+1:15:151 hour, 15 minutes, 15 secondspossible for all of our partners to integrate into this factory digitally. Let me show it to you.
+Chapter 23: Omniverse DSX
+1:15:251 hour, 15 minutes, 25 secondsThe next industrial revolution is here and with it a new kind of factory. AI
+1:15:351 hour, 15 minutes, 35 secondsinfrastructure is an ecosystem scale challenge requiring hundreds of companies to collaborate.
+1:15:451 hour, 15 minutes, 45 secondsNVIDIA Omniverse DSX is a blueprint for building and operating gigascale AI factories. For the
+1:15:531 hour, 15 minutes, 53 secondsfirst time, the building, power, and cooling are co-designed with NVIDIA's AI infrastructure stack.
+1:16:031 hour, 16 minutes, 3 secondsIt starts in the Omniverse digital twin. Jacob's engineering optimizes compute density and
+1:16:091 hour, 16 minutes, 9 secondslayout to maximize token generation according to power constraints. They aggregate SIM ready
+1:16:171 hour, 16 minutes, 17 secondsopen USD assets from Seammen's Schneider Electric Train and Vertive into PTC's product life cycle
+1:16:261 hour, 16 minutes, 26 secondsmanagement. Then simulate thermals and electricals with CUDA accelerated tools from EAB and Cadence.
+1:16:391 hour, 16 minutes, 39 secondsOnce designed, NVIDIA partners like Bectal and Vertive deliver pre-fabricated modules
+1:16:471 hour, 16 minutes, 47 secondsfactory-built, tested, and ready to plug in. This shrinks build time significantly,
+1:16:541 hour, 16 minutes, 54 secondsachieving faster time to revenues. When the physical AI factory comes online, the digital
+1:17:031 hour, 17 minutes, 3 secondstwin acts as an operating system. Engineers prompt AI agents from FIDRA and Emerald AI,
+1:17:121 hour, 17 minutes, 12 secondspreviously trained in the digital twin to optimize power consumption and reduce strain
+1:17:171 hour, 17 minutes, 17 secondson both the AI factory and the grid. In total, for a 1 gawatt AI factory, DSX optimizations can
+1:17:271 hour, 17 minutes, 27 secondsdeliver billions of dollars in additional revenue per year across Texas, Georgia, and Nevada.
+1:17:371 hour, 17 minutes, 37 secondsNVIDIA's partners are bringing DSX to life. In Virginia, NVIDIA is building an AI factory
+1:17:451 hour, 17 minutes, 45 secondsresearch center using DSX to test and productize Vera Rubin from infrastructure to software. With
+1:17:551 hour, 17 minutes, 55 secondsDSX, NVIDIA partners around the world can build and bring up AI infrastructure faster than ever.
+1:18:091 hour, 18 minutes, 9 secondscompletely completely in digital long long before Vera Rubin exists as a real computer
+1:18:161 hour, 18 minutes, 16 secondswe've been using it as a digital twin computer now long before these AI factories exist we
+1:18:221 hour, 18 minutes, 22 secondswill use it we will design it we'll plan it we'll optimize it and we'll operate it as a digital twin and so all of our partners that are working with us I'm incredibly happy for
+1:18:321 hour, 18 minutes, 32 secondsall of you supporting us And Gio is here and GE Vernova is here. Schneider, I I think um I think uh
+1:18:411 hour, 18 minutes, 41 secondsuh Olivier is here. Olivier Blum is here. Siemens's incredible partners. Okay. Roland Bush,
+1:18:491 hour, 18 minutes, 49 secondsI think he's watching. Hi Roland. And so anyways, uh really really great partners working with us.
+1:18:561 hour, 18 minutes, 56 secondsIn the beginning we had CUDA and we have all these different ecosystems of software partners.
+1:19:001 hour, 19 minutesNow we have Omniverse DSX and we're building AI factories and again we have these incredible
+1:19:061 hour, 19 minutes, 6 secondsecosystem of partners working with us. Let's talk about models. Open source models particularly
+Chapter 24: Open Models
+1:19:141 hour, 19 minutes, 14 secondsin the last couple years. Several things have happened. One, open source models have become quite capable because of reasoning capabilities. It has become quite capable because they're
+1:19:241 hour, 19 minutes, 24 secondsmultimodality and they're incredibly efficient because of distillation. So all these different
+1:19:301 hour, 19 minutes, 30 secondscapabilities have become uh has made open source models for the very first time incredibly useful
+1:19:351 hour, 19 minutes, 35 secondsfor developers. They are now the lifeblood of startups. Lifeblood of startups in different
+1:19:431 hour, 19 minutes, 43 secondsindustries because obviously as I mentioned before each one of the industries have its own use case it own use cases it own data it owned data its own flywheels. All of that capability,
+1:19:541 hour, 19 minutes, 54 secondsthat domain expertise needs to have the ability to embed into a model. Open source makes that
+1:20:001 hour, 20 minutespossible. Researchers need open-source. Developers need open-source. Companies around the world,
+1:20:061 hour, 20 minutes, 6 secondswe need open source. Open- source models is really, really important. The United States has
+1:20:131 hour, 20 minutes, 13 secondsto lead in open source as well. We have amazing proprietary models. We have amazing proprietary
+1:20:181 hour, 20 minutes, 18 secondsmodels. We need also amazing open source models. Our country depends on it. Our startups depend
+1:20:241 hour, 20 minutes, 24 secondson it. And so NVIDIA is dedicating ourselves to go do that. We are now the largest the largest
+1:20:311 hour, 20 minutes, 31 secondswe lead in open-source contribution. We have 23 models in leaderboards. We have all these
+1:20:391 hour, 20 minutes, 39 secondsdifferent domains from language models the physical AI models. I'm going to talk about robotics models to biolog biology models. Each one of these models has enor enormous teams and that's
+1:20:501 hour, 20 minutes, 50 secondsone of the reasons why we built supercomputers for ourselves to enable all these models to be created. We have number one speech model, number one reasoning model, number one physical AI model.
+1:21:001 hour, 21 minutesThe number of downloads is really really terrific. We are dedicated to this and the reason for that is because science needs it, researchers need it, startups need it and companies need it.
+Chapter 25: NVIDIA is Everywhere
+1:21:211 hour, 21 minutes, 21 secondsI'm delighted that AI startups build on NVIDIA. They do so for several reasons. One, of course,
+1:21:271 hour, 21 minutes, 27 secondsour ecosystem is rich. Our tools work great. All of our tools work on all of our GPUs. Our GPUs
+1:21:331 hour, 21 minutes, 33 secondsare everywhere. It's literally in every single cloud. It's available on prem. You could build it yourself. You could you could you know build up a an enthusiast gaming PC with multiple GPUs
+1:21:441 hour, 21 minutes, 44 secondsin it and you could download our software stack and it it just works. We have the benefit of rich
+1:21:501 hour, 21 minutes, 50 secondsdevelopers who are making this ecosystem richer and richer and richer. So I'm really pleased with all of the startups that we're working with. I'm I'm thankful for that. It is also the case that
+1:22:001 hour, 22 minutesmany of these startups are now starting to create even more ways to enjoy our GPUs. the Cordwaves,
+1:22:071 hour, 22 minutes, 7 secondsNscale, Nbius, Llama, Lambda, all of these companies, Crusoe companies are building these
+1:22:161 hour, 22 minutes, 16 secondsnew GPU clouds to serve the startups and I really appreciate that this is all possible because
+1:22:221 hour, 22 minutes, 22 secondsNVIDIA is everywhere. We integrate our libraries. All of the CUDA X libraries I tal talked to you about. All the open-source AI models that I talked about. All of the models that I talked about,
+1:22:321 hour, 22 minutes, 32 secondswe integrated into AWS, for example, really love working with Matt. We integrated into
+1:22:381 hour, 22 minutes, 38 secondsGoogle Cloud, for example, really love working with Thomas. Each one of these clouds integrate
+1:22:441 hour, 22 minutes, 44 secondsNVIDIA GPUs and our computing, our libraries as well as our models. Love working with Satia over
+1:22:521 hour, 22 minutes, 52 secondsat Microsoft Azure. love working with uh Clay at Oracle. Each one of these clouds integrate
+1:22:591 hour, 22 minutes, 59 secondsthe NVIDIA stack. As a result, wherever you go, whichever cloud you use, it works incredibly.
+1:23:061 hour, 23 minutes, 6 secondsWe also integrate NVIDIA libraries into the world SAS so that each one of these SAS will eventually
+1:23:141 hour, 23 minutes, 14 secondsbecome agentic SAS. I love Bill McDerman's vision for Service Now. There. Yeah, there you go.
+1:23:221 hour, 23 minutes, 22 secondsI think that might have been Bill. Hi, Bill. And so, Service Now, what is it? 85% of the world's
+1:23:291 hour, 23 minutes, 29 secondsenterprise workloads, workflows. SAP, 80% of the world's commerce. Christian Klein and I are
+1:23:351 hour, 23 minutes, 35 secondsworking together to integrate NVIDIA libraries, CUDA X and Nemo and Neotron, all of our AI systems
+1:23:411 hour, 23 minutes, 41 secondsinto SAP, working with Ceine over at Synopsis, accelerating the world CAE, CAD, EDA tools
+1:23:491 hour, 23 minutes, 49 secondsso that they could be faster and could scale, helping them create AI agents. One of these days,
+1:23:551 hour, 23 minutes, 55 secondsI would love to hire a AI agent, ASIC designers to work with our ASIC designers. essentially the
+1:24:021 hour, 24 minutes, 2 secondscursor of synopsis if you will. We're working with uh Annie Rude. Annie Rude here, I saw him earlier today. He was part of the pregame show. Cadence doing incredible work accelerating their
+1:24:121 hour, 24 minutes, 12 secondsstack creating AI agents so that we can have Cadence AI as designers and system designers
+1:24:191 hour, 24 minutes, 19 secondsworking with us. Today we're announcing a new one. AI will supercharge productivity. AI will
+1:24:261 hour, 24 minutes, 26 secondstransform just about every industry. But AI will also supercharge cyber security challenges, the
+1:24:351 hour, 24 minutes, 35 secondsbad AIs. And so we need an incredible defender. I can't imagine a better defender than CrowdStrike.
+1:24:421 hour, 24 minutes, 42 secondsGeorge George is here. Uh he was Yeah, I saw him earlier. We are partnering with CrowdStrike to
+1:24:501 hour, 24 minutes, 50 secondsmake cyber security speed of light to create a system that has cyber security AI agents in the
+1:24:581 hour, 24 minutes, 58 secondscloud but also incredibly good AI agents on prem or at the edge. This way you whenever there's a
+1:25:051 hour, 25 minutes, 5 secondsthreat you are moments away from detecting it. We need speed and we need a fast agentic AI super a
+1:25:121 hour, 25 minutes, 12 secondssuper smart AIs. I have a second announcement. This is the single fastest enterprise enterprise
+1:25:201 hour, 25 minutes, 20 secondscompany in the world. Probably the single most important enterprise stack in the world today.
+1:25:261 hour, 25 minutes, 26 secondsPalunteer ontology. Anybody from Palunteer here? I was just talking to Alex earlier. This
+1:25:341 hour, 25 minutes, 34 secondsis Palunteer ontology. They take information, they take data, they take human judgment and they turn
+1:25:431 hour, 25 minutes, 43 secondsit into business insight. We work with Palantir to accelerate everything Palantir does so that
+1:25:501 hour, 25 minutes, 50 secondswe could do data processing data processing at a much much larger scale and more speed whether
+1:25:561 hour, 25 minutes, 56 secondsit's structured data of the past and of course we'll have structured data, human recorded data,
+1:26:031 hour, 26 minutes, 3 secondsunstructured data and process that data for our government, for national security and for
+1:26:111 hour, 26 minutes, 11 secondsenterprises around the world. process that data at speed of light and to find insight from it. This
+1:26:171 hour, 26 minutes, 17 secondsis what it's going to look like in the future. Palunteer is going to integrate NVIDIA so that
+1:26:211 hour, 26 minutes, 21 secondswe could process at the speed of light and at extraordinary scale. Okay, NVIDIA and Palantir.
+Chapter 26: Physical AI
+1:26:331 hour, 26 minutes, 33 secondsLet's talk about physical AI. Physical AI requires three computers just as it takes two computers to
+1:26:411 hour, 26 minutes, 41 secondstrain a language model. One that's to train it, evaluate it, and then inference it. Okay,
+1:26:481 hour, 26 minutes, 48 secondsso that's the large GB 200 that you see. In order to do it for physical AI, you need three computers. You need the computer to train it. This is GB the Grace Blackwell Invink 72.
+1:27:011 hour, 27 minutes, 1 secondWe need a computer that does all of the simulations that I showed you earlier with
+1:27:061 hour, 27 minutes, 6 secondsOmniverse DSX. It basically is a digital twin for the robot to learn how to be a good robot
+1:27:141 hour, 27 minutes, 14 secondsand for the factory to essentially be a digital twin. That computer is the second computer,
+1:27:201 hour, 27 minutes, 20 secondsthe omniverse computer. This computer has to be incredibly good at generative AI and it has to
+1:27:251 hour, 27 minutes, 25 secondsbe good at computer graphics, sensor simulation, ray tracing, signal processing, this computer is
+1:27:321 hour, 27 minutes, 32 secondscalled the omniverse computer. And once we train the model, simulate that AI inside a digital twin
+1:27:421 hour, 27 minutes, 42 secondsand that digital twin could be a digital twin of a factory as long as well as a whole bunch of digital twins of robots. Then you need to operate that robot. And this is the robotic computer. This
+1:27:531 hour, 27 minutes, 53 secondsis this one goes into a self-driving car. Half of it could go into a robot. Okay? Or you could
+1:27:591 hour, 27 minutes, 59 secondsactually have, you know, robots that are quite agile and quite quite fast in operations. And
+1:28:041 hour, 28 minutes, 4 secondsit might take two of these computers. And so this is the Thor Jetson Thor robotics computer. These three computers all run CUDA. And it makes it possible for us to advance physical AI.
+1:28:161 hour, 28 minutes, 16 secondsAI that understand the physical world, understand laws of physic, causality, permanence, you know,
+1:28:261 hour, 28 minutes, 26 secondsphysical AI. We have incredible partners working with us to create the physical AI of factories.
+1:28:331 hour, 28 minutes, 33 secondsWe're using it ourselves to create our factory in Texas. Now, once we create the robotic factory,
+1:28:391 hour, 28 minutes, 39 secondswe have a bunch of robots that are inside it. And these robots also need the physical AI applies physical AI and works inside the digital twin. Let's take a look at it.
+Chapter 27: America is Reindustrializing
+1:28:531 hour, 28 minutes, 53 secondsAmerica is re-industrializing, reshoring manufacturing across every industry. In Houston,
+1:29:011 hour, 29 minutes, 1 secondTexas, Foxconn is building a state-of-the-art robotic facility for manufacturing NVIDIA AI
+1:29:071 hour, 29 minutes, 7 secondsinfrastructure systems. With labor shortages and skills gaps, digitalization, robotics,
+1:29:151 hour, 29 minutes, 15 secondsand physical AI are more important than ever, the factory is born digital in Omniverse.
+1:29:271 hour, 29 minutes, 27 secondsFoxconn engineers assemble their virtual factory in a seaman's digital twin solution
+1:29:331 hour, 29 minutes, 33 secondsdeveloped on Omniverse Technologies. Every system, mechanical, electrical, plumbing,
+1:29:391 hour, 29 minutes, 39 secondsis validated before construction. Siemens’ plant simulation runs design space exploration
+1:29:461 hour, 29 minutes, 46 secondsoptimizations to identify ideal layout. When a bottleneck appears, engineers update the
+1:29:551 hour, 29 minutes, 55 secondslayout with changes managed by Seaman's team center. In Isaac sim, the same digital twin
+1:30:041 hour, 30 minutes, 4 secondsis used to train and simulate robot AIS. In the assembly area, Fanic manipulators build GB300
+1:30:141 hour, 30 minutes, 14 secondstray modules by manual manipulators from FII and Skilled AI install bus bars into the trays and
+1:30:251 hour, 30 minutes, 25 secondsAMRs shuttle the trays to the test pods. Then Foxconn uses Omniverse for large-scale sensor
+1:30:331 hour, 30 minutes, 33 secondssimulation where robot AIs learn to work as a fleet. In Omniverse, vision AI agents built
+1:30:421 hour, 30 minutes, 42 secondson NVIDIA Metropolis and Cosmos. Watch the fleets of robots and workers from above to
+1:30:491 hour, 30 minutes, 49 secondsmonitor operations and alert Foxconn engineers of anomalies and safety violations. or even quality
+1:31:001 hour, 31 minutesissues. And to train new employees, agents power interactive AI coaches for easy worker onboarding.
+1:31:131 hour, 31 minutes, 13 secondsThe age of US re-industrialization is here with people and robots working together.
+1:31:241 hour, 31 minutes, 24 secondsThat's the the future of manufacturing, the future of factories. I want to thank our partner Foxconn Young Liu, the CEO, is here, but all of these ecosystem partners
+1:31:341 hour, 31 minutes, 34 secondsmake it possible for us to create the future of robotic factories. The factory is essentially a
+1:31:401 hour, 31 minutes, 40 secondsrobot that's orchestrating robots to build things that are robotic. You know this is
+1:31:481 hour, 31 minutes, 48 secondsthe amount of software necessary to do this is so intense that unless you could do it inside
+1:31:541 hour, 31 minutes, 54 secondsa digital twin to dis to plan it to design it to operate inside a digital twin the hopes of
+1:32:001 hour, 32 minutesgetting this to work is nearly impossible. I'm so happy to see also that Caterpillar,
+1:32:051 hour, 32 minutes, 5 secondsmy friend Joe Joe Creed and his hundred-year-old company is also incorporating digital twins in
+1:32:131 hour, 32 minutes, 13 secondsthe way they manufacture. Um these factories will have future robotic systems and one of the most
+1:32:201 hour, 32 minutes, 20 secondsadvanced is figure. Brett Atcock is here today. He just he founded a company three and a half years
+1:32:261 hour, 32 minutes, 26 secondsago. They're worth almost $40 billion. Today we're working together in training the the AI,
+1:32:321 hour, 32 minutes, 32 secondstraining the robot, simulating the robot and of course the robotic computer that goes into figure really amazing. Uh I had the benefit of seeing it. Uh it's really quite quite extraordinary.
+1:32:441 hour, 32 minutes, 44 secondsIt is very likely that humanoid robots and uh my friend Elon is also working on this that this
+1:32:501 hour, 32 minutes, 50 secondsis likely going to be one of the largest consumer new consumer electronics markets and surely one of
+1:32:571 hour, 32 minutes, 57 secondsthe largest industrial equipment market. Peggy Johnson and the folks at Agility are working
+1:33:031 hour, 33 minutes, 3 secondswith us on robots for warehouse automation. the folks at Johnson Johnson working with us again
+1:33:101 hour, 33 minutes, 10 secondstraining the robot, simulating it in digital twins and also operating the robot. These John
+1:33:171 hour, 33 minutes, 17 secondsJohnson and Johnson surgical robots are even going to perform surgery that are completely noninvasive surgery at a precision the world's never seen before. And of course,
+1:33:281 hour, 33 minutes, 28 secondsthe cutest robot ever, the cutest robot ever, the Disney robot. And this is this is
+1:33:351 hour, 33 minutes, 35 secondsum something really close to our heart. We're working with Disney research on a entirely new
+1:33:431 hour, 33 minutes, 43 secondsframework and sim simulation platform uh based on revolutionary technology called Newton. And
+1:33:491 hour, 33 minutes, 49 secondsthat Newton uh simulator makes it possible for the the robot to learn how to be a good robot inside a physically aware physically based environment. Let's take a look at it.
+Chapter 28: Newton Simulation Platform
+Chapter 29: Humanoid Robotics
+1:34:561 hour, 34 minutes, 56 secondsblue. Ladies and gentlemen, Disney Blue. Tell me that's not adorable. He's not adorable. We
+1:35:041 hour, 35 minutes, 4 secondsall want one. We all want one. Now, remember everything you were just seeing, that is not
+1:35:101 hour, 35 minutes, 10 secondsanimation. It's not a movie. It's a simulation. That simulation is an omniverse. Omniverse,
+1:35:161 hour, 35 minutes, 16 secondsthe digital twin. So these digital twins of factories, digital twins of warehouses,
+1:35:221 hour, 35 minutes, 22 secondsdigital twins of surgical rooms, digital twins where Blue could learn how to manipulate and
+1:35:291 hour, 35 minutes, 29 secondsnavigate and you know interact with the world. All completely done in real time. This is going
+1:35:351 hour, 35 minutes, 35 secondsto be the largest consumer electronics product line in the world. Some of them are just really
+1:35:401 hour, 35 minutes, 40 secondsworking incredibly well now. This is a future of human or robotics and of course Blue. Okay.
+Chapter 30: Global Automakers Adopt NVIDIA DRIVE Hyperion
+1:35:561 hour, 35 minutes, 56 secondsNow, human robots is still in development. But meanwhile, there's one robot that is clearly at
+1:36:051 hour, 36 minutes, 5 secondsan inflection point and it is basically here and that is a robot on wheels. This is arobo taxi.
+1:36:141 hour, 36 minutes, 14 secondsA robotaxi is essentially an AI chauffeur. Now, one of the things that we're doing today, we're
+1:36:191 hour, 36 minutes, 19 secondsannouncing the NVIDIA drive Hyperion. This is a big deal. We created this architecture so that
+1:36:271 hour, 36 minutes, 27 secondsevery car company in the world could create cars, vehicles could be commercial, could be passenger,
+1:36:341 hour, 36 minutes, 34 secondscould be dedicated to robotaxi. Create vehicles that are robo taxi ready. The sensor suite with
+1:36:431 hour, 36 minutes, 43 secondssurround cameras and radars and LAR make it possible for us to achieve the highest level of
+1:36:511 hour, 36 minutes, 51 secondssurround cocoon sensor perception and redundancy necessary for the highest level of safety.
+1:36:571 hour, 36 minutes, 57 secondsHyperion drive drive Hyperion is now designed into Lucid Mercedes-Benz my friend Ola Källenius
+1:37:061 hour, 37 minutes, 6 secondsum the folks at Stellantis and there are many other cars coming and once you have a basic standard
+1:37:121 hour, 37 minutes, 12 secondsplatform then developers of AV systems and there's so many talented ones Wayve, Waabi, Aurora, Momenta
+1:37:211 hour, 37 minutes, 21 secondsNeuro there's so many of them we ride there's so many of them that can then take their AV
+1:37:271 hour, 37 minutes, 27 secondssystem and run it on the standard chassis. Basically, the standard chassis has now become
+1:37:331 hour, 37 minutes, 33 secondsa computing platform on wheels. And because it's standard and the sensor suite is comprehensive,
+1:37:391 hour, 37 minutes, 39 secondsall of them could deploy their AI to it. Let's take a quick look.
+Chapter 31: Global Robotaxi Ecosystem
+Chapter 32: NVIDIA DRIVE Hyperion and Uber Partnership
+1:38:221 hour, 38 minutes, 22 secondsOkay, that's the be that's beautiful San Francisco. And as you could see, as you could see, robo taxis inflection point is about to get here. And in the future,
+1:38:321 hour, 38 minutes, 32 secondsa trillion miles a year that are driven, a 100 million cars made each year. There's some
+1:38:381 hour, 38 minutes, 38 seconds50 million taxis around the world. It's going to be augmented by a whole bunch of robo taxis. So, it's going to be a very large market to connect it and deploy it around the world. Today,
+1:38:471 hour, 38 minutes, 47 secondswe're announcing a partnership with Uber. Uber, Dara K, Dara K, Dara is going to we're
+1:38:541 hour, 38 minutes, 54 secondsworking together to connect these NVIDIA drive Hyperion cars into a global network and now in
+1:39:021 hour, 39 minutes, 2 secondsthe future you'll you know be able to hail up one of these cars and the ecosystem is going to be incredibly rich and we'll have Hyperion or Robotaxi cars all over the world. This is
+1:39:121 hour, 39 minutes, 12 secondsgoing to be a new computing platform for us and I'm expecting it to be quite successful. Okay.
+Chapter 33: Close
+1:39:231 hour, 39 minutes, 23 secondsSo this is what we talked about today. We talked about a large large number of things we spoke
+1:39:291 hour, 39 minutes, 29 secondsabout. Remember at the core of this is two or two platform transitions from general purpose
+1:39:361 hour, 39 minutes, 36 secondscomputing to accelerated computing. NVIDIA CUDA and those suite of libraries called
+1:39:411 hour, 39 minutes, 41 secondsCUDA-X has enabled us to address practically every industry and we're at the inflection point. It is
+1:39:481 hour, 39 minutes, 48 secondsnow growing as a virtual cycle would suggest. The second inflection point is now upon us.
+1:39:561 hour, 39 minutes, 56 secondsThe second platform transition AI from classical handwritten software to artificial intelligence.
+1:40:031 hour, 40 minutes, 3 secondstwo platform transitioning happening at the same time which is the reason why we're feeling such
+1:40:081 hour, 40 minutes, 8 secondsincredible growth. quantum quantum computing. We spoke about open models. We spoke about we
+1:40:151 hour, 40 minutes, 15 secondsspoke about enterprise with crowd strike and uh Palantir accelerating their platforms.
+1:40:221 hour, 40 minutes, 22 secondsUh we spoke about robotics a new potentially one of the largest consumer electronics and
+1:40:281 hour, 40 minutes, 28 secondsindustrial manufacturing sectors. And of course we spoke about 6G. NVIDIA has new platforms for
+1:40:341 hour, 40 minutes, 34 seconds6G. We call it ARC. We have a new platform for robotics cars. We call that Hyperion. We have
+1:40:431 hour, 40 minutes, 43 secondsnew platforms even for factories. Two types of factories. The AI factory we call that DSX. And
+1:40:531 hour, 40 minutes, 53 secondsthen factories with AI we call that Mega. And so now we're also manufacturing in America.
+1:41:011 hour, 41 minutes, 1 secondLadies and gentlemen, thank you for joining us today and thank you for allowing me to bring
+1:41:171 hour, 41 minutes, 17 secondsThank Thank you for for allowing us to bring GTC to Washington DC. We're going to do it hopefully every year. And thank you all for your service and making America great again. Thank you.
+1:41:391 hour, 41 minutes, 39 secondsWe start with a handshake. Solid and true. One step at a time,
+1:41:441 hour, 41 minutes, 44 secondswe're breaking through. Brick by brick, we're stacking dreams high. Side by side,
+1:41:511 hour, 41 minutes, 51 secondswe'll touch the sky. Handshakes and high hopes we're making our way. Shoulder to shoulder.
+1:41:591 hour, 41 minutes, 59 secondsCome what may. Shared vision brighter than the sun. Friendship and business rolling as one.
+1:42:141 hour, 42 minutes, 14 secondsPlans on paper but hearts in sink. Building together faster than you think. Laughter's
+1:42:221 hour, 42 minutes, 22 secondsthe glue in the grind we share. We've got the spark. We're going somewhere.
+1:42:291 hour, 42 minutes, 29 secondsHandshakes and high hopes. We're making our way. Shoulder to shoulder. Come what
+1:42:351 hour, 42 minutes, 35 secondsmay. Shared vision brighter than the sun. Friendship and business. Handshakes and
+1:42:441 hour, 42 minutes, 44 secondshigh. We're making our way shoulder to come one way. Share vision brighter than the sun.
+1:42:571 hour, 42 minutes, 57 secondsBusiness rolling as one.
+
